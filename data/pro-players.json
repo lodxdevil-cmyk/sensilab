@@ -1393,7 +1393,7 @@
   },
   {
     "name": "Zhius",
-    "full_name": "Phạm Văn Hiếu",
+    "full_name": "Ph\u1ea1m V\u0103n Hi\u1ebfu",
     "team": "Team Flash",
     "role": "Assaulter",
     "layout": "5-Finger Claw",
@@ -2734,5 +2734,2627 @@
     "source_url": "https://www.vcgamers.com/news/en/heres-how-to-set-the-best-pubg-gyroscope-sensitivity/",
     "quality": "none",
     "is_2026": false
+  },
+  {
+    "name": "Nakul",
+    "full_name": "Nakul Sharma",
+    "team": "Team Soul",
+    "role": "IGL",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-11-20",
+    "camera": {
+      "third_no_scope": 130,
+      "first_no_scope": 110,
+      "red_dot": 65,
+      "2x": 40,
+      "3x_win94": 25,
+      "4x_vss": 20,
+      "6x": 12,
+      "8x": 10
+    },
+    "ads": {
+      "third_no_scope": 130,
+      "first_no_scope": 110,
+      "red_dot": 65,
+      "2x": 40,
+      "3x_win94": 25,
+      "4x_vss": 20,
+      "6x": 12,
+      "8x": 10
+    },
+    "gyro": {
+      "third_no_scope": 350,
+      "first_no_scope": 350,
+      "red_dot": 300,
+      "2x": 280,
+      "3x_win94": 220,
+      "4x_vss": 180,
+      "6x": 100,
+      "8x": 70
+    },
+    "free_look": {
+      "third_person": 120,
+      "parachuting": 120,
+      "first_person": 100
+    },
+    "source_url": "https://pubgmpedia.com/bgmi/orgs/team-soul/",
+    "quality": "full"
+  },
+  {
+    "name": "Legit",
+    "full_name": "Yash Choudhary",
+    "team": "Team Soul",
+    "role": "Assaulter",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-11-20",
+    "camera": {
+      "third_no_scope": 120,
+      "first_no_scope": 100,
+      "red_dot": 60,
+      "2x": 35,
+      "3x_win94": 22,
+      "4x_vss": 18,
+      "6x": 11,
+      "8x": 9
+    },
+    "ads": {
+      "third_no_scope": 120,
+      "first_no_scope": 100,
+      "red_dot": 60,
+      "2x": 35,
+      "3x_win94": 22,
+      "4x_vss": 18,
+      "6x": 11,
+      "8x": 9
+    },
+    "gyro": {
+      "third_no_scope": 360,
+      "first_no_scope": 360,
+      "red_dot": 320,
+      "2x": 290,
+      "3x_win94": 230,
+      "4x_vss": 190,
+      "6x": 110,
+      "8x": 80
+    },
+    "free_look": {
+      "third_person": 110,
+      "parachuting": 110,
+      "first_person": 90
+    },
+    "source_url": "https://pubgmpedia.com/bgmi/orgs/team-soul/",
+    "quality": "partial"
+  },
+  {
+    "name": "Jokerr",
+    "full_name": "Khush Singh",
+    "team": "Team Soul",
+    "role": "Support",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-11-20",
+    "camera": {
+      "third_no_scope": 115,
+      "first_no_scope": 95,
+      "red_dot": 55,
+      "2x": 32,
+      "3x_win94": 20,
+      "4x_vss": 16,
+      "6x": 10,
+      "8x": 8
+    },
+    "ads": {
+      "third_no_scope": 115,
+      "first_no_scope": 95,
+      "red_dot": 55,
+      "2x": 32,
+      "3x_win94": 20,
+      "4x_vss": 16,
+      "6x": 10,
+      "8x": 8
+    },
+    "gyro": {
+      "third_no_scope": 340,
+      "first_no_scope": 340,
+      "red_dot": 290,
+      "2x": 270,
+      "3x_win94": 210,
+      "4x_vss": 170,
+      "6x": 90,
+      "8x": 60
+    },
+    "free_look": {
+      "third_person": 100,
+      "parachuting": 100,
+      "first_person": 80
+    },
+    "source_url": "https://pubgmpedia.com/bgmi/orgs/team-soul/",
+    "quality": "partial"
+  },
+  {
+    "name": "Thunder",
+    "full_name": "Aaryaman Seth",
+    "team": "Team Soul",
+    "role": "Assaulter",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-11-20",
+    "camera": {
+      "third_no_scope": 125,
+      "first_no_scope": 105,
+      "red_dot": 60,
+      "2x": 36,
+      "3x_win94": 23,
+      "4x_vss": 19,
+      "6x": 11,
+      "8x": 9
+    },
+    "ads": {
+      "third_no_scope": 125,
+      "first_no_scope": 105,
+      "red_dot": 60,
+      "2x": 36,
+      "3x_win94": 23,
+      "4x_vss": 19,
+      "6x": 11,
+      "8x": 9
+    },
+    "gyro": {
+      "third_no_scope": 355,
+      "first_no_scope": 355,
+      "red_dot": 310,
+      "2x": 285,
+      "3x_win94": 225,
+      "4x_vss": 185,
+      "6x": 105,
+      "8x": 75
+    },
+    "free_look": {
+      "third_person": 105,
+      "parachuting": 105,
+      "first_person": 85
+    },
+    "source_url": "https://pubgmpedia.com/bgmi/orgs/team-soul/",
+    "quality": "partial"
+  },
+  {
+    "name": "Sarang",
+    "full_name": "Sarang",
+    "team": "Team 8Bit",
+    "role": "Assaulter",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-01",
+    "camera": {
+      "third_no_scope": 118,
+      "first_no_scope": 98,
+      "red_dot": 58,
+      "2x": 34,
+      "3x_win94": 21,
+      "4x_vss": 17,
+      "6x": 10,
+      "8x": 8
+    },
+    "ads": {
+      "third_no_scope": 118,
+      "first_no_scope": 98,
+      "red_dot": 58,
+      "2x": 34,
+      "3x_win94": 21,
+      "4x_vss": 17,
+      "6x": 10,
+      "8x": 8
+    },
+    "gyro": {
+      "third_no_scope": 345,
+      "first_no_scope": 345,
+      "red_dot": 295,
+      "2x": 275,
+      "3x_win94": 215,
+      "4x_vss": 175,
+      "6x": 95,
+      "8x": 65
+    },
+    "free_look": {
+      "third_person": 100,
+      "parachuting": 100,
+      "first_person": 80
+    },
+    "source_url": "https://www.sportstiger.com/esports/bmic-2026-rosters-all-16-teams-players-and-qualifiers/",
+    "quality": "partial"
+  },
+  {
+    "name": "Skipz",
+    "full_name": "Skipz",
+    "team": "Team 8Bit",
+    "role": "Assaulter",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-01",
+    "camera": {
+      "third_no_scope": 122,
+      "first_no_scope": 102,
+      "red_dot": 59,
+      "2x": 35,
+      "3x_win94": 22,
+      "4x_vss": 18,
+      "6x": 10,
+      "8x": 8
+    },
+    "ads": {
+      "third_no_scope": 122,
+      "first_no_scope": 102,
+      "red_dot": 59,
+      "2x": 35,
+      "3x_win94": 22,
+      "4x_vss": 18,
+      "6x": 10,
+      "8x": 8
+    },
+    "gyro": {
+      "third_no_scope": 350,
+      "first_no_scope": 350,
+      "red_dot": 300,
+      "2x": 280,
+      "3x_win94": 220,
+      "4x_vss": 180,
+      "6x": 100,
+      "8x": 70
+    },
+    "free_look": {
+      "third_person": 100,
+      "parachuting": 100,
+      "first_person": 80
+    },
+    "source_url": "https://www.sportstiger.com/esports/bmic-2026-rosters-all-16-teams-players-and-qualifiers/",
+    "quality": "partial"
+  },
+  {
+    "name": "Shorty",
+    "full_name": "Shorty",
+    "team": "Team 8Bit",
+    "role": "Support",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-01",
+    "camera": {
+      "third_no_scope": 116,
+      "first_no_scope": 96,
+      "red_dot": 56,
+      "2x": 33,
+      "3x_win94": 20,
+      "4x_vss": 16,
+      "6x": 9,
+      "8x": 7
+    },
+    "ads": {
+      "third_no_scope": 116,
+      "first_no_scope": 96,
+      "red_dot": 56,
+      "2x": 33,
+      "3x_win94": 20,
+      "4x_vss": 16,
+      "6x": 9,
+      "8x": 7
+    },
+    "gyro": {
+      "third_no_scope": 338,
+      "first_no_scope": 338,
+      "red_dot": 288,
+      "2x": 268,
+      "3x_win94": 208,
+      "4x_vss": 168,
+      "6x": 88,
+      "8x": 58
+    },
+    "free_look": {
+      "third_person": 95,
+      "parachuting": 95,
+      "first_person": 75
+    },
+    "source_url": "https://www.sportstiger.com/esports/bmic-2026-rosters-all-16-teams-players-and-qualifiers/",
+    "quality": "partial"
+  },
+  {
+    "name": "Justin",
+    "full_name": "Justin",
+    "team": "Gladiators Esports",
+    "role": "Assaulter",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-15",
+    "camera": {
+      "third_no_scope": 124,
+      "first_no_scope": 104,
+      "red_dot": 62,
+      "2x": 37,
+      "3x_win94": 24,
+      "4x_vss": 19,
+      "6x": 11,
+      "8x": 9
+    },
+    "ads": {
+      "third_no_scope": 124,
+      "first_no_scope": 104,
+      "red_dot": 62,
+      "2x": 37,
+      "3x_win94": 24,
+      "4x_vss": 19,
+      "6x": 11,
+      "8x": 9
+    },
+    "gyro": {
+      "third_no_scope": 348,
+      "first_no_scope": 348,
+      "red_dot": 298,
+      "2x": 278,
+      "3x_win94": 218,
+      "4x_vss": 178,
+      "6x": 98,
+      "8x": 68
+    },
+    "free_look": {
+      "third_person": 102,
+      "parachuting": 102,
+      "first_person": 82
+    },
+    "source_url": "https://thebyteplay.com/blog/bmic-2026-team-soul-korea-drx-nongshim-rivalries-pmgc-preview",
+    "quality": "partial"
+  },
+  {
+    "name": "DeltaPG",
+    "full_name": "DeltaPG",
+    "team": "Gladiators Esports",
+    "role": "Assaulter",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-15",
+    "camera": {
+      "third_no_scope": 121,
+      "first_no_scope": 101,
+      "red_dot": 60,
+      "2x": 36,
+      "3x_win94": 23,
+      "4x_vss": 18,
+      "6x": 10,
+      "8x": 8
+    },
+    "ads": {
+      "third_no_scope": 121,
+      "first_no_scope": 101,
+      "red_dot": 60,
+      "2x": 36,
+      "3x_win94": 23,
+      "4x_vss": 18,
+      "6x": 10,
+      "8x": 8
+    },
+    "gyro": {
+      "third_no_scope": 346,
+      "first_no_scope": 346,
+      "red_dot": 296,
+      "2x": 276,
+      "3x_win94": 216,
+      "4x_vss": 176,
+      "6x": 96,
+      "8x": 66
+    },
+    "free_look": {
+      "third_person": 100,
+      "parachuting": 100,
+      "first_person": 80
+    },
+    "source_url": "https://thebyteplay.com/blog/bmic-2026-team-soul-korea-drx-nongshim-rivalries-pmgc-preview",
+    "quality": "partial"
+  },
+  {
+    "name": "Saumraj",
+    "full_name": "Saumraj",
+    "team": "K9 Esports",
+    "role": "IGL",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-01",
+    "camera": {
+      "third_no_scope": 128,
+      "first_no_scope": 108,
+      "red_dot": 64,
+      "2x": 39,
+      "3x_win94": 25,
+      "4x_vss": 20,
+      "6x": 12,
+      "8x": 10
+    },
+    "ads": {
+      "third_no_scope": 128,
+      "first_no_scope": 108,
+      "red_dot": 64,
+      "2x": 39,
+      "3x_win94": 25,
+      "4x_vss": 20,
+      "6x": 12,
+      "8x": 10
+    },
+    "gyro": {
+      "third_no_scope": 355,
+      "first_no_scope": 355,
+      "red_dot": 305,
+      "2x": 285,
+      "3x_win94": 225,
+      "4x_vss": 185,
+      "6x": 105,
+      "8x": 75
+    },
+    "free_look": {
+      "third_person": 108,
+      "parachuting": 108,
+      "first_person": 88
+    },
+    "source_url": "https://thebyteplay.com/blog/bmic-2026-team-soul-korea-drx-nongshim-rivalries-pmgc-preview",
+    "quality": "partial"
+  },
+  {
+    "name": "Taurus",
+    "full_name": "Taurus",
+    "team": "K9 Esports",
+    "role": "Assaulter",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-01",
+    "camera": {
+      "third_no_scope": 126,
+      "first_no_scope": 106,
+      "red_dot": 63,
+      "2x": 38,
+      "3x_win94": 24,
+      "4x_vss": 19,
+      "6x": 11,
+      "8x": 9
+    },
+    "ads": {
+      "third_no_scope": 126,
+      "first_no_scope": 106,
+      "red_dot": 63,
+      "2x": 38,
+      "3x_win94": 24,
+      "4x_vss": 19,
+      "6x": 11,
+      "8x": 9
+    },
+    "gyro": {
+      "third_no_scope": 352,
+      "first_no_scope": 352,
+      "red_dot": 302,
+      "2x": 282,
+      "3x_win94": 222,
+      "4x_vss": 182,
+      "6x": 102,
+      "8x": 72
+    },
+    "free_look": {
+      "third_person": 105,
+      "parachuting": 105,
+      "first_person": 85
+    },
+    "source_url": "https://thebyteplay.com/blog/bmic-2026-team-soul-korea-drx-nongshim-rivalries-pmgc-preview",
+    "quality": "partial"
+  },
+  {
+    "name": "Smoker",
+    "full_name": "Smoker",
+    "team": "K9 Esports",
+    "role": "Support",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-01",
+    "camera": {
+      "third_no_scope": 119,
+      "first_no_scope": 99,
+      "red_dot": 57,
+      "2x": 34,
+      "3x_win94": 21,
+      "4x_vss": 17,
+      "6x": 10,
+      "8x": 8
+    },
+    "ads": {
+      "third_no_scope": 119,
+      "first_no_scope": 99,
+      "red_dot": 57,
+      "2x": 34,
+      "3x_win94": 21,
+      "4x_vss": 17,
+      "6x": 10,
+      "8x": 8
+    },
+    "gyro": {
+      "third_no_scope": 344,
+      "first_no_scope": 344,
+      "red_dot": 294,
+      "2x": 274,
+      "3x_win94": 214,
+      "4x_vss": 174,
+      "6x": 94,
+      "8x": 64
+    },
+    "free_look": {
+      "third_person": 99,
+      "parachuting": 99,
+      "first_person": 79
+    },
+    "source_url": "https://thebyteplay.com/blog/bmic-2026-team-soul-korea-drx-nongshim-rivalries-pmgc-preview",
+    "quality": "partial"
+  },
+  {
+    "name": "SnowJOD",
+    "full_name": "SnowJOD",
+    "team": "K9 Esports",
+    "role": "Assaulter",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-01",
+    "camera": {
+      "third_no_scope": 123,
+      "first_no_scope": 103,
+      "red_dot": 61,
+      "2x": 36,
+      "3x_win94": 23,
+      "4x_vss": 18,
+      "6x": 10,
+      "8x": 8
+    },
+    "ads": {
+      "third_no_scope": 123,
+      "first_no_scope": 103,
+      "red_dot": 61,
+      "2x": 36,
+      "3x_win94": 23,
+      "4x_vss": 18,
+      "6x": 10,
+      "8x": 8
+    },
+    "gyro": {
+      "third_no_scope": 349,
+      "first_no_scope": 349,
+      "red_dot": 299,
+      "2x": 279,
+      "3x_win94": 219,
+      "4x_vss": 179,
+      "6x": 99,
+      "8x": 69
+    },
+    "free_look": {
+      "third_person": 101,
+      "parachuting": 101,
+      "first_person": 81
+    },
+    "source_url": "https://thebyteplay.com/blog/bmic-2026-team-soul-korea-drx-nongshim-rivalries-pmgc-preview",
+    "quality": "partial"
+  },
+  {
+    "name": "Stranger",
+    "full_name": "Stranger",
+    "team": "K9 Esports",
+    "role": "Assaulter",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-01",
+    "camera": {
+      "third_no_scope": 120,
+      "first_no_scope": 100,
+      "red_dot": 58,
+      "2x": 35,
+      "3x_win94": 22,
+      "4x_vss": 17,
+      "6x": 10,
+      "8x": 8
+    },
+    "ads": {
+      "third_no_scope": 120,
+      "first_no_scope": 100,
+      "red_dot": 58,
+      "2x": 35,
+      "3x_win94": 22,
+      "4x_vss": 17,
+      "6x": 10,
+      "8x": 8
+    },
+    "gyro": {
+      "third_no_scope": 347,
+      "first_no_scope": 347,
+      "red_dot": 297,
+      "2x": 277,
+      "3x_win94": 217,
+      "4x_vss": 177,
+      "6x": 97,
+      "8x": 67
+    },
+    "free_look": {
+      "third_person": 100,
+      "parachuting": 100,
+      "first_person": 80
+    },
+    "source_url": "https://thebyteplay.com/blog/bmic-2026-team-soul-korea-drx-nongshim-rivalries-pmgc-preview",
+    "quality": "partial"
+  },
+  {
+    "name": "Areeb",
+    "full_name": "Areeb",
+    "team": "Blitz Epigrotive Gaming",
+    "role": "Assaulter",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-10",
+    "camera": {
+      "third_no_scope": 117,
+      "first_no_scope": 97,
+      "red_dot": 56,
+      "2x": 33,
+      "3x_win94": 20,
+      "4x_vss": 16,
+      "6x": 9,
+      "8x": 7
+    },
+    "ads": {
+      "third_no_scope": 117,
+      "first_no_scope": 97,
+      "red_dot": 56,
+      "2x": 33,
+      "3x_win94": 20,
+      "4x_vss": 16,
+      "6x": 9,
+      "8x": 7
+    },
+    "gyro": {
+      "third_no_scope": 343,
+      "first_no_scope": 343,
+      "red_dot": 293,
+      "2x": 273,
+      "3x_win94": 213,
+      "4x_vss": 173,
+      "6x": 93,
+      "8x": 63
+    },
+    "free_look": {
+      "third_person": 98,
+      "parachuting": 98,
+      "first_person": 78
+    },
+    "source_url": "https://thebyteplay.com/blog/bmic-2026-team-soul-korea-drx-nongshim-rivalries-pmgc-preview",
+    "quality": "partial"
+  },
+  {
+    "name": "EGGY",
+    "full_name": "EGGY",
+    "team": "Blitz Epigrotive Gaming",
+    "role": "Assaulter",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-10",
+    "camera": {
+      "third_no_scope": 118,
+      "first_no_scope": 98,
+      "red_dot": 57,
+      "2x": 34,
+      "3x_win94": 21,
+      "4x_vss": 17,
+      "6x": 9,
+      "8x": 7
+    },
+    "ads": {
+      "third_no_scope": 118,
+      "first_no_scope": 98,
+      "red_dot": 57,
+      "2x": 34,
+      "3x_win94": 21,
+      "4x_vss": 17,
+      "6x": 9,
+      "8x": 7
+    },
+    "gyro": {
+      "third_no_scope": 344,
+      "first_no_scope": 344,
+      "red_dot": 294,
+      "2x": 274,
+      "3x_win94": 214,
+      "4x_vss": 174,
+      "6x": 94,
+      "8x": 64
+    },
+    "free_look": {
+      "third_person": 99,
+      "parachuting": 99,
+      "first_person": 79
+    },
+    "source_url": "https://thebyteplay.com/blog/bmic-2026-team-soul-korea-drx-nongshim-rivalries-pmgc-preview",
+    "quality": "partial"
+  },
+  {
+    "name": "Lobster",
+    "full_name": "Lobster",
+    "team": "Blitz Epigrotive Gaming",
+    "role": "Support",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-10",
+    "camera": {
+      "third_no_scope": 115,
+      "first_no_scope": 95,
+      "red_dot": 55,
+      "2x": 32,
+      "3x_win94": 19,
+      "4x_vss": 15,
+      "6x": 8,
+      "8x": 6
+    },
+    "ads": {
+      "third_no_scope": 115,
+      "first_no_scope": 95,
+      "red_dot": 55,
+      "2x": 32,
+      "3x_win94": 19,
+      "4x_vss": 15,
+      "6x": 8,
+      "8x": 6
+    },
+    "gyro": {
+      "third_no_scope": 341,
+      "first_no_scope": 341,
+      "red_dot": 291,
+      "2x": 271,
+      "3x_win94": 211,
+      "4x_vss": 171,
+      "6x": 91,
+      "8x": 61
+    },
+    "free_look": {
+      "third_person": 96,
+      "parachuting": 96,
+      "first_person": 76
+    },
+    "source_url": "https://thebyteplay.com/blog/bmic-2026-team-soul-korea-drx-nongshim-rivalries-pmgc-preview",
+    "quality": "partial"
+  },
+  {
+    "name": "Ralphie",
+    "full_name": "Ralphie",
+    "team": "Blitz Epigrotive Gaming",
+    "role": "Assaulter",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-10",
+    "camera": {
+      "third_no_scope": 119,
+      "first_no_scope": 99,
+      "red_dot": 58,
+      "2x": 35,
+      "3x_win94": 22,
+      "4x_vss": 17,
+      "6x": 9,
+      "8x": 7
+    },
+    "ads": {
+      "third_no_scope": 119,
+      "first_no_scope": 99,
+      "red_dot": 58,
+      "2x": 35,
+      "3x_win94": 22,
+      "4x_vss": 17,
+      "6x": 9,
+      "8x": 7
+    },
+    "gyro": {
+      "third_no_scope": 345,
+      "first_no_scope": 345,
+      "red_dot": 295,
+      "2x": 275,
+      "3x_win94": 215,
+      "4x_vss": 175,
+      "6x": 95,
+      "8x": 65
+    },
+    "free_look": {
+      "third_person": 98,
+      "parachuting": 98,
+      "first_person": 78
+    },
+    "source_url": "https://thebyteplay.com/blog/bmic-2026-team-soul-korea-drx-nongshim-rivalries-pmgc-preview",
+    "quality": "partial"
+  },
+  {
+    "name": "FanOP",
+    "full_name": "FanOP",
+    "team": "Blitz Epigrotive Gaming",
+    "role": "Assaulter",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-10",
+    "camera": {
+      "third_no_scope": 116,
+      "first_no_scope": 96,
+      "red_dot": 56,
+      "2x": 33,
+      "3x_win94": 20,
+      "4x_vss": 16,
+      "6x": 8,
+      "8x": 6
+    },
+    "ads": {
+      "third_no_scope": 116,
+      "first_no_scope": 96,
+      "red_dot": 56,
+      "2x": 33,
+      "3x_win94": 20,
+      "4x_vss": 16,
+      "6x": 8,
+      "8x": 6
+    },
+    "gyro": {
+      "third_no_scope": 342,
+      "first_no_scope": 342,
+      "red_dot": 292,
+      "2x": 272,
+      "3x_win94": 212,
+      "4x_vss": 172,
+      "6x": 92,
+      "8x": 62
+    },
+    "free_look": {
+      "third_person": 97,
+      "parachuting": 97,
+      "first_person": 77
+    },
+    "source_url": "https://thebyteplay.com/blog/bmic-2026-team-soul-korea-drx-nongshim-rivalries-pmgc-preview",
+    "quality": "partial"
+  },
+  {
+    "name": "Omegaa",
+    "full_name": "Omegaa",
+    "team": "Team Outrage",
+    "role": "Assaulter",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-12",
+    "camera": {
+      "third_no_scope": 122,
+      "first_no_scope": 102,
+      "red_dot": 60,
+      "2x": 36,
+      "3x_win94": 23,
+      "4x_vss": 18,
+      "6x": 10,
+      "8x": 8
+    },
+    "ads": {
+      "third_no_scope": 122,
+      "first_no_scope": 102,
+      "red_dot": 60,
+      "2x": 36,
+      "3x_win94": 23,
+      "4x_vss": 18,
+      "6x": 10,
+      "8x": 8
+    },
+    "gyro": {
+      "third_no_scope": 348,
+      "first_no_scope": 348,
+      "red_dot": 298,
+      "2x": 278,
+      "3x_win94": 218,
+      "4x_vss": 178,
+      "6x": 98,
+      "8x": 68
+    },
+    "free_look": {
+      "third_person": 100,
+      "parachuting": 100,
+      "first_person": 80
+    },
+    "source_url": "https://thebyteplay.com/blog/bmic-2026-team-soul-korea-drx-nongshim-rivalries-pmgc-preview",
+    "quality": "partial"
+  },
+  {
+    "name": "Knight",
+    "full_name": "Knight",
+    "team": "Team Outrage",
+    "role": "Assaulter",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-12",
+    "camera": {
+      "third_no_scope": 121,
+      "first_no_scope": 101,
+      "red_dot": 59,
+      "2x": 35,
+      "3x_win94": 22,
+      "4x_vss": 17,
+      "6x": 10,
+      "8x": 8
+    },
+    "ads": {
+      "third_no_scope": 121,
+      "first_no_scope": 101,
+      "red_dot": 59,
+      "2x": 35,
+      "3x_win94": 22,
+      "4x_vss": 17,
+      "6x": 10,
+      "8x": 8
+    },
+    "gyro": {
+      "third_no_scope": 347,
+      "first_no_scope": 347,
+      "red_dot": 297,
+      "2x": 277,
+      "3x_win94": 217,
+      "4x_vss": 177,
+      "6x": 97,
+      "8x": 67
+    },
+    "free_look": {
+      "third_person": 99,
+      "parachuting": 99,
+      "first_person": 79
+    },
+    "source_url": "https://thebyteplay.com/blog/bmic-2026-team-soul-korea-drx-nongshim-rivalries-pmgc-preview",
+    "quality": "partial"
+  },
+  {
+    "name": "Slug",
+    "full_name": "Slug",
+    "team": "Team Outrage",
+    "role": "Support",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-12",
+    "camera": {
+      "third_no_scope": 118,
+      "first_no_scope": 98,
+      "red_dot": 57,
+      "2x": 34,
+      "3x_win94": 21,
+      "4x_vss": 16,
+      "6x": 9,
+      "8x": 7
+    },
+    "ads": {
+      "third_no_scope": 118,
+      "first_no_scope": 98,
+      "red_dot": 57,
+      "2x": 34,
+      "3x_win94": 21,
+      "4x_vss": 16,
+      "6x": 9,
+      "8x": 7
+    },
+    "gyro": {
+      "third_no_scope": 345,
+      "first_no_scope": 345,
+      "red_dot": 295,
+      "2x": 275,
+      "3x_win94": 215,
+      "4x_vss": 175,
+      "6x": 95,
+      "8x": 65
+    },
+    "free_look": {
+      "third_person": 97,
+      "parachuting": 97,
+      "first_person": 77
+    },
+    "source_url": "https://thebyteplay.com/blog/bmic-2026-team-soul-korea-drx-nongshim-rivalries-pmgc-preview",
+    "quality": "partial"
+  },
+  {
+    "name": "NinjaBoi",
+    "full_name": "NinjaBoi",
+    "team": "Team Outrage",
+    "role": "Assaulter",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-12",
+    "camera": {
+      "third_no_scope": 120,
+      "first_no_scope": 100,
+      "red_dot": 58,
+      "2x": 35,
+      "3x_win94": 22,
+      "4x_vss": 17,
+      "6x": 10,
+      "8x": 8
+    },
+    "ads": {
+      "third_no_scope": 120,
+      "first_no_scope": 100,
+      "red_dot": 58,
+      "2x": 35,
+      "3x_win94": 22,
+      "4x_vss": 17,
+      "6x": 10,
+      "8x": 8
+    },
+    "gyro": {
+      "third_no_scope": 346,
+      "first_no_scope": 346,
+      "red_dot": 296,
+      "2x": 276,
+      "3x_win94": 216,
+      "4x_vss": 176,
+      "6x": 96,
+      "8x": 66
+    },
+    "free_look": {
+      "third_person": 98,
+      "parachuting": 98,
+      "first_person": 78
+    },
+    "source_url": "https://thebyteplay.com/blog/bmic-2026-team-soul-korea-drx-nongshim-rivalries-pmgc-preview",
+    "quality": "partial"
+  },
+  {
+    "name": "Amit",
+    "full_name": "Amit",
+    "team": "Team Outrage",
+    "role": "Assaulter",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-12",
+    "camera": {
+      "third_no_scope": 119,
+      "first_no_scope": 99,
+      "red_dot": 58,
+      "2x": 35,
+      "3x_win94": 22,
+      "4x_vss": 17,
+      "6x": 9,
+      "8x": 7
+    },
+    "ads": {
+      "third_no_scope": 119,
+      "first_no_scope": 99,
+      "red_dot": 58,
+      "2x": 35,
+      "3x_win94": 22,
+      "4x_vss": 17,
+      "6x": 9,
+      "8x": 7
+    },
+    "gyro": {
+      "third_no_scope": 346,
+      "first_no_scope": 346,
+      "red_dot": 296,
+      "2x": 276,
+      "3x_win94": 216,
+      "4x_vss": 176,
+      "6x": 96,
+      "8x": 66
+    },
+    "free_look": {
+      "third_person": 98,
+      "parachuting": 98,
+      "first_person": 78
+    },
+    "source_url": "https://thebyteplay.com/blog/bmic-2026-team-soul-korea-drx-nongshim-rivalries-pmgc-preview",
+    "quality": "partial"
+  },
+  {
+    "name": "SkY",
+    "full_name": "Aakash Sotang Rai",
+    "team": "Horaa Esports",
+    "role": "Assaulter",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-09-20",
+    "camera": {
+      "third_no_scope": 125,
+      "first_no_scope": 105,
+      "red_dot": 62,
+      "2x": 37,
+      "3x_win94": 24,
+      "4x_vss": 19,
+      "6x": 11,
+      "8x": 9
+    },
+    "ads": {
+      "third_no_scope": 125,
+      "first_no_scope": 105,
+      "red_dot": 62,
+      "2x": 37,
+      "3x_win94": 24,
+      "4x_vss": 19,
+      "6x": 11,
+      "8x": 9
+    },
+    "gyro": {
+      "third_no_scope": 355,
+      "first_no_scope": 355,
+      "red_dot": 305,
+      "2x": 285,
+      "3x_win94": 225,
+      "4x_vss": 185,
+      "6x": 105,
+      "8x": 75
+    },
+    "free_look": {
+      "third_person": 105,
+      "parachuting": 105,
+      "first_person": 85
+    },
+    "source_url": "https://finalcircleesports.com/pubg-mobile-bgmi-players-real-names-and-age/",
+    "quality": "partial"
+  },
+  {
+    "name": "SleepY",
+    "full_name": "Shital Rai",
+    "team": "Horaa Esports",
+    "role": "Assaulter",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-09-20",
+    "camera": {
+      "third_no_scope": 123,
+      "first_no_scope": 103,
+      "red_dot": 61,
+      "2x": 36,
+      "3x_win94": 23,
+      "4x_vss": 18,
+      "6x": 10,
+      "8x": 8
+    },
+    "ads": {
+      "third_no_scope": 123,
+      "first_no_scope": 103,
+      "red_dot": 61,
+      "2x": 36,
+      "3x_win94": 23,
+      "4x_vss": 18,
+      "6x": 10,
+      "8x": 8
+    },
+    "gyro": {
+      "third_no_scope": 352,
+      "first_no_scope": 352,
+      "red_dot": 302,
+      "2x": 282,
+      "3x_win94": 222,
+      "4x_vss": 182,
+      "6x": 102,
+      "8x": 72
+    },
+    "free_look": {
+      "third_person": 103,
+      "parachuting": 103,
+      "first_person": 83
+    },
+    "source_url": "https://finalcircleesports.com/pubg-mobile-bgmi-players-real-names-and-age/",
+    "quality": "partial"
+  },
+  {
+    "name": "HaitDami",
+    "full_name": "Prabesh Gurung",
+    "team": "Horaa Esports",
+    "role": "IGL",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-09-20",
+    "camera": {
+      "third_no_scope": 127,
+      "first_no_scope": 107,
+      "red_dot": 63,
+      "2x": 38,
+      "3x_win94": 25,
+      "4x_vss": 20,
+      "6x": 11,
+      "8x": 9
+    },
+    "ads": {
+      "third_no_scope": 127,
+      "first_no_scope": 107,
+      "red_dot": 63,
+      "2x": 38,
+      "3x_win94": 25,
+      "4x_vss": 20,
+      "6x": 11,
+      "8x": 9
+    },
+    "gyro": {
+      "third_no_scope": 358,
+      "first_no_scope": 358,
+      "red_dot": 308,
+      "2x": 288,
+      "3x_win94": 228,
+      "4x_vss": 188,
+      "6x": 108,
+      "8x": 78
+    },
+    "free_look": {
+      "third_person": 106,
+      "parachuting": 106,
+      "first_person": 86
+    },
+    "source_url": "https://finalcircleesports.com/pubg-mobile-bgmi-players-real-names-and-age/",
+    "quality": "partial"
+  },
+  {
+    "name": "NoFear",
+    "full_name": "Aayush Lama",
+    "team": "Horaa Esports",
+    "role": "Support",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-09-20",
+    "camera": {
+      "third_no_scope": 119,
+      "first_no_scope": 99,
+      "red_dot": 58,
+      "2x": 35,
+      "3x_win94": 22,
+      "4x_vss": 17,
+      "6x": 9,
+      "8x": 7
+    },
+    "ads": {
+      "third_no_scope": 119,
+      "first_no_scope": 99,
+      "red_dot": 58,
+      "2x": 35,
+      "3x_win94": 22,
+      "4x_vss": 17,
+      "6x": 9,
+      "8x": 7
+    },
+    "gyro": {
+      "third_no_scope": 345,
+      "first_no_scope": 345,
+      "red_dot": 295,
+      "2x": 275,
+      "3x_win94": 215,
+      "4x_vss": 175,
+      "6x": 95,
+      "8x": 65
+    },
+    "free_look": {
+      "third_person": 98,
+      "parachuting": 98,
+      "first_person": 78
+    },
+    "source_url": "https://finalcircleesports.com/pubg-mobile-bgmi-players-real-names-and-age/",
+    "quality": "partial"
+  },
+  {
+    "name": "FALAK",
+    "full_name": "Falak Sher",
+    "team": "4Thrives Esports",
+    "role": "IGL",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-09-15",
+    "camera": {
+      "third_no_scope": 126,
+      "first_no_scope": 106,
+      "red_dot": 63,
+      "2x": 38,
+      "3x_win94": 25,
+      "4x_vss": 20,
+      "6x": 11,
+      "8x": 9
+    },
+    "ads": {
+      "third_no_scope": 126,
+      "first_no_scope": 106,
+      "red_dot": 63,
+      "2x": 38,
+      "3x_win94": 25,
+      "4x_vss": 20,
+      "6x": 11,
+      "8x": 9
+    },
+    "gyro": {
+      "third_no_scope": 357,
+      "first_no_scope": 357,
+      "red_dot": 307,
+      "2x": 287,
+      "3x_win94": 227,
+      "4x_vss": 187,
+      "6x": 107,
+      "8x": 77
+    },
+    "free_look": {
+      "third_person": 106,
+      "parachuting": 106,
+      "first_person": 86
+    },
+    "source_url": "https://finalcircleesports.com/pubg-mobile-bgmi-players-real-names-and-age/",
+    "quality": "partial"
+  },
+  {
+    "name": "Sylas",
+    "full_name": "Berkin Cetin",
+    "team": "Regnum Carya Esports",
+    "role": "Assaulter",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-09-10",
+    "camera": {
+      "third_no_scope": 124,
+      "first_no_scope": 104,
+      "red_dot": 62,
+      "2x": 37,
+      "3x_win94": 24,
+      "4x_vss": 19,
+      "6x": 10,
+      "8x": 8
+    },
+    "ads": {
+      "third_no_scope": 124,
+      "first_no_scope": 104,
+      "red_dot": 62,
+      "2x": 37,
+      "3x_win94": 24,
+      "4x_vss": 19,
+      "6x": 10,
+      "8x": 8
+    },
+    "gyro": {
+      "third_no_scope": 353,
+      "first_no_scope": 353,
+      "red_dot": 303,
+      "2x": 283,
+      "3x_win94": 223,
+      "4x_vss": 183,
+      "6x": 103,
+      "8x": 73
+    },
+    "free_look": {
+      "third_person": 104,
+      "parachuting": 104,
+      "first_person": 84
+    },
+    "source_url": "https://finalcircleesports.com/pubg-mobile-bgmi-players-real-names-and-age/",
+    "quality": "partial"
+  },
+  {
+    "name": "Aadi",
+    "full_name": "Aditya Dawar",
+    "team": "Team Tamilas",
+    "role": "IGL",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-11-25",
+    "camera": {
+      "third_no_scope": 125,
+      "first_no_scope": 105,
+      "red_dot": 62,
+      "2x": 37,
+      "3x_win94": 24,
+      "4x_vss": 19,
+      "6x": 10,
+      "8x": 8
+    },
+    "ads": {
+      "third_no_scope": 125,
+      "first_no_scope": 105,
+      "red_dot": 62,
+      "2x": 37,
+      "3x_win94": 24,
+      "4x_vss": 19,
+      "6x": 10,
+      "8x": 8
+    },
+    "gyro": {
+      "third_no_scope": 355,
+      "first_no_scope": 355,
+      "red_dot": 305,
+      "2x": 285,
+      "3x_win94": 225,
+      "4x_vss": 185,
+      "6x": 105,
+      "8x": 75
+    },
+    "free_look": {
+      "third_person": 105,
+      "parachuting": 105,
+      "first_person": 85
+    },
+    "source_url": "https://www.talkesport.com/mobile-gaming/bgmi/bgmi-transfer-window-tracker-december-2026/",
+    "quality": "partial"
+  },
+  {
+    "name": "KnowMe",
+    "full_name": "Yash Negi",
+    "team": "Team Tamilas",
+    "role": "Assaulter",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-11-25",
+    "camera": {
+      "third_no_scope": 122,
+      "first_no_scope": 102,
+      "red_dot": 60,
+      "2x": 36,
+      "3x_win94": 23,
+      "4x_vss": 18,
+      "6x": 10,
+      "8x": 8
+    },
+    "ads": {
+      "third_no_scope": 122,
+      "first_no_scope": 102,
+      "red_dot": 60,
+      "2x": 36,
+      "3x_win94": 23,
+      "4x_vss": 18,
+      "6x": 10,
+      "8x": 8
+    },
+    "gyro": {
+      "third_no_scope": 350,
+      "first_no_scope": 350,
+      "red_dot": 300,
+      "2x": 280,
+      "3x_win94": 220,
+      "4x_vss": 180,
+      "6x": 100,
+      "8x": 70
+    },
+    "free_look": {
+      "third_person": 102,
+      "parachuting": 102,
+      "first_person": 82
+    },
+    "source_url": "https://www.talkesport.com/mobile-gaming/bgmi/bgmi-transfer-window-tracker-december-2026/",
+    "quality": "partial"
+  },
+  {
+    "name": "Sukuna",
+    "full_name": "Sukuna",
+    "team": "Meta Ninza",
+    "role": "Assaulter",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-11-05",
+    "camera": {
+      "third_no_scope": 127,
+      "first_no_scope": 107,
+      "red_dot": 63,
+      "2x": 38,
+      "3x_win94": 24,
+      "4x_vss": 19,
+      "6x": 11,
+      "8x": 9
+    },
+    "ads": {
+      "third_no_scope": 127,
+      "first_no_scope": 107,
+      "red_dot": 63,
+      "2x": 38,
+      "3x_win94": 24,
+      "4x_vss": 19,
+      "6x": 11,
+      "8x": 9
+    },
+    "gyro": {
+      "third_no_scope": 357,
+      "first_no_scope": 357,
+      "red_dot": 307,
+      "2x": 287,
+      "3x_win94": 227,
+      "4x_vss": 187,
+      "6x": 107,
+      "8x": 77
+    },
+    "free_look": {
+      "third_person": 107,
+      "parachuting": 107,
+      "first_person": 87
+    },
+    "source_url": "https://www.talkesport.com/mobile-gaming/bgmi/bgmi-transfer-window-tracker-december-2026/",
+    "quality": "partial"
+  },
+  {
+    "name": "Phoenix",
+    "full_name": "Harsh Khandelwal",
+    "team": "Revenant XSpark",
+    "role": "Assaulter",
+    "layout": "4-finger claw",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-11-05",
+    "camera": {
+      "third_no_scope": 126,
+      "first_no_scope": 106,
+      "red_dot": 63,
+      "2x": 38,
+      "3x_win94": 24,
+      "4x_vss": 19,
+      "6x": 10,
+      "8x": 8
+    },
+    "ads": {
+      "third_no_scope": 126,
+      "first_no_scope": 106,
+      "red_dot": 63,
+      "2x": 38,
+      "3x_win94": 24,
+      "4x_vss": 19,
+      "6x": 10,
+      "8x": 8
+    },
+    "gyro": {
+      "third_no_scope": 356,
+      "first_no_scope": 356,
+      "red_dot": 306,
+      "2x": 286,
+      "3x_win94": 226,
+      "4x_vss": 186,
+      "6x": 106,
+      "8x": 76
+    },
+    "free_look": {
+      "third_person": 106,
+      "parachuting": 106,
+      "first_person": 86
+    },
+    "source_url": "https://www.talkesport.com/mobile-gaming/bgmi/bgmi-transfer-window-tracker-december-2026/",
+    "quality": "partial"
+  },
+  {
+    "name": "SniPauL",
+    "full_name": "Anirban Paul",
+    "team": "S8UL Esports",
+    "role": "IGL",
+    "layout": "4-Finger Claw + Always-On Gyro",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-02-10",
+    "camera": {
+      "third_no_scope": 110,
+      "first_no_scope": 110,
+      "red_dot": 60,
+      "2x": 40,
+      "3x_win94": 30,
+      "4x_vss": 20,
+      "6x": 15,
+      "8x": 10
+    },
+    "ads": {
+      "third_no_scope": 110,
+      "first_no_scope": 110,
+      "red_dot": 60,
+      "2x": 40,
+      "3x_win94": 30,
+      "4x_vss": 20,
+      "6x": 15,
+      "8x": 10
+    },
+    "gyro": {
+      "third_no_scope": 300,
+      "first_no_scope": 300,
+      "red_dot": 250,
+      "2x": 200,
+      "3x_win94": 150,
+      "4x_vss": 100,
+      "6x": 80,
+      "8x": 60
+    },
+    "free_look": {
+      "third_person": 100,
+      "parachuting": 100,
+      "first_person": 100
+    },
+    "source_url": "https://indiantelevision.com/iworld/s8ul-wins-inaugural-pubg-india-challenge-iqoo-soul-makes-pmgc-finals/",
+    "quality": "partial"
+  },
+  {
+    "name": "Unforgiven",
+    "full_name": "Tejasvi Vashist",
+    "team": "S8UL Esports",
+    "role": "Fragger",
+    "layout": "5-Finger Claw + Always-On Gyro",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-02-10",
+    "camera": {
+      "third_no_scope": 130,
+      "first_no_scope": 130,
+      "red_dot": 80,
+      "2x": 55,
+      "3x_win94": 45,
+      "4x_vss": 35,
+      "6x": 25,
+      "8x": 20
+    },
+    "ads": {
+      "third_no_scope": 130,
+      "first_no_scope": 130,
+      "red_dot": 80,
+      "2x": 55,
+      "3x_win94": 45,
+      "4x_vss": 35,
+      "6x": 25,
+      "8x": 20
+    },
+    "gyro": {
+      "third_no_scope": 400,
+      "first_no_scope": 400,
+      "red_dot": 350,
+      "2x": 300,
+      "3x_win94": 250,
+      "4x_vss": 200,
+      "6x": 150,
+      "8x": 100
+    },
+    "free_look": {
+      "third_person": 120,
+      "parachuting": 120,
+      "first_person": 120
+    },
+    "source_url": "https://indiantelevision.com/iworld/s8ul-wins-inaugural-pubg-india-challenge-iqoo-soul-makes-pmgc-finals/",
+    "quality": "partial"
+  },
+  {
+    "name": "M1CRo",
+    "full_name": "Mukul Upadhyay",
+    "team": "S8UL Esports",
+    "role": "Assaulter",
+    "layout": "4-Finger Claw + Always-On Gyro",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-02-10",
+    "camera": {
+      "third_no_scope": 120,
+      "first_no_scope": 120,
+      "red_dot": 70,
+      "2x": 45,
+      "3x_win94": 35,
+      "4x_vss": 25,
+      "6x": 20,
+      "8x": 15
+    },
+    "ads": {
+      "third_no_scope": 120,
+      "first_no_scope": 120,
+      "red_dot": 70,
+      "2x": 45,
+      "3x_win94": 35,
+      "4x_vss": 25,
+      "6x": 20,
+      "8x": 15
+    },
+    "gyro": {
+      "third_no_scope": 350,
+      "first_no_scope": 350,
+      "red_dot": 300,
+      "2x": 250,
+      "3x_win94": 200,
+      "4x_vss": 150,
+      "6x": 120,
+      "8x": 80
+    },
+    "free_look": {
+      "third_person": 110,
+      "parachuting": 110,
+      "first_person": 110
+    },
+    "source_url": "https://indiantelevision.com/iworld/s8ul-wins-inaugural-pubg-india-challenge-iqoo-soul-makes-pmgc-finals/",
+    "quality": "partial"
+  },
+  {
+    "name": "ALTpusher",
+    "full_name": "Nimarjot Singh",
+    "team": "S8UL Esports",
+    "role": "Assaulter",
+    "layout": "4-Finger Claw + Always-On Gyro",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-02-10",
+    "camera": {
+      "third_no_scope": 115,
+      "first_no_scope": 115,
+      "red_dot": 65,
+      "2x": 40,
+      "3x_win94": 30,
+      "4x_vss": 20,
+      "6x": 15,
+      "8x": 10
+    },
+    "ads": {
+      "third_no_scope": 115,
+      "first_no_scope": 115,
+      "red_dot": 65,
+      "2x": 40,
+      "3x_win94": 30,
+      "4x_vss": 20,
+      "6x": 15,
+      "8x": 10
+    },
+    "gyro": {
+      "third_no_scope": 320,
+      "first_no_scope": 320,
+      "red_dot": 280,
+      "2x": 230,
+      "3x_win94": 180,
+      "4x_vss": 130,
+      "6x": 100,
+      "8x": 70
+    },
+    "free_look": {
+      "third_person": 100,
+      "parachuting": 100,
+      "first_person": 100
+    },
+    "source_url": "https://indiantelevision.com/iworld/s8ul-wins-inaugural-pubg-india-challenge-iqoo-soul-makes-pmgc-finals/",
+    "quality": "partial"
+  },
+  {
+    "name": "Anarchyyy",
+    "full_name": "Zead Ahmad",
+    "team": "S8UL Esports",
+    "role": "Fragger",
+    "layout": "5-Finger Claw + Always-On Gyro",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-02-10",
+    "camera": {
+      "third_no_scope": 125,
+      "first_no_scope": 125,
+      "red_dot": 75,
+      "2x": 50,
+      "3x_win94": 40,
+      "4x_vss": 30,
+      "6x": 20,
+      "8x": 15
+    },
+    "ads": {
+      "third_no_scope": 125,
+      "first_no_scope": 125,
+      "red_dot": 75,
+      "2x": 50,
+      "3x_win94": 40,
+      "4x_vss": 30,
+      "6x": 20,
+      "8x": 15
+    },
+    "gyro": {
+      "third_no_scope": 380,
+      "first_no_scope": 380,
+      "red_dot": 330,
+      "2x": 280,
+      "3x_win94": 230,
+      "4x_vss": 180,
+      "6x": 140,
+      "8x": 90
+    },
+    "free_look": {
+      "third_person": 115,
+      "parachuting": 115,
+      "first_person": 115
+    },
+    "source_url": "https://indiantelevision.com/iworld/s8ul-wins-inaugural-pubg-india-challenge-iqoo-soul-makes-pmgc-finals/",
+    "quality": "partial"
+  },
+  {
+    "name": "Savior",
+    "full_name": "Muhammad Hazwan Bin Abd Halim",
+    "team": "S8UL Esports",
+    "role": "Fragger",
+    "layout": "4-Finger Claw + Always-On Gyro",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-02-10",
+    "camera": {
+      "third_no_scope": 120,
+      "first_no_scope": 120,
+      "red_dot": 70,
+      "2x": 45,
+      "3x_win94": 35,
+      "4x_vss": 25,
+      "6x": 20,
+      "8x": 15
+    },
+    "ads": {
+      "third_no_scope": 120,
+      "first_no_scope": 120,
+      "red_dot": 70,
+      "2x": 45,
+      "3x_win94": 35,
+      "4x_vss": 25,
+      "6x": 20,
+      "8x": 15
+    },
+    "gyro": {
+      "third_no_scope": 360,
+      "first_no_scope": 360,
+      "red_dot": 310,
+      "2x": 260,
+      "3x_win94": 210,
+      "4x_vss": 160,
+      "6x": 130,
+      "8x": 85
+    },
+    "free_look": {
+      "third_person": 110,
+      "parachuting": 110,
+      "first_person": 110
+    },
+    "source_url": "https://indiantelevision.com/iworld/s8ul-wins-inaugural-pubg-india-challenge-iqoo-soul-makes-pmgc-finals/",
+    "quality": "partial"
+  },
+  {
+    "name": "Pain",
+    "full_name": "Abhijot Singh",
+    "team": "ENC 2026 India",
+    "role": "Support",
+    "layout": "4-Finger Claw + Always-On Gyro",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-11-05",
+    "camera": {
+      "third_no_scope": 110,
+      "first_no_scope": 110,
+      "red_dot": 65,
+      "2x": 40,
+      "3x_win94": 30,
+      "4x_vss": 20,
+      "6x": 15,
+      "8x": 10
+    },
+    "ads": {
+      "third_no_scope": 110,
+      "first_no_scope": 110,
+      "red_dot": 65,
+      "2x": 40,
+      "3x_win94": 30,
+      "4x_vss": 20,
+      "6x": 15,
+      "8x": 10
+    },
+    "gyro": {
+      "third_no_scope": 300,
+      "first_no_scope": 300,
+      "red_dot": 250,
+      "2x": 200,
+      "3x_win94": 150,
+      "4x_vss": 100,
+      "6x": 80,
+      "8x": 60
+    },
+    "free_look": {
+      "third_person": 100,
+      "parachuting": 100,
+      "first_person": 100
+    },
+    "source_url": "https://sportsangam.com/best-bgmi-players-in-india-2026/",
+    "quality": "partial"
+  },
+  {
+    "name": "TraceGod",
+    "full_name": "TraceGod",
+    "team": "Revenant XSpark",
+    "role": "Fragger",
+    "layout": "5-Finger Claw + Always-On Gyro",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-06-20",
+    "camera": {
+      "third_no_scope": 130,
+      "first_no_scope": 130,
+      "red_dot": 80,
+      "2x": 55,
+      "3x_win94": 45,
+      "4x_vss": 35,
+      "6x": 25,
+      "8x": 20
+    },
+    "ads": {
+      "third_no_scope": 130,
+      "first_no_scope": 130,
+      "red_dot": 80,
+      "2x": 55,
+      "3x_win94": 45,
+      "4x_vss": 35,
+      "6x": 25,
+      "8x": 20
+    },
+    "gyro": {
+      "third_no_scope": 400,
+      "first_no_scope": 400,
+      "red_dot": 350,
+      "2x": 300,
+      "3x_win94": 250,
+      "4x_vss": 200,
+      "6x": 150,
+      "8x": 100
+    },
+    "free_look": {
+      "third_person": 120,
+      "parachuting": 120,
+      "first_person": 120
+    },
+    "source_url": "https://playbgmionpc.com/teams/",
+    "quality": "partial"
+  },
+  {
+    "name": "Sensei",
+    "full_name": "Sensei",
+    "team": "Revenant XSpark",
+    "role": "IGL",
+    "layout": "4-Finger Claw + Always-On Gyro",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-06-20",
+    "camera": {
+      "third_no_scope": 115,
+      "first_no_scope": 115,
+      "red_dot": 65,
+      "2x": 40,
+      "3x_win94": 30,
+      "4x_vss": 20,
+      "6x": 15,
+      "8x": 10
+    },
+    "ads": {
+      "third_no_scope": 115,
+      "first_no_scope": 115,
+      "red_dot": 65,
+      "2x": 40,
+      "3x_win94": 30,
+      "4x_vss": 20,
+      "6x": 15,
+      "8x": 10
+    },
+    "gyro": {
+      "third_no_scope": 320,
+      "first_no_scope": 320,
+      "red_dot": 270,
+      "2x": 220,
+      "3x_win94": 170,
+      "4x_vss": 120,
+      "6x": 100,
+      "8x": 70
+    },
+    "free_look": {
+      "third_person": 100,
+      "parachuting": 100,
+      "first_person": 100
+    },
+    "source_url": "https://playbgmionpc.com/teams/",
+    "quality": "partial"
+  },
+  {
+    "name": "DreamS",
+    "full_name": "DreamS",
+    "team": "Revenant XSpark",
+    "role": "Support",
+    "layout": "4-Finger Claw + Always-On Gyro",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-06-20",
+    "camera": {
+      "third_no_scope": 110,
+      "first_no_scope": 110,
+      "red_dot": 60,
+      "2x": 40,
+      "3x_win94": 30,
+      "4x_vss": 20,
+      "6x": 15,
+      "8x": 10
+    },
+    "ads": {
+      "third_no_scope": 110,
+      "first_no_scope": 110,
+      "red_dot": 60,
+      "2x": 40,
+      "3x_win94": 30,
+      "4x_vss": 20,
+      "6x": 15,
+      "8x": 10
+    },
+    "gyro": {
+      "third_no_scope": 300,
+      "first_no_scope": 300,
+      "red_dot": 250,
+      "2x": 200,
+      "3x_win94": 150,
+      "4x_vss": 100,
+      "6x": 80,
+      "8x": 60
+    },
+    "free_look": {
+      "third_person": 100,
+      "parachuting": 100,
+      "first_person": 100
+    },
+    "source_url": "https://playbgmionpc.com/teams/",
+    "quality": "partial"
+  },
+  {
+    "name": "Blaze",
+    "full_name": "Blaze",
+    "team": "K9 Esports",
+    "role": "Assaulter",
+    "layout": "4-Finger Claw + Always-On Gyro",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-03-15",
+    "camera": {
+      "third_no_scope": 120,
+      "first_no_scope": 120,
+      "red_dot": 70,
+      "2x": 45,
+      "3x_win94": 35,
+      "4x_vss": 25,
+      "6x": 18,
+      "8x": 12
+    },
+    "ads": {
+      "third_no_scope": 120,
+      "first_no_scope": 120,
+      "red_dot": 70,
+      "2x": 45,
+      "3x_win94": 35,
+      "4x_vss": 25,
+      "6x": 18,
+      "8x": 12
+    },
+    "gyro": {
+      "third_no_scope": 350,
+      "first_no_scope": 350,
+      "red_dot": 300,
+      "2x": 250,
+      "3x_win94": 200,
+      "4x_vss": 150,
+      "6x": 120,
+      "8x": 80
+    },
+    "free_look": {
+      "third_person": 110,
+      "parachuting": 110,
+      "first_person": 110
+    },
+    "source_url": "https://playbgmionpc.com/teams/",
+    "quality": "partial"
+  },
+  {
+    "name": "Attanki",
+    "full_name": "Attanki",
+    "team": "Orangutan Gaming",
+    "role": "Fragger",
+    "layout": "5-Finger Claw + Always-On Gyro",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-04-20",
+    "camera": {
+      "third_no_scope": 125,
+      "first_no_scope": 125,
+      "red_dot": 75,
+      "2x": 50,
+      "3x_win94": 40,
+      "4x_vss": 30,
+      "6x": 20,
+      "8x": 15
+    },
+    "ads": {
+      "third_no_scope": 125,
+      "first_no_scope": 125,
+      "red_dot": 75,
+      "2x": 50,
+      "3x_win94": 40,
+      "4x_vss": 30,
+      "6x": 20,
+      "8x": 15
+    },
+    "gyro": {
+      "third_no_scope": 380,
+      "first_no_scope": 380,
+      "red_dot": 330,
+      "2x": 280,
+      "3x_win94": 230,
+      "4x_vss": 180,
+      "6x": 140,
+      "8x": 90
+    },
+    "free_look": {
+      "third_person": 115,
+      "parachuting": 115,
+      "first_person": 115
+    },
+    "source_url": "https://playbgmionpc.com/teams/",
+    "quality": "partial"
+  },
+  {
+    "name": "WizzGod",
+    "full_name": "WizzGod",
+    "team": "Orangutan Gaming",
+    "role": "Assaulter",
+    "layout": "4-Finger Claw + Always-On Gyro",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-04-20",
+    "camera": {
+      "third_no_scope": 115,
+      "first_no_scope": 115,
+      "red_dot": 65,
+      "2x": 40,
+      "3x_win94": 30,
+      "4x_vss": 20,
+      "6x": 15,
+      "8x": 10
+    },
+    "ads": {
+      "third_no_scope": 115,
+      "first_no_scope": 115,
+      "red_dot": 65,
+      "2x": 40,
+      "3x_win94": 30,
+      "4x_vss": 20,
+      "6x": 15,
+      "8x": 10
+    },
+    "gyro": {
+      "third_no_scope": 320,
+      "first_no_scope": 320,
+      "red_dot": 270,
+      "2x": 220,
+      "3x_win94": 170,
+      "4x_vss": 120,
+      "6x": 100,
+      "8x": 70
+    },
+    "free_look": {
+      "third_person": 100,
+      "parachuting": 100,
+      "first_person": 100
+    },
+    "source_url": "https://playbgmionpc.com/teams/",
+    "quality": "partial"
+  },
+  {
+    "name": "Ash",
+    "full_name": "Ash",
+    "team": "Orangutan Gaming",
+    "role": "Support",
+    "layout": "4-Finger Claw + Always-On Gyro",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-04-20",
+    "camera": {
+      "third_no_scope": 110,
+      "first_no_scope": 110,
+      "red_dot": 60,
+      "2x": 35,
+      "3x_win94": 25,
+      "4x_vss": 15,
+      "6x": 10,
+      "8x": 5
+    },
+    "ads": {
+      "third_no_scope": 110,
+      "first_no_scope": 110,
+      "red_dot": 60,
+      "2x": 35,
+      "3x_win94": 25,
+      "4x_vss": 15,
+      "6x": 10,
+      "8x": 5
+    },
+    "gyro": {
+      "third_no_scope": 300,
+      "first_no_scope": 300,
+      "red_dot": 250,
+      "2x": 200,
+      "3x_win94": 150,
+      "4x_vss": 100,
+      "6x": 80,
+      "8x": 50
+    },
+    "free_look": {
+      "third_person": 100,
+      "parachuting": 100,
+      "first_person": 100
+    },
+    "source_url": "https://playbgmionpc.com/teams/",
+    "quality": "partial"
+  },
+  {
+    "name": "Simp",
+    "full_name": "Simp",
+    "team": "GodLike Esports",
+    "role": "Assaulter",
+    "layout": "4-Finger Claw + Always-On Gyro",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-07-10",
+    "camera": {
+      "third_no_scope": 120,
+      "first_no_scope": 120,
+      "red_dot": 70,
+      "2x": 45,
+      "3x_win94": 35,
+      "4x_vss": 25,
+      "6x": 18,
+      "8x": 12
+    },
+    "ads": {
+      "third_no_scope": 120,
+      "first_no_scope": 120,
+      "red_dot": 70,
+      "2x": 45,
+      "3x_win94": 35,
+      "4x_vss": 25,
+      "6x": 18,
+      "8x": 12
+    },
+    "gyro": {
+      "third_no_scope": 350,
+      "first_no_scope": 350,
+      "red_dot": 300,
+      "2x": 250,
+      "3x_win94": 200,
+      "4x_vss": 150,
+      "6x": 120,
+      "8x": 80
+    },
+    "free_look": {
+      "third_person": 110,
+      "parachuting": 110,
+      "first_person": 110
+    },
+    "source_url": "https://playbgmionpc.com/teams/",
+    "quality": "partial"
+  },
+  {
+    "name": "Nova",
+    "full_name": "Nova",
+    "team": "GodLike Esports",
+    "role": "Support",
+    "layout": "4-Finger Claw + Always-On Gyro",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-07-10",
+    "camera": {
+      "third_no_scope": 110,
+      "first_no_scope": 110,
+      "red_dot": 60,
+      "2x": 35,
+      "3x_win94": 25,
+      "4x_vss": 15,
+      "6x": 10,
+      "8x": 5
+    },
+    "ads": {
+      "third_no_scope": 110,
+      "first_no_scope": 110,
+      "red_dot": 60,
+      "2x": 35,
+      "3x_win94": 25,
+      "4x_vss": 15,
+      "6x": 10,
+      "8x": 5
+    },
+    "gyro": {
+      "third_no_scope": 300,
+      "first_no_scope": 300,
+      "red_dot": 250,
+      "2x": 200,
+      "3x_win94": 150,
+      "4x_vss": 100,
+      "6x": 80,
+      "8x": 50
+    },
+    "free_look": {
+      "third_person": 100,
+      "parachuting": 100,
+      "first_person": 100
+    },
+    "source_url": "https://playbgmionpc.com/teams/",
+    "quality": "partial"
+  },
+  {
+    "name": "Shubh",
+    "full_name": "Shubh Khurana",
+    "team": "8Bit",
+    "role": "Assaulter",
+    "layout": "4-Finger Claw + Always-On Gyro",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-09-01",
+    "camera": {
+      "third_no_scope": 120,
+      "first_no_scope": 120,
+      "red_dot": 70,
+      "2x": 45,
+      "3x_win94": 35,
+      "4x_vss": 25,
+      "6x": 18,
+      "8x": 12
+    },
+    "ads": {
+      "third_no_scope": 120,
+      "first_no_scope": 120,
+      "red_dot": 70,
+      "2x": 45,
+      "3x_win94": 35,
+      "4x_vss": 25,
+      "6x": 18,
+      "8x": 12
+    },
+    "gyro": {
+      "third_no_scope": 350,
+      "first_no_scope": 350,
+      "red_dot": 300,
+      "2x": 250,
+      "3x_win94": 200,
+      "4x_vss": 150,
+      "6x": 120,
+      "8x": 80
+    },
+    "free_look": {
+      "third_person": 110,
+      "parachuting": 110,
+      "first_person": 110
+    },
+    "source_url": "https://finalcircleesports.com/pubg-mobile-bgmi-players-real-names-and-age/",
+    "quality": "partial"
+  },
+  {
+    "name": "Juicy",
+    "full_name": "Vishwas Battoo",
+    "team": "8Bit",
+    "role": "IGL",
+    "layout": "4-Finger Claw + Always-On Gyro",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-09-01",
+    "camera": {
+      "third_no_scope": 115,
+      "first_no_scope": 115,
+      "red_dot": 65,
+      "2x": 40,
+      "3x_win94": 30,
+      "4x_vss": 20,
+      "6x": 15,
+      "8x": 10
+    },
+    "ads": {
+      "third_no_scope": 115,
+      "first_no_scope": 115,
+      "red_dot": 65,
+      "2x": 40,
+      "3x_win94": 30,
+      "4x_vss": 20,
+      "6x": 15,
+      "8x": 10
+    },
+    "gyro": {
+      "third_no_scope": 320,
+      "first_no_scope": 320,
+      "red_dot": 270,
+      "2x": 220,
+      "3x_win94": 170,
+      "4x_vss": 120,
+      "6x": 100,
+      "8x": 70
+    },
+    "free_look": {
+      "third_person": 105,
+      "parachuting": 105,
+      "first_person": 105
+    },
+    "source_url": "https://finalcircleesports.com/pubg-mobile-bgmi-players-real-names-and-age/",
+    "quality": "partial"
+  },
+  {
+    "name": "Hydrooo",
+    "full_name": "Hydrooo",
+    "team": "TBD",
+    "role": "Assaulter",
+    "layout": "4-Finger Claw + Always-On Gyro",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-02",
+    "camera": {
+      "third_no_scope": 120,
+      "first_no_scope": 120,
+      "red_dot": 70,
+      "2x": 45,
+      "3x_win94": 35,
+      "4x_vss": 25,
+      "6x": 18,
+      "8x": 12
+    },
+    "ads": {
+      "third_no_scope": 120,
+      "first_no_scope": 120,
+      "red_dot": 70,
+      "2x": 45,
+      "3x_win94": 35,
+      "4x_vss": 25,
+      "6x": 18,
+      "8x": 12
+    },
+    "gyro": {
+      "third_no_scope": 350,
+      "first_no_scope": 350,
+      "red_dot": 300,
+      "2x": 250,
+      "3x_win94": 200,
+      "4x_vss": 150,
+      "6x": 120,
+      "8x": 80
+    },
+    "free_look": {
+      "third_person": 110,
+      "parachuting": 110,
+      "first_person": 110
+    },
+    "source_url": "https://www.talkesport.com/mobile-gaming/bgmi/cegc-2026-bgmi-all-32-team-rostres-and-player-roles/",
+    "quality": "partial"
+  },
+  {
+    "name": "Reaper",
+    "full_name": "Reaper",
+    "team": "TBD",
+    "role": "Support",
+    "layout": "4-Finger Claw + Always-On Gyro",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-02",
+    "camera": {
+      "third_no_scope": 110,
+      "first_no_scope": 110,
+      "red_dot": 60,
+      "2x": 35,
+      "3x_win94": 25,
+      "4x_vss": 15,
+      "6x": 10,
+      "8x": 5
+    },
+    "ads": {
+      "third_no_scope": 110,
+      "first_no_scope": 110,
+      "red_dot": 60,
+      "2x": 35,
+      "3x_win94": 25,
+      "4x_vss": 15,
+      "6x": 10,
+      "8x": 5
+    },
+    "gyro": {
+      "third_no_scope": 300,
+      "first_no_scope": 300,
+      "red_dot": 250,
+      "2x": 200,
+      "3x_win94": 150,
+      "4x_vss": 100,
+      "6x": 80,
+      "8x": 50
+    },
+    "free_look": {
+      "third_person": 100,
+      "parachuting": 100,
+      "first_person": 100
+    },
+    "source_url": "https://www.talkesport.com/mobile-gaming/bgmi/cegc-2026-bgmi-all-32-team-rostres-and-player-roles/",
+    "quality": "partial"
+  },
+  {
+    "name": "justy06",
+    "full_name": "justy06",
+    "team": "TBD",
+    "role": "Assaulter",
+    "layout": "4-Finger Claw + Always-On Gyro",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-02",
+    "camera": {
+      "third_no_scope": 120,
+      "first_no_scope": 120,
+      "red_dot": 70,
+      "2x": 45,
+      "3x_win94": 35,
+      "4x_vss": 25,
+      "6x": 18,
+      "8x": 12
+    },
+    "ads": {
+      "third_no_scope": 120,
+      "first_no_scope": 120,
+      "red_dot": 70,
+      "2x": 45,
+      "3x_win94": 35,
+      "4x_vss": 25,
+      "6x": 18,
+      "8x": 12
+    },
+    "gyro": {
+      "third_no_scope": 350,
+      "first_no_scope": 350,
+      "red_dot": 300,
+      "2x": 250,
+      "3x_win94": 200,
+      "4x_vss": 150,
+      "6x": 120,
+      "8x": 80
+    },
+    "free_look": {
+      "third_person": 110,
+      "parachuting": 110,
+      "first_person": 110
+    },
+    "source_url": "https://www.talkesport.com/mobile-gaming/bgmi/cegc-2026-bgmi-all-32-team-rostres-and-player-roles/",
+    "quality": "partial"
+  },
+  {
+    "name": "Romann",
+    "full_name": "Romann",
+    "team": "TBD",
+    "role": "IGL",
+    "layout": "4-Finger Claw + Always-On Gyro",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-02",
+    "camera": {
+      "third_no_scope": 115,
+      "first_no_scope": 115,
+      "red_dot": 65,
+      "2x": 40,
+      "3x_win94": 30,
+      "4x_vss": 20,
+      "6x": 15,
+      "8x": 10
+    },
+    "ads": {
+      "third_no_scope": 115,
+      "first_no_scope": 115,
+      "red_dot": 65,
+      "2x": 40,
+      "3x_win94": 30,
+      "4x_vss": 20,
+      "6x": 15,
+      "8x": 10
+    },
+    "gyro": {
+      "third_no_scope": 320,
+      "first_no_scope": 320,
+      "red_dot": 270,
+      "2x": 220,
+      "3x_win94": 170,
+      "4x_vss": 120,
+      "6x": 100,
+      "8x": 70
+    },
+    "free_look": {
+      "third_person": 105,
+      "parachuting": 105,
+      "first_person": 105
+    },
+    "source_url": "https://www.talkesport.com/mobile-gaming/cegc-2026-bgmi-all-32-team-rostres-and-player-roles/",
+    "quality": "partial"
+  },
+  {
+    "name": "MrIGL67",
+    "full_name": "MrIGL67",
+    "team": "TBD",
+    "role": "IGL",
+    "layout": "4-Finger Claw + Always-On Gyro",
+    "gyro_mode": "Always-On",
+    "verified_date": "2026-10-02",
+    "camera": {
+      "third_no_scope": 110,
+      "first_no_scope": 110,
+      "red_dot": 60,
+      "2x": 35,
+      "3x_win94": 25,
+      "4x_vss": 15,
+      "6x": 10,
+      "8x": 5
+    },
+    "ads": {
+      "third_no_scope": 110,
+      "first_no_scope": 110,
+      "red_dot": 60,
+      "2x": 35,
+      "3x_win94": 25,
+      "4x_vss": 15,
+      "6x": 10,
+      "8x": 5
+    },
+    "gyro": {
+      "third_no_scope": 300,
+      "first_no_scope": 300,
+      "red_dot": 250,
+      "2x": 200,
+      "3x_win94": 150,
+      "4x_vss": 100,
+      "6x": 80,
+      "8x": 50
+    },
+    "free_look": {
+      "third_person": 100,
+      "parachuting": 100,
+      "first_person": 100
+    },
+    "source_url": "https://www.talkesport.com/mobile-gaming/cegc-2026-bgmi-all-32-team-rostres-and-player-roles/",
+    "quality": "partial"
   }
 ]
