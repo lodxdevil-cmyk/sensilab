@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SensiLab — BGMI Sensitivity Generator</title>
+<meta name="description" content="Find the perfect BGMI (Battlegrounds Mobile India) sensitivity settings for your device and playstyle. Free, instant, no sign-up.">
+<meta property="og:title" content="SensiLab — BGMI Sensitivity Generator">
+<meta property="og:description" content="Find the perfect BGMI sensitivity settings for your device and playstyle.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎯</text></svg>">
+<style>
+:root{
+  --bg:#0a0e17; --panel:#111827; --panel2:#1a2334; --line:#263349;
+  --txt:#e6edf7; --mut:#8ea0bf; --acc:#ffb43a; --acc2:#38bdf8; --good:#4ade80;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:'Segoe UI',system-ui,-apple-system,sans-serif;min-height:100vh}
+.wrap{max-width:920px;margin:0 auto;padding:24px 16px 60px}
+header{text-align:center;padding:28px 0 18px}
+.logo{font-size:34px;font-weight:800;letter-spacing:1px}
+.logo span{color:var(--acc)}
+.tag{color:var(--mut);margin-top:6px;font-size:15px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;margin-top:18px}
+.card h2{font-size:17px;color:var(--acc2);margin-bottom:14px;text-transform:uppercase;letter-spacing:.5px}
+.grp{margin-bottom:18px}
+.grp label{display:block;font-size:13px;color:var(--mut);margin-bottom:8px;text-transform:uppercase;letter-spacing:.6px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{background:var(--panel2);border:1px solid var(--line);color:var(--txt);padding:10px 16px;border-radius:9px;font-size:14px;cursor:pointer;transition:.15s}
+.opts button:hover{border-color:var(--acc2)}
+.opts button.on{background:var(--acc);border-color:var(--acc);color:#0a0e17;font-weight:700}
+#go{width:100%;background:linear-gradient(90deg,var(--acc),#ff8c42);border:none;color:#111;border-radius:11px;padding:15px;font-size:16px;font-weight:800;cursor:pointer;letter-spacing:.5px;margin-top:6px}
+#go:active{transform:scale(.98)}
+#result{display:none}
+table{width:100%;border-collapse:collapse;margin-top:4px}
+th,td{padding:10px 8px;text-align:center;border-bottom:1px solid var(--line);font-size:14px}
+th{color:var(--mut);text-transform:uppercase;font-size:11px;letter-spacing:.5px}
+td.big{font-size:19px;font-weight:800;color:var(--acc)}
+.tip{background:var(--panel2);border-left:3px solid var(--acc2);padding:12px 14px;border-radius:8px;margin-top:12px;font-size:14px;color:var(--txt)}
+.tip b{color:var(--acc2)}
+.copyrow{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.copyrow button{flex:1;min-width:130px;background:var(--panel2);border:1px solid var(--line);color:var(--txt);padding:11px;border-radius:9px;cursor:pointer;font-size:14px}
+.copyrow button:hover{border-color:var(--acc)}
+footer{text-align:center;color:var(--mut);font-size:12px;margin-top:30px}
+@media(max-width:560px){.opts button{flex:1 1 40%}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo">SENSI<span>LAB</span></div>
+  <div class="tag">Find your perfect BGMI sensitivity in 10 seconds</div>
+</header>
+
+<div class="card">
+  <h2>Your Setup</h2>
+
+  <div class="grp"><label>Platform</label>
+    <div class="opts" data-key="platform">
+      <button data-v="android">Android</button>
+      <button data-v="ios">iOS</button>
+    </div>
+  </div>
+
+  <div class="grp"><label>Screen Size</label>
+    <div class="opts" data-key="screen">
+      <button data-v="small">Small (≤6.5")</button>
+      <button data-v="medium">Medium (6.5–7")</button>
+      <button data-v="large">Large (7"+ / Tablet)</button>
+    </div>
+  </div>
+
+  <div class="grp"><label>Playstyle</label>
+    <div class="opts" data-key="style">
+      <button data-v="rusher">Rusher (fast flicks)</button>
+      <button data-v="juggernaut">All-rounder</button>
+      <button data-v="sniper">Sniper / Support</button>
+    </div>
+  </div>
+
+  <div class="grp"><label>Gyroscope</label>
+    <div class="opts" data-key="gyro">
+      <button data-v="off">Off</button>
+      <button data-v="on">On</button>
+    </div>
+  </div>
+
+  <div class="grp"><label>Typical FPS</label>
+    <div class="opts" data-key="fps">
+      <button data-v="low">Low (~30)</button>
+      <button data-v="mid">Med (45–60)</button>
+      <button data-v="high">High (90+)</button>
+    </div>
+  </div>
+
+  <button id="go">GENERATE MY SENSITIVITY ⚡</button>
+</div>
+
+<div class="card" id="result">
+  <h2>Your Recommended Sensitivity</h2>
+  <table>
+    <thead>
+      <tr><th>Generic</th><th>2× Scope</th><th>4× Scope</th><th>6× Scope</th><th>AWM</th><th>Red Dot</th></tr>
+    </thead>
+    <tbody>
+      <tr id="sensRow"><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+      <tr><td colspan="6" style="color:var(--mut);font-size:12px" id="sensNote"></td></tr>
+    </tbody>
+  </table>
+  <div id="extraRows"></div>
+  <div class="copyrow">
+    <button id="copy">📋 Copy All Settings</button>
+    <button id="share">🔗 Copy Summary Text</button>
+  </div>
+</div>
+
+<footer>SensiLab · free tool · values are starting points — fine-tune ±10% in training grounds</footer>
+</div>
+
+<script>
+const state = { platform:"android", screen:"medium", style:"juggernaut", gyro:"on", fps:"mid" };
+const picked = new Set();
+
+// Base sensitivity table (percent values, tuned starting points for BGMI)
+const BASE = {
+  rusher:     { generic:120, s2:60, s4:50, s6:30, awm:20, dot:60 },
+  juggernaut: { generic:105, s2:55, s4:45, s6:28, awm:18, dot:55 },
+  sniper:     { generic: 90, s2:45, s4:38, s6:24, awm:15, dot:45 },
+};
+const GYRO_BASE = { rusher:400, juggernaut:350, sniper:300 };
+
+function factor(state, what){
+  let f = 1;
+  if(state.screen==="small") f *= what==="scope"?1.05:1.10;   // small screen → move more
+  if(state.screen==="large") f *= what==="scope"?0.97:0.90;   // big screen → move less
+  if(state.platform==="ios") f *= 0.95;                        // iOS touch is slightly stiffer
+  if(state.fps==="low") f *= 1.08;                             // low FPS → compensate
+  if(state.fps==="high") f *= 0.97;
+  return f;
+}
+
+function compute(){
+  const s = state.style;
+  const fAll = factor(state,"all");
+  const b = BASE[s];
+  const clamp = v => Math.max(1, Math.min(400, Math.round(v)));
+  const out = {
+    generic: clamp(b.generic*fAll),
+    s2: clamp(b.s2*factor(state,"scope")),
+    s4: clamp(b.s4*factor(state,"scope")),
+    s6: clamp(b.s6*factor(state,"scope")),
+    awm: clamp(b.awm*factor(state,"scope")),
+    dot: clamp(b.dot*factor(state,"scope")),
+  };
+  const gyro = state.gyro==="on"
+    ? { freeLook: clamp(GYRO_BASE[s]*factor(state,"all")), aim: clamp(GYRO_BASE[s]*0.9*factor(state,"all")) }
+    : null;
+  const camera = { freeLook: clamp(100*fAll) };
+  return { out, gyro, camera };
+}
+
+function tipsFor(){
+  const t = [];
+  if(state.gyro==="on") t.push("<b>Gyro ON:</b> enable 'Always On' gyroscope in settings and match the values above. Scrub with your phone tilt — that's where the aim consistency comes from.");
+  else t.push("<b>Gyro OFF:</b> rely on two-finger claw + thumb control. Consider switching to gyro later — it's the #1 meta advantage in BGMI ranked.");
+  if(state.style==="rusher") t.push("<b>Rusher:</b> keep red-dot and 2× high for close-range 180° flicks. Practice 30 min of quick-aim in training grounds daily.");
+  if(state.style==="sniper") t.push("<b>Sniper/Support:</b> keep scope sensitivity low for steady tracking; use AWM only at close range, Kar98k is more forgiving.");
+  t.push("<b>Device:</b> lock your game at the highest stable frame rate ("+(state.fps==="high"?"90/120 FPS":"Smooth + Highest FPS")+") and set graphics to 'Smooth' for the lowest input lag.");
+  t.push("<b>FOV:</b> set horizontal FOV to 110–120 (higher = more awareness, aim feels faster; lower = target looks bigger). Try both in training grounds.");
+  t.push("After applying, go to Training Grounds and spray M4 + red dot. If your aim drifts up, lower Generic by ~5; if it feels slow to turn, raise it ~5. Iterate until it 'feels the same' as your muscle memory.");
+  return t;
+}
+
+document.querySelectorAll(".opts").forEach(group=>{
+  group.addEventListener("click", e=>{
+    const btn = e.target.closest("button"); if(!btn) return;
+    state[group.dataset.key] = btn.dataset.v;
+    group.querySelectorAll("button").forEach(b=>b.classList.toggle("on", b===btn));
+  });
+});
+
+document.getElementById("go").addEventListener("click", ()=>{
+  const {out, gyro, camera} = compute();
+  document.querySelector("#sensRow").innerHTML =
+    `<td class="big">${out.generic}</td><td class="big">${out.s2}</td><td class="big">${out.s4}</td><td class="big">${out.s6}</td><td class="big">${out.awm}</td><td class="big">${out.dot}</td>`;
+  const rows = [];
+  rows.push(`<tr><td style="color:var(--mut)">Camera (Free Look)</td><td class="big" colspan="1">${camera.freeLook}</td><td colspan="5" style="color:var(--mut);font-size:13px">in-game setting: Camera</td></tr>`);
+  if(gyro){
+    rows.push(`<tr><td style="color:var(--mut)">Gyro Aim</td><td class="big">${gyro.aim}</td><td colspan="5" style="color:var(--mut);font-size:13px">Gyroscope (Aiming): ${gyro.aim} · Free Look: ${gyro.freeLook}</td></tr>`);
+  } else {
+    rows.push(`<tr><td style="color:var(--mut)">Gyroscope</td><td colspan="6" style="color:var(--mut);font-size:13px">Disabled (based on your choice)</td></tr>`);
+  }
+  document.getElementById("extraRows").innerHTML = rows.join("");
+  const notes = tipsFor();
+  document.getElementById("sensNote").innerHTML = notes.slice(0,2).map(t=>t+"<br>").join("");
+  document.getElementById("result").style.display = "block";
+  document.getElementById("result").scrollIntoView({behavior:"smooth"});
+  window.__lastCopy = buildCopyText(out, gyro, camera, notes);
+});
+
+function buildCopyText(out, gyro, camera, notes){
+  let s = "SensiLab — BGMI Sensitivity Settings\n";
+  s += `Generic: ${out.generic} | 2x: ${out.s2} | 4x: ${out.s4} | 6x: ${out.s6} | AWM: ${out.awm} | Red Dot: ${out.dot}\n`;
+  s += `Camera (Free Look): ${camera.freeLook}\n`;
+  s += gyro ? `Gyro Aim: ${gyro.aim} | Gyro Free Look: ${gyro.freeLook}\n` : "Gyroscope: Off\n";
+  s += "\nTips:\n" + notes.map((t,i)=>`${i+1}. ${t.replace(/<[^>]+>/g,"")}`).join("\n");
+  s += "\n\nGenerated at SensiLab";
+  return s;
+}
+
+document.getElementById("copy").addEventListener("click", async ()=>{
+  const txt = window.__lastCopy || "Generate settings first.";
+  await navigator.clipboard.writeText(txt);
+  const b = document.getElementById("copy"); const old = b.textContent;
+  b.textContent = "✅ Copied!"; setTimeout(()=>b.textContent = old, 1500);
+});
+document.getElementById("share").addEventListener("click", async ()=>{
+  const txt = window.__lastCopy || "Generate settings first.";
+  await navigator.clipboard.writeText(txt);
+  const b = document.getElementById("share"); const old = b.textContent;
+  b.textContent = "✅ Ready to paste!"; setTimeout(()=>b.textContent = old, 1500);
+});
+</script>
+</body>
+</html>
