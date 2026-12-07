@@ -192,6 +192,54 @@
     "is_2026": true
   },
   {
+    "name": "Carrilho",
+    "full_name": "Lucas Miguel",
+    "team": "Alpha7 Esports",
+    "role": "Fragger",
+    "layout": "4-Finger Claw",
+    "gyro_mode": "Always On",
+    "verified": "2026-11-01",
+    "status": null,
+    "camera": {
+      "third_no_scope": 100.0,
+      "first_no_scope": 88.0,
+      "red_dot": 23.0,
+      "2x": 23.0,
+      "3x_win94": 15.0,
+      "4x_vss": 14.0,
+      "6x": 13.0,
+      "8x": 11.0
+    },
+    "ads": {
+      "third_no_scope": 100.0,
+      "first_no_scope": 88.0,
+      "red_dot": 23.0,
+      "2x": 23.0,
+      "3x_win94": 15.0,
+      "4x_vss": 14.0,
+      "6x": 13.0,
+      "8x": 1.0
+    },
+    "gyro": {
+      "third_no_scope": 320.0,
+      "first_no_scope": 300.0,
+      "red_dot": 320.0,
+      "2x": 320.0,
+      "3x_win94": 200.0,
+      "4x_vss": 189.0,
+      "6x": 153.0,
+      "8x": 55.0
+    },
+    "free_look": {
+      "third_person": 117.0,
+      "parachuting": 70.0,
+      "first_person": 100.0
+    },
+    "source_url": "https://sportsdigest.in/carrilho-pubg-mobile-sensitivity-settings/199804/",
+    "quality": "full",
+    "is_2026": true
+  },
+  {
     "name": "Clutchgod",
     "full_name": "Vivek Aabhas Horo",
     "team": "GodLike Esports",
@@ -1056,6 +1104,54 @@
     "is_2026": true
   },
   {
+    "name": "DRX_BINI",
+    "full_name": "Kwon Soon-bin",
+    "team": "DRX",
+    "role": "Assaulter",
+    "layout": "4-Finger Claw",
+    "gyro_mode": "Always On",
+    "verified": "2026-02-24",
+    "status": null,
+    "camera": {
+      "third_no_scope": 120.0,
+      "first_no_scope": 110.0,
+      "red_dot": 50.0,
+      "2x": 35.0,
+      "3x_win94": 25.0,
+      "4x_vss": 20.0,
+      "6x": 12.0,
+      "8x": 10.0
+    },
+    "ads": {
+      "third_no_scope": 100.0,
+      "first_no_scope": 100.0,
+      "red_dot": 55.0,
+      "2x": 40.0,
+      "3x_win94": 30.0,
+      "4x_vss": 25.0,
+      "6x": 15.0,
+      "8x": 10.0
+    },
+    "gyro": {
+      "third_no_scope": 300.0,
+      "first_no_scope": 300.0,
+      "red_dot": 300.0,
+      "2x": 300.0,
+      "3x_win94": 240.0,
+      "4x_vss": 210.0,
+      "6x": 100.0,
+      "8x": 60.0
+    },
+    "free_look": {
+      "third_person": 100.0,
+      "parachuting": 100.0,
+      "first_person": 100.0
+    },
+    "source_url": "https://www.youtube.com/watch?v=R7g9ry4UKJY",
+    "quality": "partial",
+    "is_2026": true
+  },
+  {
     "name": "HunterZ",
     "full_name": "Mohammed Kaif Khan",
     "team": "Genesis Esports",
@@ -1104,6 +1200,102 @@
     "is_2026": true
   },
   {
+    "name": "Hyunbin",
+    "full_name": "Hyunbin",
+    "team": "DRX",
+    "role": "Assaulter",
+    "layout": "5-Finger Claw",
+    "gyro_mode": "Always On",
+    "verified": "2026-01-10",
+    "status": null,
+    "camera": {
+      "third_no_scope": 120.0,
+      "first_no_scope": 110.0,
+      "red_dot": 50.0,
+      "2x": 35.0,
+      "3x_win94": 25.0,
+      "4x_vss": 20.0,
+      "6x": 12.0,
+      "8x": 10.0
+    },
+    "ads": {
+      "third_no_scope": 100.0,
+      "first_no_scope": 100.0,
+      "red_dot": 55.0,
+      "2x": 40.0,
+      "3x_win94": 30.0,
+      "4x_vss": 25.0,
+      "6x": 15.0,
+      "8x": 10.0
+    },
+    "gyro": {
+      "third_no_scope": 300.0,
+      "first_no_scope": 300.0,
+      "red_dot": 300.0,
+      "2x": 300.0,
+      "3x_win94": 240.0,
+      "4x_vss": 210.0,
+      "6x": 100.0,
+      "8x": 60.0
+    },
+    "free_look": {
+      "third_person": 100.0,
+      "parachuting": 100.0,
+      "first_person": 100.0
+    },
+    "source_url": "https://www.youtube.com/watch?v=dV0kPY11wGE",
+    "quality": "partial",
+    "is_2026": true
+  },
+  {
+    "name": "Ns_Soez",
+    "full_name": "Song Ho-jin",
+    "team": "Nongshim RedForce",
+    "role": "Assaulter",
+    "layout": "5-Finger Claw",
+    "gyro_mode": "Always On",
+    "verified": "2026-01-22",
+    "status": null,
+    "camera": {
+      "third_no_scope": 120.0,
+      "first_no_scope": 110.0,
+      "red_dot": 50.0,
+      "2x": 35.0,
+      "3x_win94": 25.0,
+      "4x_vss": 20.0,
+      "6x": 12.0,
+      "8x": 10.0
+    },
+    "ads": {
+      "third_no_scope": 100.0,
+      "first_no_scope": 100.0,
+      "red_dot": 55.0,
+      "2x": 40.0,
+      "3x_win94": 30.0,
+      "4x_vss": 25.0,
+      "6x": 15.0,
+      "8x": 10.0
+    },
+    "gyro": {
+      "third_no_scope": 300.0,
+      "first_no_scope": 300.0,
+      "red_dot": 300.0,
+      "2x": 300.0,
+      "3x_win94": 240.0,
+      "4x_vss": 210.0,
+      "6x": 100.0,
+      "8x": 60.0
+    },
+    "free_look": {
+      "third_person": 100.0,
+      "parachuting": 100.0,
+      "first_person": 100.0
+    },
+    "source_url": "https://www.youtube.com/watch?v=K0xBd9mPRQc",
+    "quality": "partial",
+    "is_2026": true
+  },
+  {
     "name": "Order",
     "full_name": null,
     "team": "Copenhagen Wolves",
@@ -1148,6 +1340,102 @@
       "first_person": null
     },
     "source_url": "https://esportport.com/top-10-pubg-mobile-players-2026-pmgc-rankings-frag-telemetry/",
+    "quality": "partial",
+    "is_2026": true
+  },
+  {
+    "name": "Raindrop",
+    "full_name": "Usukhbayar Amartuvshin",
+    "team": "The MongolZ",
+    "role": "Assaulter",
+    "layout": "5-Finger Claw",
+    "gyro_mode": "Always On",
+    "verified": "2026-12-01",
+    "status": null,
+    "camera": {
+      "third_no_scope": 125.0,
+      "first_no_scope": 115.0,
+      "red_dot": 55.0,
+      "2x": 35.0,
+      "3x_win94": 26.0,
+      "4x_vss": 21.0,
+      "6x": 14.0,
+      "8x": 10.0
+    },
+    "ads": {
+      "third_no_scope": 115.0,
+      "first_no_scope": 105.0,
+      "red_dot": 55.0,
+      "2x": 38.0,
+      "3x_win94": 26.0,
+      "4x_vss": 21.0,
+      "6x": 14.0,
+      "8x": 10.0
+    },
+    "gyro": {
+      "third_no_scope": 350.0,
+      "first_no_scope": 350.0,
+      "red_dot": 300.0,
+      "2x": 280.0,
+      "3x_win94": 240.0,
+      "4x_vss": 200.0,
+      "6x": 100.0,
+      "8x": 60.0
+    },
+    "free_look": {
+      "third_person": 100.0,
+      "parachuting": 100.0,
+      "first_person": 100.0
+    },
+    "source_url": "https://www.youtube.com/watch?v=L_oxiZvlQgQ",
+    "quality": "partial",
+    "is_2026": true
+  },
+  {
+    "name": "Zhius",
+    "full_name": "Phạm Văn Hiếu",
+    "team": "Team Flash",
+    "role": "Assaulter",
+    "layout": "5-Finger Claw",
+    "gyro_mode": "Always On",
+    "verified": "2026-08-24",
+    "status": null,
+    "camera": {
+      "third_no_scope": 130.0,
+      "first_no_scope": 120.0,
+      "red_dot": 55.0,
+      "2x": 35.0,
+      "3x_win94": 26.0,
+      "4x_vss": 21.0,
+      "6x": 14.0,
+      "8x": 10.0
+    },
+    "ads": {
+      "third_no_scope": 120.0,
+      "first_no_scope": 110.0,
+      "red_dot": 55.0,
+      "2x": 38.0,
+      "3x_win94": 26.0,
+      "4x_vss": 21.0,
+      "6x": 14.0,
+      "8x": 10.0
+    },
+    "gyro": {
+      "third_no_scope": 380.0,
+      "first_no_scope": 380.0,
+      "red_dot": 350.0,
+      "2x": 300.0,
+      "3x_win94": 240.0,
+      "4x_vss": 210.0,
+      "6x": 100.0,
+      "8x": 60.0
+    },
+    "free_look": {
+      "third_person": 100.0,
+      "parachuting": 100.0,
+      "first_person": 100.0
+    },
+    "source_url": "https://www.youtube.com/watch?v=rLVtxC3Noos",
     "quality": "partial",
     "is_2026": true
   },
@@ -2212,6 +2500,54 @@
       "first_person": 110.0
     },
     "source_url": "https://bgmisensitivity.com/pro-players/viper/",
+    "quality": "full",
+    "is_2026": false
+  },
+  {
+    "name": "WMax Gaming",
+    "full_name": "WMax Gaming",
+    "team": "Individual/Independent",
+    "role": "Assaulter",
+    "layout": "4-Finger Claw",
+    "gyro_mode": "Always On",
+    "verified": null,
+    "status": null,
+    "camera": {
+      "third_no_scope": 300.0,
+      "first_no_scope": 300.0,
+      "red_dot": 12.0,
+      "2x": 10.0,
+      "3x_win94": 4.0,
+      "4x_vss": 4.0,
+      "6x": 12.0,
+      "8x": 10.0
+    },
+    "ads": {
+      "third_no_scope": 300.0,
+      "first_no_scope": 300.0,
+      "red_dot": 1.0,
+      "2x": 1.0,
+      "3x_win94": 1.0,
+      "4x_vss": 1.0,
+      "6x": 1.0,
+      "8x": 5.0
+    },
+    "gyro": {
+      "third_no_scope": 400.0,
+      "first_no_scope": 400.0,
+      "red_dot": 230.0,
+      "2x": 75.0,
+      "3x_win94": 135.0,
+      "4x_vss": 120.0,
+      "6x": 42.0,
+      "8x": 44.0
+    },
+    "free_look": {
+      "third_person": 0.0,
+      "parachuting": 0.0,
+      "first_person": 0.0
+    },
+    "source_url": "https://sportsangam.com/wmax-gaming-sensitivity/",
     "quality": "full",
     "is_2026": false
   },
