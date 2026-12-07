@@ -1,0 +1,1883 @@
+{
+  "count": 41,
+  "collected_at": "2026-12-08",
+  "sources": [
+    "https://bgmisensitivity.com/pro-players/",
+    "https://raidgg.com/pro-settings/bgmi/",
+    "https://thesportslite.com/e-sports-gaming/",
+    "https://sportsdigest.in/",
+    "https://www.sportskeeda.com/esports/",
+    "https://bgmipubg.com/"
+  ],
+  "entries": [
+    {
+      "name": "Aaru",
+      "full_name": null,
+      "team": "iQOO Orangutan",
+      "role": "Assaulter",
+      "layout": "5-Finger Claw",
+      "gyro_mode": "Always On",
+      "verified": "2026-01-17",
+      "status": "Active",
+      "camera": {
+        "third_no_scope": null,
+        "first_no_scope": null,
+        "red_dot": null,
+        "2x": null,
+        "3x_win94": null,
+        "4x_vss": null,
+        "6x": null,
+        "8x": null
+      },
+      "ads": {
+        "third_no_scope": null,
+        "first_no_scope": null,
+        "red_dot": null,
+        "2x": null,
+        "3x_win94": null,
+        "4x_vss": null,
+        "6x": null,
+        "8x": null
+      },
+      "gyro": {
+        "third_no_scope": null,
+        "first_no_scope": null,
+        "red_dot": null,
+        "2x": null,
+        "3x_win94": null,
+        "4x_vss": null,
+        "6x": null,
+        "8x": null
+      },
+      "free_look": {
+        "third_person": null,
+        "parachuting": null,
+        "first_person": null
+      },
+      "source_url": "https://www.youtube.com/watch?v=dEn_v_n9k04",
+      "quality": "none"
+    },
+    {
+      "name": "Admino",
+      "bgmi_id": "Unknown",
+      "team": "GodLike Esports",
+      "role": "Assaulter / Entry",
+      "layout": "4-Finger Full Gyro",
+      "gyro_mode": "Always On",
+      "camera": {
+        "third_no_scope": 128,
+        "first_no_scope": 118,
+        "red_dot": 55,
+        "2x": 39,
+        "3x_win94": 29,
+        "4x_vss": 19,
+        "6x": 14,
+        "8x": 10
+      },
+      "ads": {
+        "third_no_scope": 122,
+        "first_no_scope": 112,
+        "red_dot": 53,
+        "2x": 37,
+        "3x_win94": 27,
+        "4x_vss": 17,
+        "6x": 13,
+        "8x": 9
+      },
+      "gyro": {
+        "third_no_scope": 400,
+        "first_no_scope": 400,
+        "red_dot": 400,
+        "2x": 385,
+        "3x_win94": 305,
+        "4x_vss": 230,
+        "6x": 195,
+        "8x": 85
+      },
+      "source_url": "https://bgmisensitivity.com/pro-players/admino/",
+      "quality": "full",
+      "full_name": null,
+      "verified": null,
+      "status": null
+    },
+    {
+      "name": "AKop",
+      "bgmi_id": "Unknown",
+      "team": "Carnival Gaming",
+      "role": "Assaulter / Pure Fragger",
+      "layout": "4-Finger Full Gyro",
+      "gyro_mode": "Always On",
+      "camera": {
+        "third_no_scope": 125,
+        "first_no_scope": 115,
+        "red_dot": 54,
+        "2x": 38,
+        "3x_win94": 28,
+        "4x_vss": 18,
+        "6x": 14,
+        "8x": 10
+      },
+      "ads": {
+        "third_no_scope": 120,
+        "first_no_scope": 110,
+        "red_dot": 52,
+        "2x": 36,
+        "3x_win94": 26,
+        "4x_vss": 17,
+        "6x": 13,
+        "8x": 9
+      },
+      "gyro": {
+        "third_no_scope": 400,
+        "first_no_scope": 400,
+        "red_dot": 400,
+        "2x": 380,
+        "3x_win94": 300,
+        "4x_vss": 220,
+        "6x": 190,
+        "8x": 85
+      },
+      "source_url": "https://bgmisensitivity.com/pro-players/akop/",
+      "quality": "full",
+      "full_name": null,
+      "verified": null,
+      "status": null
+    },
+    {
+      "name": "BTR Liquid",
+      "full_name": null,
+      "team": "BTR",
+      "role": null,
+      "layout": null,
+      "gyro_mode": null,
+      "verified": null,
+      "status": "Active",
+      "camera": {
+        "third_no_scope": null,
+        "first_no_scope": null,
+        "red_dot": null,
+        "2x": null,
+        "3x_win94": null,
+        "4x_vss": null,
+        "6x": null,
+        "8x": null
+      },
+      "ads": {
+        "third_no_scope": null,
+        "first_no_scope": null,
+        "red_dot": null,
+        "2x": null,
+        "3x_win94": null,
+        "4x_vss": null,
+        "6x": null,
+        "8x": null
+      },
+      "gyro": {
+        "third_no_scope": null,
+        "first_no_scope": null,
+        "red_dot": null,
+        "2x": null,
+        "3x_win94": null,
+        "4x_vss": null,
+        "6x": null,
+        "8x": null
+      },
+      "free_look": {
+        "third_person": null,
+        "parachuting": null,
+        "first_person": null
+      },
+      "source_url": "https://www.vcgamers.com/news/en/heres-how-to-set-the-best-pubg-gyroscope-sensitivity/",
+      "quality": "none"
+    },
+    {
+      "name": "BTR Luxxy",
+      "full_name": null,
+      "team": "BTR",
+      "role": null,
+      "layout": "2-Finger Thumb (Non-Gyro)",
+      "gyro_mode": "Off",
+      "verified": "2026-10-18",
+      "status": "Active",
+      "camera": {
+        "third_no_scope": 35,
+        "first_no_scope": 35,
+        "red_dot": 30,
+        "2x": 24,
+        "3x_win94": 11,
+        "4x_vss": 8,
+        "6x": 4,
+        "8x": 3
+      },
+      "ads": {
+        "third_no_scope": 35,
+        "first_no_scope": 35,
+        "red_dot": 34,
+        "2x": 24,
+        "3x_win94": 19,
+        "4x_vss": 8,
+        "6x": 8,
+        "8x": 4
+      },
+      "gyro": {
+        "third_no_scope": null,
+        "first_no_scope": null,
+        "red_dot": null,
+        "2x": null,
+        "3x_win94": null,
+        "4x_vss": null,
+        "6x": null,
+        "8x": null
+      },
+      "free_look": {
+        "third_person": 100,
+        "parachuting": 100,
+        "first_person": 100
+      },
+      "source_url": "https://www.sportskeeda.com/esports/pubg-mobile-btr-luxxy-s-controls-setup-sensitivity-settings",
+      "quality": "full"
+    },
+    {
+      "name": "BTR Microboy",
+      "full_name": null,
+      "team": "EVOS",
+      "role": null,
+      "layout": "4-Finger Claw",
+      "gyro_mode": "Always On",
+      "verified": "2026-03-15",
+      "status": "Active",
+      "camera": {
+        "third_no_scope": 100,
+        "first_no_scope": 88,
+        "red_dot": 50,
+        "2x": 30,
+        "3x_win94": 22,
+        "4x_vss": 14,
+        "6x": 12,
+        "8x": 10
+      },
+      "ads": {
+        "third_no_scope": 100,
+        "first_no_scope": 88,
+        "red_dot": 50,
+        "2x": 30,
+        "3x_win94": 22,
+        "4x_vss": 20,
+        "6x": 20,
+        "8x": 10
+      },
+      "gyro": {
+        "third_no_scope": 300,
+        "first_no_scope": 300,
+        "red_dot": 300,
+        "2x": 300,
+        "3x_win94": 205,
+        "4x_vss": 175,
+        "6x": 115,
+        "8x": 91
+      },
+      "free_look": {
+        "third_person": 100,
+        "parachuting": 100,
+        "first_person": 70
+      },
+      "source_url": "https://www.scribd.com/document/514800159/Berikut-Ini-Adalah-Beberapa-Contoh-Settingan-Sensitivitas-PUBG-Dari-Beberapa-Pro-Player",
+      "quality": "full"
+    },
+    {
+      "name": "BTR Ryzen",
+      "full_name": null,
+      "team": "BTR",
+      "role": "Assaulter",
+      "layout": "4-Finger Claw",
+      "gyro_mode": "Always On",
+      "verified": "2025-11-02",
+      "status": "Active",
+      "camera": {
+        "third_no_scope": 90,
+        "first_no_scope": 90,
+        "red_dot": 40,
+        "2x": 24,
+        "3x_win94": 15,
+        "4x_vss": 5,
+        "6x": 7,
+        "8x": 5
+      },
+      "ads": {
+        "third_no_scope": 80,
+        "first_no_scope": 100,
+        "red_dot": 50,
+        "2x": 30,
+        "3x_win94": 23,
+        "4x_vss": 22,
+        "6x": 7,
+        "8x": 0
+      },
+      "gyro": {
+        "third_no_scope": 300,
+        "first_no_scope": 300,
+        "red_dot": 230,
+        "2x": 250,
+        "3x_win94": 170,
+        "4x_vss": null,
+        "6x": 60,
+        "8x": null
+      },
+      "free_look": {
+        "third_person": null,
+        "parachuting": null,
+        "first_person": null
+      },
+      "source_url": "https://www.scribd.com/document/514800159/Berikut-Ini-Adalah-Beberapa-Contoh-Settingan-Sensitivitas-PUBG-Dari-Beberapa-Pro-Player",
+      "quality": "partial"
+    },
+    {
+      "name": "BTR Zuxxy",
+      "full_name": null,
+      "team": "BTR",
+      "role": "Assaulter",
+      "layout": "4-Finger Claw",
+      "gyro_mode": "Always On",
+      "verified": "2026-11-10",
+      "status": "Active",
+      "camera": {
+        "third_no_scope": 120,
+        "first_no_scope": 115,
+        "red_dot": 50,
+        "2x": 35,
+        "3x_win94": 29,
+        "4x_vss": 20,
+        "6x": 15,
+        "8x": 12
+      },
+      "ads": {
+        "third_no_scope": 120,
+        "first_no_scope": 115,
+        "red_dot": 88,
+        "2x": 36,
+        "3x_win94": 30,
+        "4x_vss": 40,
+        "6x": 30,
+        "8x": 12
+      },
+      "gyro": {
+        "third_no_scope": 300,
+        "first_no_scope": 300,
+        "red_dot": 300,
+        "2x": 300,
+        "3x_win94": 165,
+        "4x_vss": 124,
+        "6x": 60,
+        "8x": 45
+      },
+      "free_look": {
+        "third_person": 120,
+        "parachuting": null,
+        "first_person": 110
+      },
+      "source_url": "https://www.sportskeeda.com/esports/pubg-mobile-btrxzuxxy-s-controls-setup-sensitivity-settings",
+      "quality": "full"
+    },
+    {
+      "name": "Casetoo",
+      "bgmi_id": "5182163546",
+      "team": "TQx Casetoo",
+      "role": "Assaulter",
+      "layout": "4-Finger Claw",
+      "gyro_mode": "Always On",
+      "camera": {
+        "third_no_scope": 120,
+        "first_no_scope": 130,
+        "red_dot": 50,
+        "2x": 30,
+        "3x_win94": 22,
+        "4x_vss": 18,
+        "6x": 12,
+        "8x": 10
+      },
+      "ads": {
+        "third_no_scope": 100,
+        "first_no_scope": 100,
+        "red_dot": 50,
+        "2x": 30,
+        "3x_win94": 22,
+        "4x_vss": 18,
+        "6x": 12,
+        "8x": 10
+      },
+      "gyro": {
+        "third_no_scope": 300,
+        "first_no_scope": 300,
+        "red_dot": 300,
+        "2x": 300,
+        "3x_win94": 180,
+        "4x_vss": 180,
+        "6x": 120,
+        "8x": 100
+      },
+      "source_url": "https://bgmipubg.com/casetoo-bgmi-id-revealed/",
+      "full_name": null,
+      "verified": null,
+      "status": null,
+      "quality": "full"
+    },
+    {
+      "name": "Clutchgod",
+      "full_name": "Vivek Aabhas Horo",
+      "team": "GodLike Esports",
+      "role": "IGL / Assaulter",
+      "layout": "4-Finger Claw",
+      "gyro_mode": "Always On",
+      "verified": "2026-09-13",
+      "status": "Active",
+      "camera": {
+        "third_no_scope": 120,
+        "first_no_scope": 120,
+        "red_dot": 20,
+        "2x": 30,
+        "3x_win94": 6,
+        "4x_vss": 6,
+        "6x": 6,
+        "8x": 6
+      },
+      "ads": {
+        "third_no_scope": 120,
+        "first_no_scope": 120,
+        "red_dot": 20,
+        "2x": 30,
+        "3x_win94": 6,
+        "4x_vss": 6,
+        "6x": 6,
+        "8x": 6
+      },
+      "gyro": {
+        "third_no_scope": 300,
+        "first_no_scope": 300,
+        "red_dot": 300,
+        "2x": 290,
+        "3x_win94": 165,
+        "4x_vss": 200,
+        "6x": 90,
+        "8x": 90
+      },
+      "free_look": {
+        "third_person": null,
+        "parachuting": null,
+        "first_person": null
+      },
+      "source_url": "https://thesportslite.com/e-sports-gaming/clutchgod-bgmi-id-real-name-age-girlfriend-sensitivity-and-net-worth/",
+      "quality": "full"
+    },
+    {
+      "name": "Destro",
+      "bgmi_id": "Unknown",
+      "team": "Gladiators Esports / Blind",
+      "role": "IGL / Assaulter",
+      "layout": "4-Finger Full Gyro",
+      "gyro_mode": "Always On",
+      "camera": {
+        "third_no_scope": 120,
+        "first_no_scope": 110,
+        "red_dot": 50,
+        "2x": 36,
+        "3x_win94": 26,
+        "4x_vss": 17,
+        "6x": 13,
+        "8x": 10
+      },
+      "ads": {
+        "third_no_scope": 115,
+        "first_no_scope": 105,
+        "red_dot": 48,
+        "2x": 34,
+        "3x_win94": 25,
+        "4x_vss": 16,
+        "6x": 12,
+        "8x": 9
+      },
+      "gyro": {
+        "third_no_scope": 370,
+        "first_no_scope": 370,
+        "red_dot": 380,
+        "2x": 360,
+        "3x_win94": 280,
+        "4x_vss": 210,
+        "6x": 180,
+        "8x": 80
+      },
+      "source_url": "https://bgmisensitivity.com/pro-players/destro/",
+      "quality": "full",
+      "full_name": null,
+      "verified": null,
+      "status": null
+    },
+    {
+      "name": "Dynamo Gaming",
+      "full_name": "Aditya Sawant",
+      "team": "Hydra Esports",
+      "role": "Assaulter / Support",
+      "layout": "2-Finger Thumb + Gyro",
+      "gyro_mode": "Always On",
+      "verified": "2026-05-18",
+      "status": "Active",
+      "camera": {
+        "third_no_scope": 218,
+        "first_no_scope": 134,
+        "red_dot": 60,
+        "2x": 35,
+        "3x_win94": 25,
+        "4x_vss": 20,
+        "6x": 15,
+        "8x": 15
+      },
+      "ads": {
+        "third_no_scope": 122,
+        "first_no_scope": 132,
+        "red_dot": 60,
+        "2x": 36,
+        "3x_win94": 27,
+        "4x_vss": 20,
+        "6x": 15,
+        "8x": 15
+      },
+      "gyro": {
+        "third_no_scope": 300,
+        "first_no_scope": 300,
+        "red_dot": 300,
+        "2x": 300,
+        "3x_win94": 250,
+        "4x_vss": 200,
+        "6x": 100,
+        "8x": 100
+      },
+      "free_look": {
+        "third_person": 220,
+        "parachuting": null,
+        "first_person": 180
+      },
+      "source_url": "https://www.insidesport.in/esports/esports-news-dynamo-gaming-bgmi-id-check-monthly-earnings-in-game-controls-sensitivity-and-more/",
+      "quality": "full"
+    },
+    {
+      "name": "EJ Gaming",
+      "full_name": null,
+      "team": "EJ Gaming",
+      "role": null,
+      "layout": "4-Finger Claw",
+      "gyro_mode": "Always On",
+      "verified": "2025-11-02",
+      "status": "Active",
+      "camera": {
+        "third_no_scope": 100,
+        "first_no_scope": 95,
+        "red_dot": 75,
+        "2x": 35,
+        "3x_win94": 30,
+        "4x_vss": 18,
+        "6x": 11,
+        "8x": 10
+      },
+      "ads": {
+        "third_no_scope": 101,
+        "first_no_scope": 100,
+        "red_dot": 80,
+        "2x": 45,
+        "3x_win94": 30,
+        "4x_vss": 23,
+        "6x": 19,
+        "8x": 10
+      },
+      "gyro": {
+        "third_no_scope": 300,
+        "first_no_scope": 231,
+        "red_dot": 300,
+        "2x": 275,
+        "3x_win94": 220,
+        "4x_vss": 181,
+        "6x": 150,
+        "8x": 1
+      },
+      "free_look": {
+        "third_person": null,
+        "parachuting": null,
+        "first_person": null
+      },
+      "source_url": "https://www.scribd.com/document/514800159/Berikut-Ini-Adalah-Beberapa-Contoh-Settingan-Sensitivitas-PUBG-Dari-Beberapa-Pro-Player",
+      "quality": "full"
+    },
+    {
+      "name": "Goblin",
+      "full_name": "Harsh Paudwal",
+      "team": "Team Soul",
+      "role": "Entry Fragger",
+      "layout": "4-Finger Claw",
+      "gyro_mode": "Always On",
+      "verified": "2026-07-27",
+      "status": "Active",
+      "camera": {
+        "third_no_scope": 300,
+        "first_no_scope": 300,
+        "red_dot": 30,
+        "2x": 29,
+        "3x_win94": 20,
+        "4x_vss": 18,
+        "6x": 19,
+        "8x": 13
+      },
+      "ads": {
+        "third_no_scope": 300,
+        "first_no_scope": 300,
+        "red_dot": 30,
+        "2x": 30,
+        "3x_win94": 13,
+        "4x_vss": 12,
+        "6x": 18,
+        "8x": 13
+      },
+      "gyro": {
+        "third_no_scope": 400,
+        "first_no_scope": 400,
+        "red_dot": 250,
+        "2x": 250,
+        "3x_win94": 185,
+        "4x_vss": 171,
+        "6x": 111,
+        "8x": 89
+      },
+      "free_look": {
+        "third_person": 300,
+        "parachuting": 300,
+        "first_person": 300
+      },
+      "source_url": "https://sportsdigest.in/soul-goblin-bgmi-sensitivity-settings/199201/",
+      "quality": "full"
+    },
+    {
+      "name": "Hector",
+      "full_name": "Hectorrr",
+      "team": "Vasista Esports",
+      "role": "IGL",
+      "layout": "4-Finger Claw",
+      "gyro_mode": "Always On",
+      "verified": "2026-11-01",
+      "status": "Active",
+      "camera": {
+        "third_no_scope": 95,
+        "first_no_scope": 94,
+        "red_dot": 32,
+        "2x": 30,
+        "3x_win94": 21,
+        "4x_vss": 14,
+        "6x": 11,
+        "8x": 10
+      },
+      "ads": {
+        "third_no_scope": 90,
+        "first_no_scope": 90,
+        "red_dot": 30,
+        "2x": 25,
+        "3x_win94": 20,
+        "4x_vss": 15,
+        "6x": 10,
+        "8x": 8
+      },
+      "gyro": {
+        "third_no_scope": 300,
+        "first_no_scope": 300,
+        "red_dot": 300,
+        "2x": 250,
+        "3x_win94": 200,
+        "4x_vss": 180,
+        "6x": 100,
+        "8x": 80
+      },
+      "free_look": {
+        "third_person": 120,
+        "parachuting": 100,
+        "first_person": 100
+      },
+      "source_url": "https://sportsdigest.in/hector-bgmi-sensitivity-code/199628/",
+      "quality": "full"
+    },
+    {
+      "name": "HunterZ",
+      "full_name": "Mohammed Kaif Khan",
+      "team": "Genesis Esports",
+      "role": "Assaulter",
+      "layout": "4-Finger Claw",
+      "gyro_mode": "Always On",
+      "verified": "2026-10-02",
+      "status": "Active",
+      "camera": {
+        "third_no_scope": 120,
+        "first_no_scope": 110,
+        "red_dot": 50,
+        "2x": 35,
+        "3x_win94": 25,
+        "4x_vss": 20,
+        "6x": 15,
+        "8x": 12
+      },
+      "ads": {
+        "third_no_scope": 100,
+        "first_no_scope": 90,
+        "red_dot": 45,
+        "2x": 30,
+        "3x_win94": 20,
+        "4x_vss": 15,
+        "6x": 12,
+        "8x": 10
+      },
+      "gyro": {
+        "third_no_scope": 350,
+        "first_no_scope": 300,
+        "red_dot": 300,
+        "2x": 250,
+        "3x_win94": 200,
+        "4x_vss": 180,
+        "6x": 100,
+        "8x": 80
+      },
+      "free_look": {
+        "third_person": 120,
+        "parachuting": 100,
+        "first_person": 100
+      },
+      "source_url": "https://sportsdigest.in/best-zero-recoil-sensitivity-codes-2026/176127/",
+      "quality": "partial"
+    },
+    {
+      "name": "Jonathan",
+      "full_name": "Jonathan Jude Amaral",
+      "team": "Team Apex Gaming (TAG)",
+      "role": "Assaulter / Fragger",
+      "layout": "2-Finger Thumb + Full Gyroscope",
+      "gyro_mode": "Always On",
+      "verified": "2026-11-01",
+      "status": "Active",
+      "camera": {
+        "third_no_scope": 120,
+        "first_no_scope": 110,
+        "red_dot": 52,
+        "2x": 36,
+        "3x_win94": 27,
+        "4x_vss": 17,
+        "6x": 14,
+        "8x": 10
+      },
+      "ads": {
+        "third_no_scope": 115,
+        "first_no_scope": 110,
+        "red_dot": 50,
+        "2x": 35,
+        "3x_win94": 25,
+        "4x_vss": 18,
+        "6x": 13,
+        "8x": 11
+      },
+      "gyro": {
+        "third_no_scope": 400,
+        "first_no_scope": 400,
+        "red_dot": 400,
+        "2x": 400,
+        "3x_win94": 305,
+        "4x_vss": 235,
+        "6x": 210,
+        "8x": 95
+      },
+      "ads_gyro": {
+        "third_no_scope": 400,
+        "first_no_scope": 400,
+        "red_dot": 400,
+        "2x": 400,
+        "3x_win94": 310,
+        "4x_vss": 240,
+        "6x": 215,
+        "8x": 95
+      },
+      "free_look": {
+        "third_person": 135,
+        "parachuting": 130,
+        "first_person": 115
+      },
+      "source_url": "https://bgmisensitivity.com/pro-players/jonathan/",
+      "quality": "full"
+    },
+    {
+      "name": "Mavi",
+      "full_name": "Harmandeep Singh",
+      "team": "Global Esports",
+      "role": "IGL",
+      "layout": "2-Finger Thumb + Gyro",
+      "gyro_mode": "Always On",
+      "verified": "2026-05-09",
+      "status": "Active",
+      "camera": {
+        "third_no_scope": 120,
+        "first_no_scope": 88,
+        "red_dot": 50,
+        "2x": 30,
+        "3x_win94": 22,
+        "4x_vss": 14,
+        "6x": 12,
+        "8x": 10
+      },
+      "ads": {
+        "third_no_scope": 170,
+        "first_no_scope": 180,
+        "red_dot": 50,
+        "2x": 20,
+        "3x_win94": 22,
+        "4x_vss": 20,
+        "6x": 12,
+        "8x": 10
+      },
+      "gyro": {
+        "third_no_scope": 300,
+        "first_no_scope": 300,
+        "red_dot": 300,
+        "2x": 300,
+        "3x_win94": 300,
+        "4x_vss": 272,
+        "6x": 70,
+        "8x": 80
+      },
+      "free_look": {
+        "third_person": null,
+        "parachuting": null,
+        "first_person": null
+      },
+      "source_url": "https://gamesadda.in/esports/bgmi/mavi-id-sensitivity-settings-age/",
+      "quality": "full"
+    },
+    {
+      "name": "Mayur Gaming",
+      "bgmi_id": "5119050555",
+      "team": "MG Official",
+      "role": "Aggressive Rush",
+      "layout": "4-Finger Claw",
+      "gyro_mode": "Always On",
+      "camera": {
+        "third_no_scope": 120,
+        "first_no_scope": 100,
+        "red_dot": 60,
+        "2x": 50,
+        "3x_win94": 50,
+        "4x_vss": 40,
+        "6x": 20,
+        "8x": 10
+      },
+      "ads": {
+        "third_no_scope": 120,
+        "first_no_scope": 100,
+        "red_dot": 60,
+        "2x": 50,
+        "3x_win94": 50,
+        "4x_vss": 40,
+        "6x": 20,
+        "8x": 10
+      },
+      "gyro": {
+        "third_no_scope": 300,
+        "first_no_scope": 300,
+        "red_dot": 300,
+        "2x": 280,
+        "3x_win94": 250,
+        "4x_vss": 250,
+        "6x": 120,
+        "8x": 70
+      },
+      "source_url": "https://bgmipubg.com/mayur-gaming-bgmi-id/",
+      "full_name": null,
+      "verified": null,
+      "status": null,
+      "quality": "full"
+    },
+    {
+      "name": "Mortal",
+      "full_name": "Naman Sandeep Mathur",
+      "team": "Team Soul",
+      "role": "Assaulter / Creator",
+      "layout": "4-Finger Claw",
+      "gyro_mode": "Always On",
+      "verified": "2026-04-20",
+      "status": "Active",
+      "camera": {
+        "third_no_scope": 100,
+        "first_no_scope": 88,
+        "red_dot": 50,
+        "2x": 30,
+        "3x_win94": 22,
+        "4x_vss": 14,
+        "6x": 12,
+        "8x": 10
+      },
+      "ads": {
+        "third_no_scope": 100,
+        "first_no_scope": 88,
+        "red_dot": 45,
+        "2x": 30,
+        "3x_win94": 22,
+        "4x_vss": 14,
+        "6x": 12,
+        "8x": 10
+      },
+      "gyro": {
+        "third_no_scope": 300,
+        "first_no_scope": 300,
+        "red_dot": 300,
+        "2x": 300,
+        "3x_win94": 200,
+        "4x_vss": 140,
+        "6x": 110,
+        "8x": 60
+      },
+      "free_look": {
+        "third_person": 300,
+        "parachuting": 300,
+        "first_person": 300
+      },
+      "source_url": "https://www.sportskeeda.com/esports/pubg-mobile-soul-mortal-control-setup-sensitivity-settings",
+      "quality": "full"
+    },
+    {
+      "name": "Neyoo",
+      "full_name": "Suraj Majumdar",
+      "team": "GodLike Esports",
+      "role": "Assaulter",
+      "layout": "5-Finger Claw",
+      "gyro_mode": "Always On",
+      "verified": "2026-03-14",
+      "status": "Active",
+      "camera": {
+        "third_no_scope": 130,
+        "first_no_scope": 110,
+        "red_dot": 85,
+        "2x": 75,
+        "3x_win94": 60,
+        "4x_vss": 35,
+        "6x": 20,
+        "8x": 13
+      },
+      "ads": {
+        "third_no_scope": 90,
+        "first_no_scope": 80,
+        "red_dot": 68,
+        "2x": 50,
+        "3x_win94": 35,
+        "4x_vss": 25,
+        "6x": 18,
+        "8x": 10
+      },
+      "gyro": {
+        "third_no_scope": 280,
+        "first_no_scope": 240,
+        "red_dot": 200,
+        "2x": 160,
+        "3x_win94": 120,
+        "4x_vss": 80,
+        "6x": 50,
+        "8x": 30
+      },
+      "free_look": {
+        "third_person": 120,
+        "parachuting": 100,
+        "first_person": 100
+      },
+      "source_url": "https://raidgg.com/pro-settings/bgmi/neyoo-bgmi-settings/",
+      "quality": "full"
+    },
+    {
+      "name": "NinjaJOD",
+      "full_name": null,
+      "team": "TSM / Revenant XSpark",
+      "role": "Assaulter",
+      "layout": "2-Finger Thumb + Gyro",
+      "gyro_mode": "Always On",
+      "verified": "2026-09-16",
+      "status": "Active",
+      "camera": {
+        "third_no_scope": 120,
+        "first_no_scope": 120,
+        "red_dot": 1,
+        "2x": 15,
+        "3x_win94": 22,
+        "4x_vss": 17,
+        "6x": 7,
+        "8x": 6
+      },
+      "ads": {
+        "third_no_scope": 74,
+        "first_no_scope": 74,
+        "red_dot": 1,
+        "2x": 1,
+        "3x_win94": 1,
+        "4x_vss": 1,
+        "6x": 7,
+        "8x": 6
+      },
+      "gyro": {
+        "third_no_scope": 400,
+        "first_no_scope": 400,
+        "red_dot": 300,
+        "2x": 300,
+        "3x_win94": 172,
+        "4x_vss": 190,
+        "6x": 60,
+        "8x": 60
+      },
+      "free_look": {
+        "third_person": 300,
+        "parachuting": 88,
+        "first_person": 300
+      },
+      "source_url": "https://afkgaming.com/mobileesports/news/ninjajods-bgmi-id-in-game-stats-controls-and-sensitivity",
+      "quality": "full"
+    },
+    {
+      "name": "Omega",
+      "full_name": "Sahil Jakhar",
+      "team": "Formerly GodLike",
+      "role": "IGL",
+      "layout": "4-Finger Claw",
+      "gyro_mode": "Always On",
+      "verified": "2026-08-15",
+      "status": "Active",
+      "camera": {
+        "third_no_scope": 111,
+        "first_no_scope": 112,
+        "red_dot": 50,
+        "2x": 50,
+        "3x_win94": 27,
+        "4x_vss": 24,
+        "6x": 17,
+        "8x": 18
+      },
+      "ads": {
+        "third_no_scope": 111,
+        "first_no_scope": 111,
+        "red_dot": 30,
+        "2x": 30,
+        "3x_win94": 20,
+        "4x_vss": 18,
+        "6x": 12,
+        "8x": 10
+      },
+      "gyro": {
+        "third_no_scope": 300,
+        "first_no_scope": 300,
+        "red_dot": 300,
+        "2x": 250,
+        "3x_win94": 200,
+        "4x_vss": 180,
+        "6x": 100,
+        "8x": 80
+      },
+      "free_look": {
+        "third_person": 118,
+        "parachuting": 100,
+        "first_person": 100
+      },
+      "source_url": "https://sportsdigest.in/bgmi-omega-sensitivity-code-controls/199926",
+      "quality": "full"
+    },
+    {
+      "name": "Order",
+      "full_name": null,
+      "team": "Copenhagen Wolves",
+      "role": "Assaulter",
+      "layout": "4-5 Finger Claw",
+      "gyro_mode": "Always On",
+      "verified": "2026-06-20",
+      "status": "Active",
+      "camera": {
+        "third_no_scope": null,
+        "first_no_scope": null,
+        "red_dot": null,
+        "2x": null,
+        "3x_win94": null,
+        "4x_vss": null,
+        "6x": null,
+        "8x": null
+      },
+      "ads": {
+        "third_no_scope": null,
+        "first_no_scope": null,
+        "red_dot": null,
+        "2x": null,
+        "3x_win94": null,
+        "4x_vss": null,
+        "6x": null,
+        "8x": null
+      },
+      "gyro": {
+        "third_no_scope": 350,
+        "first_no_scope": 350,
+        "red_dot": 300,
+        "2x": 300,
+        "3x_win94": null,
+        "4x_vss": null,
+        "6x": null,
+        "8x": null
+      },
+      "free_look": {
+        "third_person": null,
+        "parachuting": null,
+        "first_person": null
+      },
+      "source_url": "https://esportport.com/top-10-pubg-mobile-players-2026-pmgc-rankings-frag-telemetry/",
+      "quality": "partial"
+    },
+    {
+      "name": "Owais",
+      "bgmi_id": "517485393",
+      "team": "Team Forever",
+      "role": "IGL",
+      "layout": "4-Finger Claw",
+      "gyro_mode": "Always On",
+      "camera": {
+        "third_no_scope": 150,
+        "first_no_scope": 135,
+        "red_dot": 70,
+        "2x": 20,
+        "3x_win94": 30,
+        "4x_vss": 24,
+        "6x": 18,
+        "8x": 18
+      },
+      "ads": {
+        "third_no_scope": 200,
+        "first_no_scope": 200,
+        "red_dot": 25,
+        "2x": 30,
+        "3x_win94": 50,
+        "4x_vss": 22,
+        "6x": 12,
+        "8x": 10
+      },
+      "gyro": {
+        "third_no_scope": 400,
+        "first_no_scope": 400,
+        "red_dot": 400,
+        "2x": 400,
+        "3x_win94": 200,
+        "4x_vss": 200,
+        "6x": 100,
+        "8x": 100
+      },
+      "source_url": "https://thesportslite.com/e-sports-gaming/bgmi-owais-full-name-bgmi-id-sensitivity-girlfriend-and-net-worth/",
+      "full_name": null,
+      "verified": null,
+      "status": null,
+      "quality": "full"
+    },
+    {
+      "name": "Paraboy",
+      "full_name": "Zhu Bocheng",
+      "team": "Nova Esports",
+      "role": "Assaulter",
+      "layout": "4-Finger Claw",
+      "gyro_mode": "Always On",
+      "verified": "2026-07-01",
+      "status": "Active",
+      "camera": {
+        "third_no_scope": 80,
+        "first_no_scope": 119,
+        "red_dot": 74,
+        "2x": 76,
+        "3x_win94": 24,
+        "4x_vss": 24,
+        "6x": 8,
+        "8x": 9
+      },
+      "ads": {
+        "third_no_scope": 80,
+        "first_no_scope": 119,
+        "red_dot": 1,
+        "2x": 114,
+        "3x_win94": 1,
+        "4x_vss": 1,
+        "6x": 8,
+        "8x": 8
+      },
+      "gyro": {
+        "third_no_scope": 210,
+        "first_no_scope": 210,
+        "red_dot": 185,
+        "2x": 120,
+        "3x_win94": 170,
+        "4x_vss": 120,
+        "6x": 100,
+        "8x": 100
+      },
+      "free_look": {
+        "third_person": null,
+        "parachuting": null,
+        "first_person": null
+      },
+      "source_url": "https://bgmipubg.com/paraboy-pubg/",
+      "quality": "full"
+    },
+    {
+      "name": "Payal Gaming",
+      "full_name": "Payal Dhare",
+      "team": "S8UL Esports",
+      "role": "Content Creator",
+      "layout": "4-Finger Claw",
+      "gyro_mode": "Always On",
+      "verified": "2026-08-02",
+      "status": "Active",
+      "camera": {
+        "third_no_scope": 120,
+        "first_no_scope": 104,
+        "red_dot": 60,
+        "2x": 36,
+        "3x_win94": 27,
+        "4x_vss": 17,
+        "6x": 14,
+        "8x": 12
+      },
+      "ads": {
+        "third_no_scope": 110,
+        "first_no_scope": 100,
+        "red_dot": 55,
+        "2x": 30,
+        "3x_win94": 25,
+        "4x_vss": 15,
+        "6x": 12,
+        "8x": 10
+      },
+      "gyro": {
+        "third_no_scope": 342,
+        "first_no_scope": 300,
+        "red_dot": 300,
+        "2x": 250,
+        "3x_win94": 200,
+        "4x_vss": 180,
+        "6x": 100,
+        "8x": 80
+      },
+      "free_look": {
+        "third_person": 120,
+        "parachuting": 120,
+        "first_person": 120
+      },
+      "source_url": "https://sportsdigest.in/payal-gaming-sensitivity-settings-code/199222",
+      "quality": "full"
+    },
+    {
+      "name": "ScoutOP",
+      "full_name": null,
+      "team": "Team Soul",
+      "role": null,
+      "layout": "4-Finger Claw",
+      "gyro_mode": "Always On",
+      "verified": "2026-04-20",
+      "status": "Active",
+      "camera": {
+        "third_no_scope": 70,
+        "first_no_scope": 70,
+        "red_dot": 20,
+        "2x": 20,
+        "3x_win94": 16,
+        "4x_vss": 16,
+        "6x": 10,
+        "8x": 10
+      },
+      "ads": {
+        "third_no_scope": 60,
+        "first_no_scope": 60,
+        "red_dot": 1,
+        "2x": 1,
+        "3x_win94": 1,
+        "4x_vss": 1,
+        "6x": 10,
+        "8x": 1
+      },
+      "gyro": {
+        "third_no_scope": 300,
+        "first_no_scope": 300,
+        "red_dot": 300,
+        "2x": 300,
+        "3x_win94": 270,
+        "4x_vss": 270,
+        "6x": 60,
+        "8x": 60
+      },
+      "free_look": {
+        "third_person": 108,
+        "parachuting": 139,
+        "first_person": 114
+      },
+      "source_url": "https://www.insidesport.in/bgmi/scout-bgmi-id-sensitivity-settings-controls-and-more",
+      "quality": "full"
+    },
+    {
+      "name": "SG Pukar",
+      "bgmi_id": null,
+      "team": "Skylightz Gaming",
+      "role": "Entry Fragger",
+      "layout": "4-Finger Claw",
+      "gyro_mode": "Always On",
+      "camera": {
+        "third_no_scope": 125,
+        "first_no_scope": 125,
+        "red_dot": 65,
+        "2x": 70,
+        "3x_win94": 25,
+        "4x_vss": 20,
+        "6x": 17,
+        "8x": 7
+      },
+      "ads": {
+        "third_no_scope": 110,
+        "first_no_scope": 110,
+        "red_dot": 57,
+        "2x": 41,
+        "3x_win94": 32,
+        "4x_vss": 27,
+        "6x": 21,
+        "8x": 11
+      },
+      "gyro": {
+        "third_no_scope": 325,
+        "first_no_scope": 325,
+        "red_dot": 325,
+        "2x": 300,
+        "3x_win94": 210,
+        "4x_vss": 195,
+        "6x": 90,
+        "8x": 60
+      },
+      "source_url": "https://thesportslite.com/e-sports-gaming/sg-pukar-bgmi-id-full-name-sensitivity-girlfriend-and-net-worth/",
+      "full_name": null,
+      "verified": null,
+      "status": null,
+      "quality": "full"
+    },
+    {
+      "name": "Snax",
+      "bgmi_id": "585127130",
+      "team": "Team XO",
+      "role": "Assaulter",
+      "layout": "5-Finger Claw",
+      "gyro_mode": "Always On",
+      "camera": {
+        "third_no_scope": 55,
+        "first_no_scope": 55,
+        "red_dot": 30,
+        "2x": 30,
+        "3x_win94": 11,
+        "4x_vss": 10,
+        "6x": 7,
+        "8x": 7
+      },
+      "ads": {
+        "third_no_scope": 1,
+        "first_no_scope": 1,
+        "red_dot": 1,
+        "2x": 1,
+        "3x_win94": 1,
+        "4x_vss": 1,
+        "6x": 1,
+        "8x": 1
+      },
+      "gyro": {
+        "third_no_scope": 300,
+        "first_no_scope": 300,
+        "red_dot": 300,
+        "2x": 300,
+        "3x_win94": 250,
+        "4x_vss": 185,
+        "6x": 110,
+        "8x": 90
+      },
+      "source_url": "https://thesportslite.com/e-sports-gaming/snax-gaming-real-name-bgmi-id-sensitivity-girlfriend-and-net-worth/",
+      "full_name": null,
+      "verified": null,
+      "status": null,
+      "quality": "full"
+    },
+    {
+      "name": "Soul Akshat",
+      "bgmi_id": "515496768",
+      "team": "Team Soul",
+      "role": "Assaulter",
+      "layout": "4-Finger Claw",
+      "gyro_mode": "Always On",
+      "camera": {
+        "third_no_scope": 140,
+        "first_no_scope": 145,
+        "red_dot": 50,
+        "2x": 30,
+        "3x_win94": 30,
+        "4x_vss": 30,
+        "6x": 20,
+        "8x": 20
+      },
+      "ads": {
+        "third_no_scope": 140,
+        "first_no_scope": 135,
+        "red_dot": 1,
+        "2x": 1,
+        "3x_win94": 1,
+        "4x_vss": 1,
+        "6x": 1,
+        "8x": 1
+      },
+      "gyro": {
+        "third_no_scope": 360,
+        "first_no_scope": 360,
+        "red_dot": 360,
+        "2x": 360,
+        "3x_win94": 360,
+        "4x_vss": 360,
+        "6x": 80,
+        "8x": 80
+      },
+      "source_url": "https://thesportslite.com/e-sports-gaming/soul-akshat-real-name-bgmi-id-sensitivity-girlfriend-and-net-worth/",
+      "full_name": null,
+      "verified": null,
+      "status": null,
+      "quality": "full"
+    },
+    {
+      "name": "Soul Goblin",
+      "bgmi_id": "5292595691",
+      "team": "Team Soul",
+      "role": "Assaulter",
+      "layout": "3-Finger Claw",
+      "gyro_mode": "Always On",
+      "camera": {
+        "third_no_scope": 300,
+        "first_no_scope": 300,
+        "red_dot": 30,
+        "2x": 29,
+        "3x_win94": 20,
+        "4x_vss": 18,
+        "6x": 19,
+        "8x": 13
+      },
+      "ads": {
+        "third_no_scope": 300,
+        "first_no_scope": 300,
+        "red_dot": 30,
+        "2x": 30,
+        "3x_win94": 13,
+        "4x_vss": 12,
+        "6x": 18,
+        "8x": 13
+      },
+      "gyro": {
+        "third_no_scope": 400,
+        "first_no_scope": 400,
+        "red_dot": 250,
+        "2x": 250,
+        "3x_win94": 185,
+        "4x_vss": 171,
+        "6x": 111,
+        "8x": 89
+      },
+      "source_url": "https://thesportslite.com/e-sports-gaming/soul-goblin-bgmi-id-sensitivity-control-code-girlfriend-and-net-worth/",
+      "full_name": null,
+      "verified": null,
+      "status": null,
+      "quality": "full"
+    },
+    {
+      "name": "Soul Omega",
+      "bgmi_id": "51280800308",
+      "team": "Team Soul",
+      "role": "IGL",
+      "layout": "4-Finger Claw",
+      "gyro_mode": "Always On",
+      "camera": {
+        "third_no_scope": 111,
+        "first_no_scope": 112,
+        "red_dot": 50,
+        "2x": 50,
+        "3x_win94": 27,
+        "4x_vss": 24,
+        "6x": 17,
+        "8x": 18
+      },
+      "ads": {
+        "third_no_scope": 111,
+        "first_no_scope": 111,
+        "red_dot": 55,
+        "2x": 55,
+        "3x_win94": 27,
+        "4x_vss": 30,
+        "6x": 1,
+        "8x": 1
+      },
+      "gyro": {
+        "third_no_scope": 300,
+        "first_no_scope": 300,
+        "red_dot": 350,
+        "2x": 350,
+        "3x_win94": 300,
+        "4x_vss": 245,
+        "6x": 81,
+        "8x": 80
+      },
+      "source_url": "https://thesportslite.com/e-sports-gaming/soul-omega-real-name-bgmi-id-sensitivity-girlfriend-and-net-worth/",
+      "full_name": null,
+      "verified": null,
+      "status": null,
+      "quality": "full"
+    },
+    {
+      "name": "Soul Regaltos",
+      "bgmi_id": "593193849",
+      "team": "Team Soul",
+      "role": "Assaulter",
+      "layout": "4-Finger Claw",
+      "gyro_mode": "Always On",
+      "camera": {
+        "third_no_scope": 100,
+        "first_no_scope": 88,
+        "red_dot": 50,
+        "2x": 30,
+        "3x_win94": 22,
+        "4x_vss": 14,
+        "6x": 12,
+        "8x": 10
+      },
+      "ads": {
+        "third_no_scope": 100,
+        "first_no_scope": 88,
+        "red_dot": 50,
+        "2x": 30,
+        "3x_win94": 22,
+        "4x_vss": 20,
+        "6x": 12,
+        "8x": 10
+      },
+      "gyro": {
+        "third_no_scope": 306,
+        "first_no_scope": 308,
+        "red_dot": 308,
+        "2x": 305,
+        "3x_win94": 266,
+        "4x_vss": 258,
+        "6x": 42,
+        "8x": 35
+      },
+      "source_url": "https://thesportslite.com/e-sports-gaming/soul-regaltos-real-name-bgmi-id-sensitivity-girlfriend-and-net-worth/",
+      "full_name": null,
+      "verified": null,
+      "status": null,
+      "quality": "full"
+    },
+    {
+      "name": "Soul Viper",
+      "bgmi_id": "587552420",
+      "team": "Team Soul",
+      "role": "Support",
+      "layout": "4-Finger Claw",
+      "gyro_mode": "Always On",
+      "camera": {
+        "third_no_scope": 100,
+        "first_no_scope": 88,
+        "red_dot": 50,
+        "2x": 30,
+        "3x_win94": 22,
+        "4x_vss": 14,
+        "6x": 12,
+        "8x": 10
+      },
+      "ads": {
+        "third_no_scope": 120,
+        "first_no_scope": 88,
+        "red_dot": 50,
+        "2x": 30,
+        "3x_win94": 22,
+        "4x_vss": 20,
+        "6x": 14,
+        "8x": 8
+      },
+      "gyro": {
+        "third_no_scope": 230,
+        "first_no_scope": 230,
+        "red_dot": 300,
+        "2x": 210,
+        "3x_win94": 185,
+        "4x_vss": 150,
+        "6x": 120,
+        "8x": 80
+      },
+      "source_url": "https://thesportslite.com/e-sports-gaming/soul-viper-real-name-bgmi-id-sensitivity-girlfriend-and-net-worth/",
+      "full_name": null,
+      "verified": null,
+      "status": null,
+      "quality": "full"
+    },
+    {
+      "name": "Spower",
+      "full_name": "Rudra Banswani",
+      "team": "GodLike Esports",
+      "role": "Assaulter",
+      "layout": "4-Finger Claw",
+      "gyro_mode": "Always On",
+      "verified": "2026-08-22",
+      "status": "Active",
+      "camera": {
+        "third_no_scope": 120,
+        "first_no_scope": 110,
+        "red_dot": 100,
+        "2x": 70,
+        "3x_win94": 55,
+        "4x_vss": 50,
+        "6x": 20,
+        "8x": 12
+      },
+      "ads": {
+        "third_no_scope": 95,
+        "first_no_scope": 90,
+        "red_dot": 85,
+        "2x": 65,
+        "3x_win94": 45,
+        "4x_vss": 40,
+        "6x": 18,
+        "8x": 10
+      },
+      "gyro": {
+        "third_no_scope": 300,
+        "first_no_scope": 300,
+        "red_dot": 300,
+        "2x": 280,
+        "3x_win94": 245,
+        "4x_vss": 250,
+        "6x": 80,
+        "8x": 65
+      },
+      "free_look": {
+        "third_person": null,
+        "parachuting": null,
+        "first_person": null
+      },
+      "source_url": "https://sportsdigest.in/spower-bgmi-sensitivity-settings/202315/",
+      "quality": "full"
+    },
+    {
+      "name": "TAG Jelly",
+      "bgmi_id": "Unknown",
+      "team": "Team Apex Gaming (TAG)",
+      "role": "IGL / Assaulter",
+      "layout": "4-Finger Claw Gyro",
+      "gyro_mode": "Always On",
+      "camera": {
+        "third_no_scope": 115,
+        "first_no_scope": 105,
+        "red_dot": 49,
+        "2x": 35,
+        "3x_win94": 25,
+        "4x_vss": 17,
+        "6x": 13,
+        "8x": 9
+      },
+      "ads": {
+        "third_no_scope": 110,
+        "first_no_scope": 100,
+        "red_dot": 47,
+        "2x": 33,
+        "3x_win94": 24,
+        "4x_vss": 16,
+        "6x": 12,
+        "8x": 8
+      },
+      "gyro": {
+        "third_no_scope": 365,
+        "first_no_scope": 365,
+        "red_dot": 375,
+        "2x": 355,
+        "3x_win94": 275,
+        "4x_vss": 205,
+        "6x": 175,
+        "8x": 80
+      },
+      "source_url": "https://bgmisensitivity.com/pro-players/jelly/",
+      "quality": "full",
+      "full_name": null,
+      "verified": null,
+      "status": null
+    },
+    {
+      "name": "TSM AquaNox",
+      "bgmi_id": "5249343601",
+      "team": "TSM FTX India",
+      "role": "Assaulter",
+      "layout": "3-Finger Claw",
+      "gyro_mode": "Always On",
+      "camera": {
+        "third_no_scope": 135,
+        "first_no_scope": 115,
+        "red_dot": 50,
+        "2x": 58,
+        "3x_win94": 23,
+        "4x_vss": 23,
+        "6x": 13,
+        "8x": 14
+      },
+      "ads": {
+        "third_no_scope": 128,
+        "first_no_scope": 135,
+        "red_dot": 1,
+        "2x": 1,
+        "3x_win94": 1,
+        "4x_vss": 1,
+        "6x": 1,
+        "8x": 1
+      },
+      "gyro": {
+        "third_no_scope": 300,
+        "first_no_scope": 300,
+        "red_dot": 300,
+        "2x": 300,
+        "3x_win94": 231,
+        "4x_vss": 226,
+        "6x": 29,
+        "8x": 29
+      },
+      "source_url": "https://thesportslite.com/e-sports-gaming/tsm-aquanox-bgmi-id-real-name-sensitivity-girlfriend-and-net-worth/",
+      "full_name": null,
+      "verified": null,
+      "status": null,
+      "quality": "full"
+    },
+    {
+      "name": "XO Fierce",
+      "bgmi_id": "5130685348",
+      "team": "Team XO",
+      "role": "Assaulter",
+      "layout": "4-Finger Claw",
+      "gyro_mode": "Always On",
+      "camera": {
+        "third_no_scope": 55,
+        "first_no_scope": 55,
+        "red_dot": 30,
+        "2x": 30,
+        "3x_win94": 11,
+        "4x_vss": 10,
+        "6x": 7,
+        "8x": 7
+      },
+      "ads": {
+        "third_no_scope": 1,
+        "first_no_scope": 1,
+        "red_dot": 1,
+        "2x": 1,
+        "3x_win94": 1,
+        "4x_vss": 1,
+        "6x": 1,
+        "8x": 1
+      },
+      "gyro": {
+        "third_no_scope": 300,
+        "first_no_scope": 300,
+        "red_dot": 300,
+        "2x": 300,
+        "3x_win94": 250,
+        "4x_vss": 185,
+        "6x": 110,
+        "8x": 90
+      },
+      "source_url": "https://thesportslite.com/e-sports-gaming/xo-fierce-bgmi-id-real-name-age-sensitivity-girlfriend-wiki-and-net-worth/",
+      "full_name": null,
+      "verified": null,
+      "status": null,
+      "quality": "full"
+    },
+    {
+      "name": "XO Immortal",
+      "bgmi_id": "569926036",
+      "team": "Team XO",
+      "role": "Support",
+      "layout": "2-Finger + Gyro",
+      "gyro_mode": "Always On",
+      "camera": {
+        "third_no_scope": 55,
+        "first_no_scope": 55,
+        "red_dot": 30,
+        "2x": 30,
+        "3x_win94": 11,
+        "4x_vss": 10,
+        "6x": 7,
+        "8x": 7
+      },
+      "ads": {
+        "third_no_scope": 1,
+        "first_no_scope": 1,
+        "red_dot": 1,
+        "2x": 1,
+        "3x_win94": 1,
+        "4x_vss": 1,
+        "6x": 1,
+        "8x": 1
+      },
+      "gyro": {
+        "third_no_scope": 300,
+        "first_no_scope": 300,
+        "red_dot": 300,
+        "2x": 300,
+        "3x_win94": 250,
+        "4x_vss": 185,
+        "6x": 110,
+        "8x": 90
+      },
+      "source_url": "https://thesportslite.com/e-sports-gaming/xo-immortal-bgmi-id-real-name-age-sensitivity-girlfriend-wiki-and-net-worth/",
+      "full_name": null,
+      "verified": null,
+      "status": null,
+      "quality": "full"
+    },
+    {
+      "name": "Zgod",
+      "full_name": "Abhishek Choudhary",
+      "team": "GodLike Esports",
+      "role": "Support",
+      "layout": "4-Finger Claw",
+      "gyro_mode": "Always On",
+      "verified": "2026-09-22",
+      "status": "Active",
+      "camera": {
+        "third_no_scope": 120,
+        "first_no_scope": 120,
+        "red_dot": 1,
+        "2x": 2,
+        "3x_win94": 1,
+        "4x_vss": 4,
+        "6x": 1,
+        "8x": 1
+      },
+      "ads": {
+        "third_no_scope": 82,
+        "first_no_scope": 82,
+        "red_dot": 3,
+        "2x": 1,
+        "3x_win94": 12,
+        "4x_vss": 4,
+        "6x": 1,
+        "8x": 10
+      },
+      "gyro": {
+        "third_no_scope": 275,
+        "first_no_scope": 275,
+        "red_dot": 275,
+        "2x": 275,
+        "3x_win94": 165,
+        "4x_vss": 140,
+        "6x": 90,
+        "8x": 90
+      },
+      "free_look": {
+        "third_person": 100,
+        "parachuting": 100,
+        "first_person": 70
+      },
+      "source_url": "https://thesportslite.com/e-sports-gaming/zgod-bgmi-id-real-name-age-net-worth-girlfriend-and-sensitivity/",
+      "quality": "full"
+    }
+  ]
+}
