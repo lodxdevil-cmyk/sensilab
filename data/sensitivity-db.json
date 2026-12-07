@@ -1,0 +1,2654 @@
+{
+ "devices": [
+  {
+   "model": "Galaxy S24 Ultra",
+   "brand": "Samsung",
+   "platform": "android",
+   "max_fps": 120,
+   "supports_120fps": true,
+   "values": {
+    "camera": {
+     "general": 121,
+     "2x": 35,
+     "3x": 25,
+     "4x": 19,
+     "6x": 12,
+     "awm": 9,
+     "red_dot": 55,
+     "holo": 55
+    },
+    "ads": {
+     "general": 100,
+     "2x": 36,
+     "3x": 26,
+     "4x": 21,
+     "6x": 14,
+     "awm": 11,
+     "red_dot": 52,
+     "holo": 52
+    },
+    "gyro": {
+     "general": 306,
+     "2x": 286,
+     "3x": 235,
+     "4x": 194,
+     "6x": 112,
+     "awm": 87,
+     "red_dot": 296,
+     "holo": 296
+    }
+   },
+   "free_look": 136,
+   "quality": "full",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/samsung-galaxy-s24-ultra/"
+  },
+  {
+   "model": "Galaxy S25",
+   "brand": "Samsung",
+   "platform": "android",
+   "max_fps": 120,
+   "supports_120fps": true,
+   "values": {
+    "camera": {
+     "general": 125,
+     "2x": 36,
+     "3x": 26,
+     "4x": 20,
+     "6x": 13,
+     "awm": 9,
+     "red_dot": 57,
+     "holo": 57
+    },
+    "ads": {
+     "general": 104,
+     "2x": 38,
+     "3x": 27,
+     "4x": 22,
+     "6x": 15,
+     "awm": 11,
+     "red_dot": 54,
+     "holo": 54
+    },
+    "gyro": {
+     "general": 302,
+     "2x": 282,
+     "3x": 232,
+     "4x": 191,
+     "6x": 111,
+     "awm": 86,
+     "red_dot": 292,
+     "holo": 292
+    }
+   },
+   "free_look": 141,
+   "quality": "full",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/samsung-galaxy-s25/"
+  },
+  {
+   "model": "Galaxy S25 Ultra",
+   "brand": "Samsung",
+   "platform": "android",
+   "max_fps": 120,
+   "supports_120fps": true,
+   "values": {
+    "camera": {
+     "general": 120,
+     "2x": 35,
+     "3x": 25,
+     "4x": 19,
+     "6x": 12,
+     "awm": 9,
+     "red_dot": 55,
+     "holo": 55
+    },
+    "ads": {
+     "general": 100,
+     "2x": 36,
+     "3x": 26,
+     "4x": 21,
+     "6x": 14,
+     "awm": 11,
+     "red_dot": 52,
+     "holo": 52
+    },
+    "gyro": {
+     "general": 307,
+     "2x": 287,
+     "3x": 235,
+     "4x": 194,
+     "6x": 113,
+     "awm": 87,
+     "red_dot": 297,
+     "holo": 297
+    }
+   },
+   "free_look": 135,
+   "quality": "full",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/samsung-galaxy-s25-ultra/"
+  },
+  {
+   "model": "Galaxy S26",
+   "brand": "Samsung",
+   "platform": "android",
+   "max_fps": 120,
+   "supports_120fps": true,
+   "values": {
+    "camera": {
+     "general": 124,
+     "2x": 36,
+     "3x": 26,
+     "4x": 20,
+     "6x": 12,
+     "awm": 9,
+     "red_dot": 57,
+     "holo": 57,
+     "thirdparty": 124
+    },
+    "ads": {
+     "general": 103,
+     "2x": 37,
+     "3x": 27,
+     "4x": 22,
+     "6x": 14,
+     "awm": 11,
+     "red_dot": 54,
+     "holo": 54,
+     "thirdparty": 103
+    },
+    "gyro": {
+     "general": 303,
+     "2x": 283,
+     "3x": 232,
+     "4x": 192,
+     "6x": 111,
+     "awm": 86,
+     "red_dot": 293,
+     "holo": 293,
+     "thirdparty": 303
+    }
+   },
+   "free_look": 140,
+   "quality": "full",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/samsung-galaxy-s26/"
+  },
+  {
+   "model": "Galaxy S26 Ultra",
+   "brand": "Samsung",
+   "platform": "android",
+   "max_fps": 120,
+   "supports_120fps": true,
+   "values": {
+    "camera": {
+     "general": 75,
+     "2x": 42,
+     "3x": 30,
+     "4x": 24,
+     "6x": 18,
+     "awm": 12,
+     "red_dot": 35,
+     "holo": 35,
+     "thirdparty": 75
+    },
+    "ads": {
+     "general": 75,
+     "2x": 42,
+     "3x": 30,
+     "4x": 24,
+     "6x": 18,
+     "awm": 12,
+     "red_dot": 35,
+     "holo": 35,
+     "thirdparty": 75
+    },
+    "gyro": {
+     "general": 224,
+     "2x": 275,
+     "3x": 225,
+     "4x": 185,
+     "6x": 130,
+     "awm": 80,
+     "red_dot": 200,
+     "holo": 200,
+     "thirdparty": 218
+    }
+   },
+   "free_look": 120,
+   "quality": "full",
+   "source_url": "https://gyroplay.uz/en/configs/34"
+  },
+  {
+   "model": "iPhone 13 Pro",
+   "brand": "Apple",
+   "platform": "ios",
+   "max_fps": 120,
+   "supports_120fps": true,
+   "values": {
+    "camera": {
+     "general": 125,
+     "2x": 45,
+     "3x": 30,
+     "4x": 30,
+     "6x": 15,
+     "awm": 10,
+     "red_dot": 70,
+     "holo": 70,
+     "thirdparty": 125
+    },
+    "ads": {
+     "general": 100,
+     "2x": 40,
+     "3x": 35,
+     "4x": 30,
+     "6x": 14,
+     "awm": 12,
+     "red_dot": 65,
+     "holo": 65,
+     "thirdparty": 100
+    },
+    "gyro": {
+     "general": 400,
+     "2x": 400,
+     "3x": 200,
+     "4x": 135,
+     "6x": 150,
+     "awm": 0,
+     "red_dot": 400,
+     "holo": 400,
+     "thirdparty": 400
+    }
+   },
+   "free_look": 120,
+   "quality": "full",
+   "source_url": "https://www.youtube.com/watch?v=lV1dwVRL2zc"
+  },
+  {
+   "model": "iPhone 14 Pro",
+   "brand": "Apple",
+   "platform": "ios",
+   "max_fps": 120,
+   "supports_120fps": true,
+   "values": {
+    "camera": {
+     "general": 120,
+     "2x": 45,
+     "3x": 35,
+     "4x": 30,
+     "6x": 20,
+     "awm": 12,
+     "red_dot": 60,
+     "holo": 60,
+     "thirdparty": 120
+    },
+    "ads": {
+     "general": 100,
+     "2x": 40,
+     "3x": 30,
+     "4x": 25,
+     "6x": 15,
+     "awm": 10,
+     "red_dot": 50,
+     "holo": 50,
+     "thirdparty": 100
+    },
+    "gyro": {
+     "general": 300,
+     "2x": 230,
+     "3x": 180,
+     "4x": 150,
+     "6x": 100,
+     "awm": 70,
+     "red_dot": 250,
+     "holo": 250,
+     "thirdparty": 300
+    }
+   },
+   "free_look": 115,
+   "quality": "full",
+   "source_url": "https://www.geeksaroundglobe.com/chatgpt-recommended-bgmi-sensitivity-settings-prompt-formula-2025"
+  },
+  {
+   "model": "iPhone 15 Pro",
+   "brand": "Apple",
+   "platform": "ios",
+   "max_fps": 120,
+   "supports_120fps": true,
+   "values": {
+    "camera": {
+     "general": 70,
+     "2x": 40,
+     "3x": 30,
+     "4x": 25,
+     "6x": 17,
+     "awm": 11,
+     "red_dot": 35,
+     "holo": 35,
+     "thirdparty": 70
+    },
+    "ads": {
+     "general": 70,
+     "2x": 40,
+     "3x": 30,
+     "4x": 25,
+     "6x": 17,
+     "awm": 11,
+     "red_dot": 35,
+     "holo": 35,
+     "thirdparty": 70
+    },
+    "gyro": {
+     "general": 215,
+     "2x": 270,
+     "3x": 225,
+     "4x": 190,
+     "6x": 130,
+     "awm": 80,
+     "red_dot": 190,
+     "holo": 190,
+     "thirdparty": 210
+    }
+   },
+   "free_look": 115,
+   "quality": "full",
+   "source_url": "https://gyroplay.uz/en/configs/189"
+  },
+  {
+   "model": "iPhone 16 Pro",
+   "brand": "Apple",
+   "platform": "ios",
+   "max_fps": 120,
+   "supports_120fps": true,
+   "values": {
+    "camera": {
+     "general": 50,
+     "2x": 25,
+     "3x": 13,
+     "4x": 17,
+     "6x": 9,
+     "awm": 8,
+     "red_dot": 40,
+     "holo": 40,
+     "thirdparty": 50
+    },
+    "ads": {
+     "general": 200,
+     "2x": 272,
+     "3x": 157,
+     "4x": 138,
+     "6x": 90,
+     "awm": 65,
+     "red_dot": 272,
+     "holo": 272,
+     "thirdparty": 200
+    },
+    "gyro": {
+     "general": 200,
+     "2x": 272,
+     "3x": 157,
+     "4x": 138,
+     "6x": 90,
+     "awm": 65,
+     "red_dot": 272,
+     "holo": 272,
+     "thirdparty": 200
+    }
+   },
+   "free_look": 115,
+   "quality": "full",
+   "source_url": "https://sportsdigest.in/iphone-16-bgmi-sensitivity-settings-code/226047/"
+  },
+  {
+   "model": "iQOO 12",
+   "brand": "IQOO",
+   "platform": "android",
+   "max_fps": 120,
+   "supports_120fps": true,
+   "values": {
+    "camera": {
+     "general": 120,
+     "2x": 32,
+     "3x": 25,
+     "4x": 20,
+     "6x": 12,
+     "awm": 10,
+     "red_dot": 65,
+     "holo": 65,
+     "thirdparty": 120
+    },
+    "ads": {
+     "general": 110,
+     "2x": 30,
+     "3x": 35,
+     "4x": 25,
+     "6x": 18,
+     "awm": 12,
+     "red_dot": 70,
+     "holo": 70,
+     "thirdparty": 110
+    },
+    "gyro": {
+     "general": 350,
+     "2x": 280,
+     "3x": 220,
+     "4x": 150,
+     "6x": 100,
+     "awm": 65,
+     "red_dot": 380,
+     "holo": 380,
+     "thirdparty": 350
+    }
+   },
+   "free_look": 120,
+   "quality": "full",
+   "source_url": "https://pubgsensitivitymaker.blogspot.com/2025/10/king-of-battlegrounds-vivo-v30v30-pro.html"
+  },
+  {
+   "model": "iQOO 13",
+   "brand": "IQOO",
+   "platform": "android",
+   "max_fps": 120,
+   "supports_120fps": true,
+   "values": {
+    "camera": {
+     "general": 120,
+     "2x": 35,
+     "3x": 25,
+     "4x": 19,
+     "6x": 12,
+     "awm": 9,
+     "red_dot": 55,
+     "holo": 55,
+     "thirdparty": 120
+    },
+    "ads": {
+     "general": 100,
+     "2x": 36,
+     "3x": 26,
+     "4x": 21,
+     "6x": 14,
+     "awm": 11,
+     "red_dot": 52,
+     "holo": 52,
+     "thirdparty": 100
+    },
+    "gyro": {
+     "general": 307,
+     "2x": 286,
+     "3x": 235,
+     "4x": 194,
+     "6x": 112,
+     "awm": 87,
+     "red_dot": 296,
+     "holo": 296,
+     "thirdparty": 307
+    }
+   },
+   "free_look": 136,
+   "quality": "full",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/iqoo-13/"
+  },
+  {
+   "model": "OnePlus 12",
+   "brand": "OnePlus",
+   "platform": "android",
+   "max_fps": 120,
+   "supports_120fps": true,
+   "values": {
+    "camera": {
+     "general": 120,
+     "2x": 35,
+     "3x": 25,
+     "4x": 19,
+     "6x": 12,
+     "awm": 9,
+     "red_dot": 55,
+     "holo": 55
+    },
+    "ads": {
+     "general": 100,
+     "2x": 36,
+     "3x": 26,
+     "4x": 21,
+     "6x": 14,
+     "awm": 11,
+     "red_dot": 52,
+     "holo": 52
+    },
+    "gyro": {
+     "general": 307,
+     "2x": 286,
+     "3x": 235,
+     "4x": 194,
+     "6x": 112,
+     "awm": 87,
+     "red_dot": 296,
+     "holo": 296
+    }
+   },
+   "free_look": 136,
+   "quality": "full",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/oneplus-12/"
+  },
+  {
+   "model": "Poco F7",
+   "brand": "Poco",
+   "platform": "android",
+   "max_fps": 120,
+   "supports_120fps": true,
+   "values": {
+    "camera": {
+     "general": 120,
+     "2x": 35,
+     "3x": 25,
+     "4x": 19,
+     "6x": 12,
+     "awm": 9,
+     "red_dot": 55,
+     "holo": 55,
+     "thirdparty": 120
+    },
+    "ads": {
+     "general": 100,
+     "2x": 36,
+     "3x": 26,
+     "4x": 21,
+     "6x": 14,
+     "awm": 11,
+     "red_dot": 52,
+     "holo": 52,
+     "thirdparty": 100
+    },
+    "gyro": {
+     "general": 307,
+     "2x": 286,
+     "3x": 235,
+     "4x": 194,
+     "6x": 112,
+     "awm": 87,
+     "red_dot": 296,
+     "holo": 296,
+     "thirdparty": 307
+    }
+   },
+   "free_look": 135,
+   "quality": "full",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/poco-f7/"
+  },
+  {
+   "model": "Vivo T3",
+   "brand": "Vivo",
+   "platform": "android",
+   "max_fps": 90,
+   "supports_120fps": true,
+   "values": {
+    "camera": {
+     "general": 90,
+     "2x": 35,
+     "3x": 20,
+     "4x": 15,
+     "6x": 10,
+     "awm": 7,
+     "red_dot": 50,
+     "holo": 50,
+     "thirdparty": 90
+    },
+    "ads": {
+     "general": 100,
+     "2x": 45,
+     "3x": 30,
+     "4x": 20,
+     "6x": 12,
+     "awm": 10,
+     "red_dot": 60,
+     "holo": 60,
+     "thirdparty": 100
+    },
+    "gyro": {
+     "general": 300,
+     "2x": 280,
+     "3x": 250,
+     "4x": 220,
+     "6x": 140,
+     "awm": 120,
+     "red_dot": 290,
+     "holo": 290,
+     "thirdparty": 300
+    }
+   },
+   "free_look": 120,
+   "quality": "full",
+   "source_url": "https://www.scribd.com/document/885455589/BGMI-Sensitivity-Settings-VivoT3-2FingerGyro"
+  },
+  {
+   "model": "Xiaomi 15",
+   "brand": "Xiaomi",
+   "platform": "android",
+   "max_fps": 120,
+   "supports_120fps": true,
+   "values": {
+    "camera": {
+     "general": 124,
+     "2x": 36,
+     "3x": 26,
+     "4x": 20,
+     "6x": 12,
+     "awm": 9,
+     "red_dot": 57,
+     "holo": 57,
+     "thirdparty": 124
+    },
+    "ads": {
+     "general": 103,
+     "2x": 37,
+     "3x": 27,
+     "4x": 22,
+     "6x": 14,
+     "awm": 11,
+     "red_dot": 54,
+     "holo": 54,
+     "thirdparty": 103
+    },
+    "gyro": {
+     "general": 303,
+     "2x": 283,
+     "3x": 233,
+     "4x": 192,
+     "6x": 111,
+     "awm": 86,
+     "red_dot": 293,
+     "holo": 293,
+     "thirdparty": 303
+    }
+   },
+   "free_look": 139,
+   "quality": "full",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/xiaomi-15/"
+  },
+  {
+   "model": "OnePlus 14",
+   "brand": "OnePlus",
+   "platform": "android",
+   "max_fps": 120,
+   "supports_120fps": true,
+   "values": {
+    "camera": {
+     "general": 115,
+     "2x": 35,
+     "3x": 25,
+     "4x": 18,
+     "6x": 12,
+     "awm": 10,
+     "red_dot": 50,
+     "holo": 50,
+     "thirdparty": 115
+    },
+    "ads": {
+     "general": 110,
+     "2x": 40,
+     "3x": 28,
+     "4x": 20,
+     "6x": 14,
+     "awm": 12,
+     "red_dot": 55,
+     "holo": 55,
+     "thirdparty": 110
+    },
+    "gyro": {
+     "general": 300,
+     "2x": 220,
+     "3x": 180,
+     "4x": 160,
+     "6x": 100,
+     "awm": 75,
+     "red_dot": 250,
+     "holo": 250,
+     "thirdparty": 300
+    }
+   },
+   "free_look": 130,
+   "quality": "partial",
+   "source_url": "https://esportport.com/best-bgmi-sensitivity-for-android-and-ios-2026-pro-settings-guide/"
+  },
+  {
+   "model": "Galaxy A54",
+   "brand": "Samsung",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 48
+    },
+    "ads": {
+     "2x": 34,
+     "3x": 26,
+     "4x": 19,
+     "red_dot": 58
+    },
+    "gyro": {
+     "general": 310,
+     "3x": 155,
+     "4x": 105,
+     "6x": 68,
+     "red_dot": 300
+    }
+   },
+   "free_look": null,
+   "quality": "full",
+   "source_url": "https://www.gamingsensi.site/bgmi-sensitivity"
+  },
+  {
+   "model": "Galaxy M55",
+   "brand": "Samsung",
+   "platform": "android",
+   "max_fps": 90,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 119,
+     "2x": 35,
+     "3x": 25,
+     "4x": 19,
+     "6x": 12,
+     "red_dot": 54,
+     "holo": 54
+    },
+    "ads": {
+     "general": 99,
+     "2x": 36,
+     "3x": 26,
+     "4x": 21,
+     "6x": 14,
+     "red_dot": 51,
+     "holo": 51
+    },
+    "gyro": {
+     "general": 301,
+     "2x": 281,
+     "3x": 231,
+     "4x": 191,
+     "6x": 111,
+     "red_dot": 291,
+     "holo": 291
+    }
+   },
+   "free_look": 133,
+   "quality": "full",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/samsung-galaxy-m55/"
+  },
+  {
+   "model": "Galaxy M56",
+   "brand": "Samsung",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 115,
+     "2x": 33,
+     "3x": 24,
+     "4x": 18,
+     "6x": 11,
+     "red_dot": 53,
+     "holo": 53
+    },
+    "ads": {
+     "general": 96,
+     "2x": 34,
+     "3x": 25,
+     "4x": 20,
+     "6x": 13,
+     "red_dot": 50,
+     "holo": 50
+    },
+    "gyro": {
+     "general": 295,
+     "2x": 276,
+     "3x": 226,
+     "4x": 187,
+     "6x": 108,
+     "red_dot": 285,
+     "holo": 285
+    }
+   },
+   "free_look": 129,
+   "quality": "full",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/samsung-galaxy-m56/"
+  },
+  {
+   "model": "Galaxy S20",
+   "brand": "Samsung",
+   "platform": "android",
+   "max_fps": 90,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 122,
+     "2x": 36,
+     "3x": 25,
+     "4x": 19,
+     "6x": 12,
+     "awm": 9,
+     "red_dot": 56,
+     "holo": 56
+    },
+    "ads": {
+     "general": 102,
+     "2x": 37,
+     "3x": 26,
+     "4x": 21,
+     "6x": 14,
+     "awm": 11,
+     "red_dot": 53,
+     "holo": 53
+    },
+    "gyro": {
+     "general": 298,
+     "2x": 278,
+     "3x": 228,
+     "4x": 189,
+     "6x": 109,
+     "awm": 84,
+     "red_dot": 288,
+     "holo": 288
+    }
+   },
+   "free_look": 138,
+   "quality": "full",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/samsung-galaxy-s20/"
+  },
+  {
+   "model": "Galaxy S21",
+   "brand": "Samsung",
+   "platform": "android",
+   "max_fps": 90,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 122,
+     "2x": 36,
+     "3x": 25,
+     "4x": 19,
+     "6x": 12,
+     "awm": 9,
+     "red_dot": 56,
+     "holo": 56
+    },
+    "ads": {
+     "general": 102,
+     "2x": 37,
+     "3x": 26,
+     "4x": 21,
+     "6x": 14,
+     "awm": 11,
+     "red_dot": 53,
+     "holo": 53
+    },
+    "gyro": {
+     "general": 298,
+     "2x": 278,
+     "3x": 228,
+     "4x": 189,
+     "6x": 109,
+     "awm": 84,
+     "red_dot": 288,
+     "holo": 288
+    }
+   },
+   "free_look": 138,
+   "quality": "full",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/samsung-galaxy-s21/"
+  },
+  {
+   "model": "Galaxy S21 Ultra",
+   "brand": "Samsung",
+   "platform": "android",
+   "max_fps": 90,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 118,
+     "2x": 34,
+     "3x": 25,
+     "4x": 19,
+     "6x": 12,
+     "awm": 9,
+     "red_dot": 54,
+     "holo": 54
+    },
+    "ads": {
+     "general": 98,
+     "2x": 35,
+     "3x": 26,
+     "4x": 21,
+     "6x": 14,
+     "awm": 11,
+     "red_dot": 51,
+     "holo": 51
+    },
+    "gyro": {
+     "general": 302,
+     "2x": 282,
+     "3x": 232,
+     "4x": 191,
+     "6x": 111,
+     "awm": 86,
+     "red_dot": 292,
+     "holo": 292
+    }
+   },
+   "free_look": 133,
+   "quality": "full",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/samsung-galaxy-s21-ultra/"
+  },
+  {
+   "model": "Galaxy S22",
+   "brand": "Samsung",
+   "platform": "android",
+   "max_fps": 90,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 123,
+     "2x": 36,
+     "3x": 26,
+     "4x": 19,
+     "6x": 12,
+     "awm": 9,
+     "red_dot": 56,
+     "holo": 56
+    },
+    "ads": {
+     "general": 103,
+     "2x": 37,
+     "3x": 27,
+     "4x": 22,
+     "6x": 14,
+     "awm": 11,
+     "red_dot": 53,
+     "holo": 53
+    },
+    "gyro": {
+     "general": 297,
+     "2x": 277,
+     "3x": 228,
+     "4x": 188,
+     "6x": 109,
+     "awm": 84,
+     "red_dot": 287,
+     "holo": 287
+    }
+   },
+   "free_look": 138,
+   "quality": "full",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/samsung-galaxy-s22/"
+  },
+  {
+   "model": "Galaxy S22 Ultra",
+   "brand": "Samsung",
+   "platform": "android",
+   "max_fps": 90,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 118,
+     "2x": 34,
+     "3x": 25,
+     "4x": 19,
+     "6x": 12,
+     "awm": 9,
+     "red_dot": 54,
+     "holo": 54
+    },
+    "ads": {
+     "general": 98,
+     "2x": 35,
+     "3x": 26,
+     "4x": 21,
+     "6x": 14,
+     "awm": 11,
+     "red_dot": 51,
+     "holo": 51
+    },
+    "gyro": {
+     "general": 302,
+     "2x": 282,
+     "3x": 232,
+     "4x": 191,
+     "6x": 111,
+     "awm": 86,
+     "red_dot": 292,
+     "holo": 292
+    }
+   },
+   "free_look": 133,
+   "quality": "full",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/samsung-galaxy-s22-ultra/"
+  },
+  {
+   "model": "Galaxy S23",
+   "brand": "Samsung",
+   "platform": "android",
+   "max_fps": 90,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 123,
+     "2x": 36,
+     "3x": 26,
+     "4x": 19,
+     "6x": 12,
+     "awm": 9,
+     "red_dot": 56,
+     "holo": 56
+    },
+    "ads": {
+     "general": 103,
+     "2x": 37,
+     "3x": 27,
+     "4x": 22,
+     "6x": 14,
+     "awm": 11,
+     "red_dot": 53,
+     "holo": 53
+    },
+    "gyro": {
+     "general": 297,
+     "2x": 277,
+     "3x": 228,
+     "4x": 188,
+     "6x": 109,
+     "awm": 84,
+     "red_dot": 287,
+     "holo": 287
+    }
+   },
+   "free_look": 138,
+   "quality": "full",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/samsung-galaxy-s23/"
+  },
+  {
+   "model": "Galaxy S23 Ultra",
+   "brand": "Samsung",
+   "platform": "android",
+   "max_fps": 90,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 118,
+     "2x": 34,
+     "3x": 25,
+     "4x": 19,
+     "6x": 12,
+     "awm": 9,
+     "red_dot": 54,
+     "holo": 54
+    },
+    "ads": {
+     "general": 98,
+     "2x": 35,
+     "3x": 26,
+     "4x": 21,
+     "6x": 14,
+     "awm": 11,
+     "red_dot": 51,
+     "holo": 51
+    },
+    "gyro": {
+     "general": 302,
+     "2x": 282,
+     "3x": 232,
+     "4x": 191,
+     "6x": 111,
+     "awm": 86,
+     "red_dot": 292,
+     "holo": 292
+    }
+   },
+   "free_look": 133,
+   "quality": "full",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/samsung-galaxy-s23-ultra/"
+  },
+  {
+   "model": "Galaxy S24",
+   "brand": "Samsung",
+   "platform": "android",
+   "max_fps": 90,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 122,
+     "2x": 36,
+     "3x": 25,
+     "4x": 19,
+     "6x": 12,
+     "awm": 9,
+     "red_dot": 56,
+     "holo": 56
+    },
+    "ads": {
+     "general": 102,
+     "2x": 37,
+     "3x": 26,
+     "4x": 21,
+     "6x": 14,
+     "awm": 11,
+     "red_dot": 53,
+     "holo": 53
+    },
+    "gyro": {
+     "general": 298,
+     "2x": 278,
+     "3x": 228,
+     "4x": 189,
+     "6x": 109,
+     "awm": 84,
+     "red_dot": 288,
+     "holo": 288
+    }
+   },
+   "free_look": 138,
+   "quality": "full",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/samsung-galaxy-s24/"
+  },
+  {
+   "model": "iPhone 13",
+   "brand": "Apple",
+   "platform": "ios",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 119,
+     "2x": 37,
+     "3x": 29,
+     "4x": 18,
+     "6x": 14,
+     "awm": 11,
+     "red_dot": 57,
+     "holo": 57,
+     "thirdparty": 119
+    },
+    "ads": {
+     "general": 119,
+     "2x": 37,
+     "3x": 29,
+     "4x": 18,
+     "6x": 14,
+     "awm": 11,
+     "red_dot": 59,
+     "holo": 59,
+     "thirdparty": 119
+    },
+    "gyro": {
+     "general": 300,
+     "2x": 300,
+     "3x": 240,
+     "4x": 220,
+     "6x": 100,
+     "awm": 70,
+     "red_dot": 300,
+     "holo": 300,
+     "thirdparty": 300
+    }
+   },
+   "free_look": 120,
+   "quality": "full",
+   "source_url": "https://gamingnation.in/bgmi-sensitivity-by-phone/"
+  },
+  {
+   "model": "iPhone 14",
+   "brand": "Apple",
+   "platform": "ios",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 95,
+     "2x": 46,
+     "3x": 40,
+     "4x": 32,
+     "6x": 24,
+     "awm": 15,
+     "red_dot": 45,
+     "holo": 45,
+     "thirdparty": 95
+    },
+    "ads": {
+     "general": 95,
+     "2x": 46,
+     "3x": 40,
+     "4x": 32,
+     "6x": 24,
+     "awm": 15,
+     "red_dot": 45,
+     "holo": 45,
+     "thirdparty": 95
+    },
+    "gyro": {
+     "general": 120,
+     "2x": 260,
+     "3x": 220,
+     "4x": 180,
+     "6x": 120,
+     "awm": 100,
+     "red_dot": 280,
+     "holo": 280,
+     "thirdparty": 120
+    }
+   },
+   "free_look": 115,
+   "quality": "full",
+   "source_url": "https://www.youtube.com/watch?v=zme6dBl5PfE"
+  },
+  {
+   "model": "iPhone 15",
+   "brand": "Apple",
+   "platform": "ios",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 119,
+     "2x": 37,
+     "3x": 29,
+     "4x": 18,
+     "6x": 14,
+     "awm": 11,
+     "red_dot": 57,
+     "holo": 57,
+     "thirdparty": 119
+    },
+    "ads": {
+     "general": 119,
+     "2x": 37,
+     "3x": 29,
+     "4x": 18,
+     "6x": 14,
+     "awm": 11,
+     "red_dot": 59,
+     "holo": 59,
+     "thirdparty": 119
+    },
+    "gyro": {
+     "general": 215,
+     "2x": 270,
+     "3x": 225,
+     "4x": 190,
+     "6x": 130,
+     "awm": 80,
+     "red_dot": 190,
+     "holo": 190,
+     "thirdparty": 215
+    }
+   },
+   "free_look": 115,
+   "quality": "full",
+   "source_url": "https://gyroplay.uz/en/configs/189"
+  },
+  {
+   "model": "iPhone 16",
+   "brand": "Apple",
+   "platform": "ios",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 119,
+     "2x": 37,
+     "3x": 29,
+     "4x": 18,
+     "6x": 14,
+     "awm": 11,
+     "red_dot": 57,
+     "holo": 57,
+     "thirdparty": 119
+    },
+    "ads": {
+     "general": 119,
+     "2x": 37,
+     "3x": 29,
+     "4x": 18,
+     "6x": 14,
+     "awm": 11,
+     "red_dot": 59,
+     "holo": 59,
+     "thirdparty": 119
+    },
+    "gyro": {
+     "general": 215,
+     "2x": 270,
+     "3x": 225,
+     "4x": 190,
+     "6x": 130,
+     "awm": 80,
+     "red_dot": 190,
+     "holo": 190,
+     "thirdparty": 210
+    }
+   },
+   "free_look": 115,
+   "quality": "full",
+   "source_url": "https://gyroplay.uz/en/configs/190"
+  },
+  {
+   "model": "Mi 13",
+   "brand": "Xiaomi",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 76,
+     "2x": 40,
+     "3x": 26,
+     "4x": 20,
+     "6x": 14,
+     "red_dot": 38,
+     "holo": 38
+    },
+    "ads": {
+     "general": 68,
+     "2x": 36,
+     "3x": 23,
+     "4x": 18,
+     "6x": 13,
+     "red_dot": 34,
+     "holo": 34
+    },
+    "gyro": {
+     "general": 315,
+     "2x": 205,
+     "3x": 170,
+     "4x": 140,
+     "6x": 85,
+     "red_dot": 270,
+     "holo": 270
+    }
+   },
+   "free_look": 120,
+   "quality": "full",
+   "source_url": "https://gyroplay.uz/en/configs/292"
+  },
+  {
+   "model": "Mi 14",
+   "brand": "Xiaomi",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 124,
+     "2x": 36,
+     "3x": 26,
+     "4x": 20,
+     "6x": 12,
+     "red_dot": 57,
+     "holo": 57
+    },
+    "ads": {
+     "general": 103,
+     "2x": 37,
+     "3x": 27,
+     "4x": 22,
+     "6x": 14,
+     "red_dot": 54,
+     "holo": 54
+    },
+    "gyro": {
+     "general": 303,
+     "2x": 283,
+     "3x": 233,
+     "4x": 192,
+     "6x": 111,
+     "red_dot": 293,
+     "holo": 293
+    }
+   },
+   "free_look": 139,
+   "quality": "full",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/xiaomi-14/"
+  },
+  {
+   "model": "Poco F5",
+   "brand": "Poco",
+   "platform": "android",
+   "max_fps": 90,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 119,
+     "2x": 35,
+     "3x": 25,
+     "4x": 19,
+     "6x": 12,
+     "awm": 9,
+     "red_dot": 54,
+     "holo": 54,
+     "thirdparty": 54
+    },
+    "ads": {
+     "general": 99,
+     "2x": 36,
+     "3x": 26,
+     "4x": 21,
+     "6x": 14,
+     "awm": 11,
+     "red_dot": 51,
+     "holo": 51,
+     "thirdparty": 51
+    },
+    "gyro": {
+     "general": 301,
+     "2x": 281,
+     "3x": 231,
+     "4x": 191,
+     "6x": 110,
+     "awm": 85,
+     "red_dot": 291,
+     "holo": 291,
+     "thirdparty": 291
+    }
+   },
+   "free_look": 134,
+   "quality": "full",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/poco-f5"
+  },
+  {
+   "model": "Poco F5 Pro",
+   "brand": "Poco",
+   "platform": "android",
+   "max_fps": 90,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 119,
+     "2x": 35,
+     "3x": 25,
+     "4x": 19,
+     "6x": 12,
+     "awm": 9,
+     "red_dot": 54,
+     "holo": 54,
+     "thirdparty": 54
+    },
+    "ads": {
+     "general": 99,
+     "2x": 36,
+     "3x": 26,
+     "4x": 21,
+     "6x": 14,
+     "awm": 11,
+     "red_dot": 51,
+     "holo": 51,
+     "thirdparty": 51
+    },
+    "gyro": {
+     "general": 301,
+     "2x": 281,
+     "3x": 231,
+     "4x": 191,
+     "6x": 110,
+     "awm": 85,
+     "red_dot": 291,
+     "holo": 291,
+     "thirdparty": 291
+    }
+   },
+   "free_look": 134,
+   "quality": "full",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/poco-f5-pro"
+  },
+  {
+   "model": "Poco F6",
+   "brand": "Poco",
+   "platform": "android",
+   "max_fps": 90,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 119,
+     "2x": 35,
+     "3x": 25,
+     "4x": 19,
+     "6x": 12,
+     "awm": 9,
+     "red_dot": 54,
+     "holo": 54,
+     "thirdparty": 54
+    },
+    "ads": {
+     "general": 99,
+     "2x": 36,
+     "3x": 26,
+     "4x": 21,
+     "6x": 14,
+     "awm": 11,
+     "red_dot": 51,
+     "holo": 51,
+     "thirdparty": 51
+    },
+    "gyro": {
+     "general": 301,
+     "2x": 281,
+     "3x": 231,
+     "4x": 191,
+     "6x": 110,
+     "awm": 85,
+     "red_dot": 291,
+     "holo": 291,
+     "thirdparty": 291
+    }
+   },
+   "free_look": 134,
+   "quality": "full",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/poco-f6"
+  },
+  {
+   "model": "Poco M5",
+   "brand": "Poco",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 116,
+     "2x": 34,
+     "3x": 24,
+     "4x": 18,
+     "6x": 12,
+     "awm": 9,
+     "red_dot": 53,
+     "holo": 53,
+     "thirdparty": 53
+    },
+    "ads": {
+     "general": 96,
+     "2x": 35,
+     "3x": 25,
+     "4x": 20,
+     "6x": 13,
+     "awm": 11,
+     "red_dot": 50,
+     "holo": 50,
+     "thirdparty": 50
+    },
+    "gyro": {
+     "general": 295,
+     "2x": 275,
+     "3x": 226,
+     "4x": 187,
+     "6x": 108,
+     "awm": 83,
+     "red_dot": 285,
+     "holo": 285,
+     "thirdparty": 285
+    }
+   },
+   "free_look": 130,
+   "quality": "full",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/poco-m5"
+  },
+  {
+   "model": "Poco M6",
+   "brand": "Poco",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 85,
+     "2x": 48,
+     "3x": 36,
+     "4x": 30,
+     "6x": 22,
+     "awm": 16,
+     "red_dot": 42,
+     "holo": 42,
+     "thirdparty": 42
+    },
+    "ads": {
+     "general": 85,
+     "2x": 48,
+     "3x": 36,
+     "4x": 30,
+     "6x": 22,
+     "awm": 16,
+     "red_dot": 42,
+     "holo": 42,
+     "thirdparty": 42
+    },
+    "gyro": {
+     "general": 250,
+     "2x": 320,
+     "3x": 270,
+     "4x": 230,
+     "6x": 155,
+     "awm": 105,
+     "red_dot": 225,
+     "holo": 225,
+     "thirdparty": 225
+    }
+   },
+   "free_look": 125,
+   "quality": "full",
+   "source_url": "https://gyroplay.uz/en/configs/70"
+  },
+  {
+   "model": "Poco X5",
+   "brand": "Poco",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 80,
+     "2x": 45,
+     "3x": 33,
+     "4x": 27,
+     "6x": 19,
+     "awm": 13,
+     "red_dot": 39,
+     "holo": 39,
+     "thirdparty": 39
+    },
+    "ads": {
+     "general": 80,
+     "2x": 45,
+     "3x": 33,
+     "4x": 27,
+     "6x": 19,
+     "awm": 13,
+     "red_dot": 39,
+     "holo": 39,
+     "thirdparty": 39
+    },
+    "gyro": {
+     "general": 235,
+     "2x": 300,
+     "3x": 250,
+     "4x": 205,
+     "6x": 140,
+     "awm": 90,
+     "red_dot": 208,
+     "holo": 208,
+     "thirdparty": 208
+    }
+   },
+   "free_look": 120,
+   "quality": "full",
+   "source_url": "https://gyroplay.uz/en/configs/65"
+  },
+  {
+   "model": "Poco X6",
+   "brand": "Poco",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 73,
+     "2x": 41,
+     "3x": 31,
+     "4x": 25,
+     "6x": 17,
+     "awm": 11,
+     "red_dot": 34,
+     "holo": 34,
+     "thirdparty": 34
+    },
+    "ads": {
+     "general": 73,
+     "2x": 41,
+     "3x": 31,
+     "4x": 25,
+     "6x": 17,
+     "awm": 11,
+     "red_dot": 34,
+     "holo": 34,
+     "thirdparty": 34
+    },
+    "gyro": {
+     "general": 218,
+     "2x": 275,
+     "3x": 228,
+     "4x": 188,
+     "6x": 128,
+     "awm": 78,
+     "red_dot": 195,
+     "holo": 195,
+     "thirdparty": 195
+    }
+   },
+   "free_look": 120,
+   "quality": "full",
+   "source_url": "https://gyroplay.uz/en/configs/68"
+  },
+  {
+   "model": "Poco X7",
+   "brand": "Poco",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 73,
+     "2x": 41,
+     "3x": 31,
+     "4x": 25,
+     "6x": 17,
+     "awm": 11,
+     "red_dot": 34,
+     "holo": 34,
+     "thirdparty": 34
+    },
+    "ads": {
+     "general": 73,
+     "2x": 41,
+     "3x": 31,
+     "4x": 25,
+     "6x": 17,
+     "awm": 11,
+     "red_dot": 34,
+     "holo": 34,
+     "thirdparty": 34
+    },
+    "gyro": {
+     "general": 218,
+     "2x": 275,
+     "3x": 228,
+     "4x": 188,
+     "6x": 128,
+     "awm": 78,
+     "red_dot": 195,
+     "holo": 195,
+     "thirdparty": 195
+    }
+   },
+   "free_look": 120,
+   "quality": "full",
+   "source_url": "https://gyroplay.uz/en/configs/72"
+  },
+  {
+   "model": "Redmi Note 12",
+   "brand": "Redmi",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 78,
+     "2x": 44,
+     "3x": 34,
+     "4x": 28,
+     "6x": 20,
+     "red_dot": 38,
+     "holo": 38
+    },
+    "ads": {
+     "general": 78,
+     "2x": 44,
+     "3x": 34,
+     "4x": 28,
+     "6x": 20,
+     "red_dot": 38,
+     "holo": 38
+    },
+    "gyro": {
+     "general": 234,
+     "2x": 300,
+     "3x": 250,
+     "4x": 210,
+     "6x": 145,
+     "red_dot": 208,
+     "holo": 208
+    }
+   },
+   "free_look": 120,
+   "quality": "full",
+   "source_url": "https://gyroplay.uz/en/configs/36"
+  },
+  {
+   "model": "Redmi Note 13",
+   "brand": "Redmi",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 115,
+     "2x": 34,
+     "3x": 24,
+     "4x": 18,
+     "6x": 11,
+     "red_dot": 53,
+     "holo": 53
+    },
+    "ads": {
+     "general": 96,
+     "2x": 34,
+     "3x": 25,
+     "4x": 20,
+     "6x": 13,
+     "red_dot": 50,
+     "holo": 50
+    },
+    "gyro": {
+     "general": 295,
+     "2x": 275,
+     "3x": 226,
+     "4x": 187,
+     "6x": 108,
+     "red_dot": 285,
+     "holo": 285
+    }
+   },
+   "free_look": 129,
+   "quality": "full",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/redmi-note-13-4g/"
+  },
+  {
+   "model": "Vivo V27",
+   "brand": "Vivo",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 131,
+     "2x": 26,
+     "3x": 32,
+     "4x": 15,
+     "6x": 16,
+     "awm": 15,
+     "red_dot": 54,
+     "holo": 54,
+     "thirdparty": 100
+    },
+    "ads": {
+     "general": 92,
+     "2x": 31,
+     "3x": 32,
+     "4x": 26,
+     "6x": 24,
+     "awm": 24,
+     "red_dot": 49,
+     "holo": 49,
+     "thirdparty": 92
+    },
+    "gyro": {
+     "general": 400,
+     "2x": 259,
+     "3x": 267,
+     "4x": 266,
+     "6x": 120,
+     "awm": 29,
+     "red_dot": 358,
+     "holo": 358,
+     "thirdparty": 400
+    }
+   },
+   "free_look": 105,
+   "quality": "full",
+   "source_url": "https://rdtournaments.com/best-sensitivity-settings-for-vivo-v27-pro-pubg-bgmi/"
+  },
+  {
+   "model": "Black Shark 4",
+   "brand": "Black Shark",
+   "platform": "android",
+   "max_fps": 90,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 100,
+     "2x": 35,
+     "3x": 25,
+     "4x": 20,
+     "6x": 12,
+     "awm": 10,
+     "red_dot": 50,
+     "holo": 50,
+     "thirdparty": 90
+    },
+    "ads": {
+     "general": 90,
+     "2x": 30,
+     "3x": 20,
+     "4x": 15,
+     "6x": 10,
+     "awm": 8,
+     "red_dot": 45,
+     "holo": 45,
+     "thirdparty": 80
+    },
+    "gyro": {
+     "general": 250,
+     "2x": 200,
+     "3x": 150,
+     "4x": 100,
+     "6x": 60,
+     "awm": 40,
+     "red_dot": 250,
+     "holo": 250,
+     "thirdparty": 250
+    }
+   },
+   "free_look": 100,
+   "quality": "partial",
+   "source_url": "https://bgmiarena.calcbase.tech/posts/best-bgmi-sensitivity-settings"
+  },
+  {
+   "model": "Black Shark 5",
+   "brand": "Black Shark",
+   "platform": "android",
+   "max_fps": 90,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 100,
+     "2x": 35,
+     "3x": 25,
+     "4x": 20,
+     "6x": 12,
+     "awm": 10,
+     "red_dot": 50,
+     "holo": 50,
+     "thirdparty": 90
+    },
+    "ads": {
+     "general": 90,
+     "2x": 30,
+     "3x": 20,
+     "4x": 15,
+     "6x": 10,
+     "awm": 8,
+     "red_dot": 45,
+     "holo": 45,
+     "thirdparty": 80
+    },
+    "gyro": {
+     "general": 250,
+     "2x": 200,
+     "3x": 150,
+     "4x": 100,
+     "6x": 60,
+     "awm": 40,
+     "red_dot": 250,
+     "holo": 250,
+     "thirdparty": 250
+    }
+   },
+   "free_look": 100,
+   "quality": "partial",
+   "source_url": "https://pubgframes.vercel.app/devices/black-shark/black-shark-5"
+  },
+  {
+   "model": "Galaxy A52",
+   "brand": "Samsung",
+   "platform": "android",
+   "max_fps": 40,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 65
+    },
+    "ads": {
+     "general": 85
+    },
+    "gyro": null
+   },
+   "free_look": null,
+   "quality": "partial",
+   "source_url": "https://www.ourwitty.com/2023/03/bgmi-0-recoil-sensitive-settings-for-6x.html"
+  },
+  {
+   "model": "iPhone 11",
+   "brand": "Apple",
+   "platform": "ios",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 115,
+     "2x": 45,
+     "3x": 35,
+     "4x": 30,
+     "6x": 20,
+     "awm": 15,
+     "red_dot": 55,
+     "holo": 55,
+     "thirdparty": 115
+    },
+    "ads": {
+     "general": 105,
+     "2x": 40,
+     "3x": 30,
+     "4x": 25,
+     "6x": 15,
+     "awm": 10,
+     "red_dot": 50,
+     "holo": 50,
+     "thirdparty": 105
+    },
+    "gyro": {
+     "general": 300,
+     "2x": 250,
+     "3x": 200,
+     "4x": 150,
+     "6x": 100,
+     "awm": 70,
+     "red_dot": 300,
+     "holo": 300,
+     "thirdparty": 300
+    }
+   },
+   "free_look": 115,
+   "quality": "partial",
+   "source_url": "https://gamingkhabar.com/bgmi-sensitivity-for-iphone-camera-ads-and-gyroscope-settings-for-ios-/"
+  },
+  {
+   "model": "iPhone 12",
+   "brand": "Apple",
+   "platform": "ios",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 115,
+     "2x": 45,
+     "3x": 35,
+     "4x": 30,
+     "6x": 20,
+     "awm": 15,
+     "red_dot": 55,
+     "holo": 55,
+     "thirdparty": 115
+    },
+    "ads": {
+     "general": 105,
+     "2x": 40,
+     "3x": 30,
+     "4x": 25,
+     "6x": 15,
+     "awm": 10,
+     "red_dot": 50,
+     "holo": 50,
+     "thirdparty": 105
+    },
+    "gyro": {
+     "general": 300,
+     "2x": 250,
+     "3x": 200,
+     "4x": 150,
+     "6x": 100,
+     "awm": 70,
+     "red_dot": 300,
+     "holo": 300,
+     "thirdparty": 300
+    }
+   },
+   "free_look": 115,
+   "quality": "partial",
+   "source_url": "https://www.youtube.com/watch?v=8RbFAFtIZbY"
+  },
+  {
+   "model": "iPhone 12 Pro",
+   "brand": "Apple",
+   "platform": "ios",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 115,
+     "2x": 45,
+     "3x": 35,
+     "4x": 30,
+     "6x": 20,
+     "awm": 15,
+     "red_dot": 55,
+     "holo": 55,
+     "thirdparty": 115
+    },
+    "ads": {
+     "general": 105,
+     "2x": 40,
+     "3x": 30,
+     "4x": 25,
+     "6x": 15,
+     "awm": 10,
+     "red_dot": 50,
+     "holo": 50,
+     "thirdparty": 105
+    },
+    "gyro": {
+     "general": 300,
+     "2x": 250,
+     "3x": 200,
+     "4x": 150,
+     "6x": 100,
+     "awm": 70,
+     "red_dot": 300,
+     "holo": 300,
+     "thirdparty": 300
+    }
+   },
+   "free_look": 115,
+   "quality": "partial",
+   "source_url": "https://www.youtube.com/watch?v=9U4FRuCt3A4"
+  },
+  {
+   "model": "iQOO Neo 7",
+   "brand": "IQOO",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 120,
+     "3x": 30,
+     "4x": 20,
+     "thirdparty": 120
+    },
+    "ads": {
+     "3x": 30,
+     "4x": 20
+    },
+    "gyro": {
+     "3x": 180,
+     "4x": 140
+    }
+   },
+   "free_look": 120,
+   "quality": "partial",
+   "source_url": "https://www.youtube.com/watch?v=b0F2Q8QtmAk"
+  },
+  {
+   "model": "Mi 11",
+   "brand": "Xiaomi",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 80
+    },
+    "ads": {
+     "general": 95
+    },
+    "gyro": null
+   },
+   "free_look": null,
+   "quality": "partial",
+   "source_url": "https://www.ourwitty.com/2023/03/bgmi-0-recoil-sensitive-settings-for-6x.html"
+  },
+  {
+   "model": "OnePlus 10 Pro",
+   "brand": "OnePlus",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 130,
+     "2x": 55,
+     "3x": 45,
+     "4x": 38,
+     "6x": 25,
+     "awm": 18,
+     "red_dot": 70,
+     "holo": 70
+    },
+    "ads": {
+     "general": 115,
+     "2x": 50,
+     "3x": 38,
+     "4x": 30,
+     "6x": 20,
+     "awm": 14,
+     "red_dot": 60,
+     "holo": 60
+    },
+    "gyro": {
+     "general": 330,
+     "2x": 250,
+     "3x": 200,
+     "4x": 170,
+     "6x": 120,
+     "awm": 80,
+     "red_dot": 270,
+     "holo": 270
+    }
+   },
+   "free_look": null,
+   "quality": "partial",
+   "source_url": "https://geeksaroundglobe.com/chatgpt-recommended-bgmi-sensitivity-settings-prompt-formula-2025/"
+  },
+  {
+   "model": "OnePlus 11",
+   "brand": "OnePlus",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 130,
+     "2x": 55,
+     "3x": 45,
+     "4x": 38,
+     "6x": 25,
+     "awm": 18,
+     "red_dot": 70,
+     "holo": 70
+    },
+    "ads": {
+     "general": 115,
+     "2x": 50,
+     "3x": 38,
+     "4x": 30,
+     "6x": 20,
+     "awm": 14,
+     "red_dot": 60,
+     "holo": 60
+    },
+    "gyro": {
+     "general": 330,
+     "2x": 250,
+     "3x": 200,
+     "4x": 170,
+     "6x": 120,
+     "awm": 80,
+     "red_dot": 270,
+     "holo": 270
+    }
+   },
+   "free_look": null,
+   "quality": "partial",
+   "source_url": "https://geeksaroundglobe.com/chatgpt-recommended-bgmi-sensitivity-settings-prompt-formula-2025/"
+  },
+  {
+   "model": "Redmi Note 10",
+   "brand": "Redmi",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "3x": 24,
+     "red_dot": 53
+    },
+    "ads": {
+     "3x": 25
+    },
+    "gyro": null
+   },
+   "free_look": null,
+   "quality": "partial",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/redmi-note-10/"
+  },
+  {
+   "model": "Redmi Note 11",
+   "brand": "Redmi",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 52
+    },
+    "ads": {
+     "2x": 38,
+     "3x": 30,
+     "4x": 22,
+     "red_dot": 62
+    },
+    "gyro": {
+     "general": 335,
+     "3x": 170,
+     "4x": 115,
+     "6x": 75,
+     "red_dot": 325
+    }
+   },
+   "free_look": null,
+   "quality": "partial",
+   "source_url": "https://www.gamingsensi.site/bgmi-sensitivity"
+  },
+  {
+   "model": "Vivo T4",
+   "brand": "Vivo",
+   "platform": "android",
+   "max_fps": 90,
+   "supports_120fps": false,
+   "values": {
+    "camera": {
+     "general": 118,
+     "2x": 34,
+     "3x": 25,
+     "4x": 19,
+     "6x": 12,
+     "awm": 9,
+     "red_dot": 54,
+     "holo": 54,
+     "thirdparty": 118
+    },
+    "ads": {
+     "general": 118,
+     "2x": 34,
+     "3x": 26,
+     "4x": 19,
+     "6x": 12,
+     "awm": 9,
+     "red_dot": 57,
+     "holo": 57,
+     "thirdparty": 118
+    },
+    "gyro": {
+     "3x": 231
+    }
+   },
+   "free_look": 125,
+   "quality": "partial",
+   "source_url": "https://sensitivitygenerator.com/pubg-mobile-sensitivity/vivo-t4-pro/"
+  },
+  {
+   "model": "Galaxy A73",
+   "brand": "Samsung",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": null,
+    "ads": null,
+    "gyro": null
+   },
+   "free_look": null,
+   "quality": "none",
+   "source_url": "https://www.youtube.com/watch?v=TtjCB8vQA3U"
+  },
+  {
+   "model": "Galaxy M13",
+   "brand": "Samsung",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": null,
+    "ads": null,
+    "gyro": null
+   },
+   "free_look": null,
+   "quality": "none",
+   "source_url": "https://www.youtube.com/watch?v=zWHq7nGTGdY"
+  },
+  {
+   "model": "Galaxy M53",
+   "brand": "Samsung",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": null,
+    "ads": null,
+    "gyro": null
+   },
+   "free_look": null,
+   "quality": "none",
+   "source_url": "https://www.youtube.com/watch?v=cORbBI2Q52M"
+  },
+  {
+   "model": "Galaxy M54",
+   "brand": "Samsung",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": null,
+    "ads": null,
+    "gyro": null
+   },
+   "free_look": null,
+   "quality": "none",
+   "source_url": "https://gamingkhabar.com/bgmi-sensitivity-for-samsung-galaxy-phones-camera-ads-and-gyroscope-fo/"
+  },
+  {
+   "model": "Google Pixel 6",
+   "brand": "Google",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": null,
+    "ads": null,
+    "gyro": null
+   },
+   "free_look": null,
+   "quality": "none",
+   "source_url": "https://www.gadgets360.com/games/features/bgmi-sensitivity-settings-7523742"
+  },
+  {
+   "model": "Google Pixel 7",
+   "brand": "Google",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": null,
+    "ads": null,
+    "gyro": null
+   },
+   "free_look": null,
+   "quality": "none",
+   "source_url": "https://www.gizmochina.com/guides/bgmi-sensitivity-settings/"
+  },
+  {
+   "model": "Google Pixel 8",
+   "brand": "Google",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": null,
+    "ads": null,
+    "gyro": null
+   },
+   "free_look": null,
+   "quality": "none",
+   "source_url": "https://game.naukritips.com/bgmi-best-sensitivity-settings-2026/"
+  },
+  {
+   "model": "iQOO Neo 8",
+   "brand": "IQOO",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": null,
+    "ads": null,
+    "gyro": null
+   },
+   "free_look": null,
+   "quality": "none",
+   "source_url": "N/A"
+  },
+  {
+   "model": "Mi 12",
+   "brand": "Xiaomi",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": null,
+    "ads": null,
+    "gyro": null
+   },
+   "free_look": null,
+   "quality": "none",
+   "source_url": "https://rdtournaments.com/best-sensitivity-settings-for-xiaomi-12pro-pubg-bgmi/"
+  },
+  {
+   "model": "Moto Edge 40",
+   "brand": "Motorola",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": null,
+    "ads": null,
+    "gyro": null
+   },
+   "free_look": null,
+   "quality": "none",
+   "source_url": "https://www.youtube.com/watch?v=tO3ZzSUZTPQ"
+  },
+  {
+   "model": "Moto G84",
+   "brand": "Motorola",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": null,
+    "ads": null,
+    "gyro": null
+   },
+   "free_look": null,
+   "quality": "none",
+   "source_url": "https://bgmisensitivity.com/devices/"
+  },
+  {
+   "model": "Moto G94",
+   "brand": "Motorola",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": null,
+    "ads": null,
+    "gyro": null
+   },
+   "free_look": null,
+   "quality": "none",
+   "source_url": "https://bgmisensitivity.com/devices/"
+  },
+  {
+   "model": "OnePlus 13",
+   "brand": "OnePlus",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": null,
+    "ads": null,
+    "gyro": null
+   },
+   "free_look": null,
+   "quality": "none",
+   "source_url": "https://techplayforge.com/best-bgmi-sensitivity-settings-2026/"
+  },
+  {
+   "model": "OnePlus 9",
+   "brand": "OnePlus",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": null,
+    "ads": null,
+    "gyro": null
+   },
+   "free_look": null,
+   "quality": "none",
+   "source_url": "https://www.youtube.com/watch?v=33Y6Kpf8qLw"
+  },
+  {
+   "model": "OnePlus Nord",
+   "brand": "OnePlus",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": null,
+    "ads": null,
+    "gyro": null
+   },
+   "free_look": null,
+   "quality": "none",
+   "source_url": "https://gamingnation.in/bgmi-sensitivity-by-phone/"
+  },
+  {
+   "model": "Oppo Reno 10",
+   "brand": "Oppo",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": null,
+    "ads": null,
+    "gyro": null
+   },
+   "free_look": null,
+   "quality": "none",
+   "source_url": "N/A"
+  },
+  {
+   "model": "Oppo Reno 11",
+   "brand": "Oppo",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": null,
+    "ads": null,
+    "gyro": null
+   },
+   "free_look": null,
+   "quality": "none",
+   "source_url": "N/A"
+  },
+  {
+   "model": "Realme 11",
+   "brand": "Realme",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": null,
+    "ads": null,
+    "gyro": null
+   },
+   "free_look": null,
+   "quality": "none",
+   "source_url": "N/A"
+  },
+  {
+   "model": "Realme 12",
+   "brand": "Realme",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": null,
+    "ads": null,
+    "gyro": null
+   },
+   "free_look": null,
+   "quality": "none",
+   "source_url": "N/A"
+  },
+  {
+   "model": "Vivo V29",
+   "brand": "Vivo",
+   "platform": "android",
+   "max_fps": 60,
+   "supports_120fps": false,
+   "values": {
+    "camera": null,
+    "ads": null,
+    "gyro": null
+   },
+   "free_look": null,
+   "quality": "none",
+   "source_url": "N/A"
+  }
+ ],
+ "count": 77
+}

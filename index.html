@@ -3,126 +3,234 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SensiLab — BGMI Sensitivity Generator</title>
-<meta name="description" content="Find the perfect BGMI (Battlegrounds Mobile India) sensitivity settings for your device and playstyle. Browse pro player settings. Free, instant, no sign-up.">
-<meta property="og:title" content="SensiLab — BGMI Sensitivity Generator">
-<meta property="og:description" content="Find the perfect BGMI sensitivity settings for your device and playstyle. Browse pro player settings.">
+<title>SensiLab — BGMI Sensitivity + 120 FPS Settings</title>
+<meta name="description" content="Search your phone model — full BGMI sensitivity (Camera/ADS/Gyro/Free Look) + 120 FPS guide + 51 pro players. Gaming-grade settings, instant.">
+<meta property="og:title" content="SensiLab — BGMI Sensitivity for Your Phone">
+<meta property="og:description" content="Phone model search + full BGMI sensitivity + 120 FPS + pro player database.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎯</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#0a0e17; --panel:#111827; --panel2:#1a2334; --line:#263349;
-  --txt:#e6edf7; --mut:#8ea0bf; --acc:#ffb43a; --acc2:#38bdf8; --good:#4ade80;
+  --bg:#04060d; --panel:#0b101f; --panel2:#111a2e; --line:#1d2b47;
+  --txt:#dce6f5; --mut:#6e82a6; --neon:#00f0ff; --neon-dim:rgba(0,240,255,.15);
+  --pink:#ff2e63; --lime:#7dff4a; --gold:#ffb43a;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--txt);font-family:'Segoe UI',system-ui,-apple-system,sans-serif;min-height:100vh}
-.wrap{max-width:960px;margin:0 auto;padding:24px 16px 60px}
-header{text-align:center;padding:28px 0 18px}
-.logo{font-size:34px;font-weight:800;letter-spacing:1px}
-.logo span{color:var(--acc)}
-.tag{color:var(--mut);margin-top:6px;font-size:15px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;margin-top:18px}
-.card h2{font-size:17px;color:var(--acc2);margin-bottom:14px;text-transform:uppercase;letter-spacing:.5px}
-.card h3{font-size:14px;color:var(--acc);margin:18px 0 8px;text-transform:uppercase;letter-spacing:.5px}
+body{background:var(--bg);color:var(--txt);font-family:'Rajdhani','Segoe UI',system-ui,sans-serif;font-size:16px;min-height:100vh;letter-spacing:.02em}
+/* grid + glow background */
+body::before{content:"";position:fixed;inset:0;z-index:-1;
+  background:
+    radial-gradient(600px 300px at 50% -60px,rgba(0,240,255,.13),transparent 70%),
+    radial-gradient(500px 300px at 90% 100%,rgba(255,46,99,.07),transparent 70%),
+    linear-gradient(transparent 97%,rgba(0,240,255,.045) 100%),
+    linear-gradient(90deg,transparent 97%,rgba(0,240,255,.045) 100%),
+    #04060d;
+  background-size:auto,auto,44px 44px,44px 44px,auto;}
+.wrap{max-width:960px;margin:0 auto;padding:20px 14px 60px}
+
+/* ===== HEADER ===== */
+header{padding:34px 0 10px;text-align:center;position:relative}
+.logo{font-family:'Orbitron',sans-serif;font-size:40px;font-weight:900;letter-spacing:4px;
+  color:#fff;text-shadow:0 0 18px rgba(0,240,255,.65),0 0 40px rgba(0,240,255,.3)}
+.logo span{color:var(--neon)}
+.logo .dot{display:inline-block;width:10px;height:10px;background:var(--pink);border-radius:50%;
+  box-shadow:0 0 12px var(--pink);animation:pulse 1.6s infinite;margin-left:4px}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.tag{color:var(--mut);margin-top:10px;font-size:15px;font-weight:500;text-transform:uppercase;letter-spacing:2.5px}
+.hud-strip{display:flex;justify-content:center;gap:22px;margin-top:16px;flex-wrap:wrap}
+.hud-item{font-family:'Orbitron',sans-serif;font-size:11px;letter-spacing:1.5px;color:var(--mut);
+  border:1px solid var(--line);background:rgba(17,26,46,.6);padding:7px 14px;display:flex;align-items:center;gap:8px}
+.hud-item b{color:var(--neon);font-weight:700}
+.hud-item .led{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 8px var(--lime);animation:pulse 2s infinite}
+
+/* ===== CARDS ===== */
+.card{background:linear-gradient(160deg,var(--panel) 0%,#0a0f1d 100%);
+  border:1px solid var(--line);border-radius:4px;
+  clip-path:polygon(0 14px,14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%);
+  position:relative;padding:24px 22px;margin-top:22px}
+.card::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,var(--neon),transparent 60%);opacity:.7}
+.card h2{font-family:'Orbitron',sans-serif;font-size:15px;font-weight:700;color:var(--neon);
+  margin-bottom:16px;letter-spacing:2px;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.card h2::before{content:"";width:4px;height:18px;background:var(--neon);box-shadow:0 0 10px var(--neon)}
+.card h3{font-family:'Orbitron',sans-serif;font-size:12.5px;color:var(--gold);margin:20px 0 8px;
+  text-transform:uppercase;letter-spacing:1.5px;font-weight:700}
 .grp{margin-bottom:18px}
-.grp label{display:block;font-size:13px;color:var(--mut);margin-bottom:8px;text-transform:uppercase;letter-spacing:.6px}
+.grp label{display:block;font-size:12px;color:var(--mut);margin-bottom:9px;text-transform:uppercase;letter-spacing:2px;font-weight:600}
 .opts{display:flex;flex-wrap:wrap;gap:8px}
-.opts button{background:var(--panel2);border:1px solid var(--line);color:var(--txt);padding:10px 16px;border-radius:9px;font-size:14px;cursor:pointer;transition:.15s}
-.opts button:hover{border-color:var(--acc2)}
-.opts button.on{background:var(--acc);border-color:var(--acc);color:#0a0e17;font-weight:700}
-#go{width:100%;background:linear-gradient(90deg,var(--acc),#ff8c42);border:none;color:#111;border-radius:11px;padding:15px;font-size:16px;font-weight:800;cursor:pointer;letter-spacing:.5px;margin-top:6px}
+.opts button{background:var(--panel2);border:1px solid var(--line);color:var(--txt);padding:10px 15px;
+  font-size:14px;font-family:'Rajdhani';font-weight:600;cursor:pointer;transition:.15s;letter-spacing:.4px}
+.opts button:hover{border-color:var(--neon);color:var(--neon)}
+.opts button.on{background:var(--neon);border-color:var(--neon);color:#04060d;font-weight:700;
+  box-shadow:0 0 14px rgba(0,240,255,.5)}
+#go{width:100%;background:linear-gradient(90deg,var(--neon) 0%,#0080ff 100%);border:none;color:#04060d;
+  border-radius:2px;padding:16px;font-size:17px;font-weight:800;cursor:pointer;letter-spacing:3px;
+  font-family:'Orbitron';margin-top:8px;transition:.2s;position:relative;overflow:hidden}
+#go:hover{box-shadow:0 0 24px rgba(0,240,255,.65);transform:translateY(-1px)}
 #go:active{transform:scale(.98)}
 #result{display:none}
-.tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:10px;margin-top:8px}
-table{width:100%;border-collapse:collapse;margin:0;min-width:640px}
-th,td{padding:9px 7px;text-align:center;border-bottom:1px solid var(--line);font-size:13px;white-space:nowrap}
-th{color:var(--mut);text-transform:uppercase;font-size:11px;letter-spacing:.5px;background:var(--panel2)}
-tbody tr:last-child td{border-bottom:none}
-td.big{font-size:17px;font-weight:800;color:var(--acc)}
-td.rl{color:var(--mut);font-size:12px}
-.free{display:flex;align-items:center;gap:14px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-top:10px}
-.free .v{font-size:24px;font-weight:800;color:var(--acc2)}
-.free .l{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.5px}
-.tip{background:var(--panel2);border-left:3px solid var(--acc2);padding:12px 14px;border-radius:8px;margin-top:10px;font-size:14px;color:var(--txt)}
-.tip b{color:var(--acc2)}
-.copyrow{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
-.copyrow button{flex:1;min-width:130px;background:var(--panel2);border:1px solid var(--line);color:var(--txt);padding:11px;border-radius:9px;cursor:pointer;font-size:14px}
-.copyrow button:hover{border-color:var(--acc)}
-footer{text-align:center;color:var(--mut);font-size:12px;margin-top:30px}
-@media(max-width:560px){.opts button{flex:1 1 40%}}
 
-/* Pro Players */
-.pp-search{width:100%;background:var(--panel2);border:1px solid var(--line);color:var(--txt);padding:12px 14px;border-radius:10px;font-size:15px;margin-bottom:14px}
-.pp-search::placeholder{color:var(--mut)}
-.pp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-top:14px}
-.pp-card{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:14px;cursor:pointer;transition:.15s;position:relative}
-.pp-card:hover{border-color:var(--acc2);transform:translateY(-1px)}
-.pp-card.active{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
-.pp-name{font-size:16px;font-weight:700;color:var(--txt)}
-.pp-team{font-size:12px;color:var(--mut);margin-top:2px}
-.pp-badge{display:inline-block;font-size:10px;font-weight:700;padding:2px 7px;border-radius:4px;margin-top:6px;text-transform:uppercase}
-.pp-badge.full{background:#064e3b;color:#4ade80}
-.pp-badge.partial{background:#422006;color:#fbbf24}
-.pp-badge.none{background:#1e1b4b;color:#a5b4fc}
-.pp-2026{position:absolute;top:10px;right:10px;font-size:10px;color:var(--good);font-weight:700}
-.pp-detail{display:none;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px;margin-top:16px}
+/* tables */
+.tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);margin-top:8px;background:rgba(4,8,18,.5)}
+table{width:100%;border-collapse:collapse;margin:0;min-width:640px}
+th,td{padding:9px 7px;text-align:center;border-bottom:1px solid rgba(29,43,71,.7);font-size:13.5px;white-space:nowrap}
+th{color:var(--mut);text-transform:uppercase;font-size:10.5px;letter-spacing:1.5px;font-weight:700;
+  background:rgba(17,26,46,.85);font-family:'Orbitron'}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:rgba(0,240,255,.05)}
+td.big{font-family:'Orbitron';font-size:15px;font-weight:700;color:var(--neon);text-shadow:0 0 8px rgba(0,240,255,.35)}
+td.rl{color:var(--mut);font-size:12px;text-align:left;letter-spacing:1px;font-weight:600}
+.free{display:flex;align-items:center;gap:14px;background:var(--panel2);border:1px solid var(--line);
+  border-left:3px solid var(--neon);padding:12px 16px;margin-top:10px}
+.free .v{font-family:'Orbitron';font-size:26px;font-weight:900;color:var(--neon);text-shadow:0 0 12px rgba(0,240,255,.5)}
+.free .l{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:1.5px;font-weight:700;line-height:1.4}
+.tip{background:rgba(17,26,46,.7);border-left:3px solid var(--pink);padding:13px 15px;margin-top:10px;
+  font-size:14.5px;color:var(--txt);line-height:1.55}
+.tip b{color:var(--neon)}
+.tip.b120{border-left-color:var(--lime);background:rgba(20,40,20,.45)}
+.tip.b120 b{color:var(--lime)}
+.copyrow{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.copyrow button{flex:1;min-width:200px;background:transparent;border:1px solid var(--neon);color:var(--neon);
+  padding:12px;border-radius:2px;cursor:pointer;font-size:14px;font-family:'Rajdhani';font-weight:700;
+  letter-spacing:1.5px;text-transform:uppercase;transition:.15s}
+.copyrow button:hover{background:var(--neon-dim);box-shadow:0 0 16px rgba(0,240,255,.4)}
+footer{text-align:center;color:var(--mut);font-size:12px;margin-top:36px;letter-spacing:1.5px;text-transform:uppercase}
+@media(max-width:560px){.opts button{flex:1 1 40%}.logo{font-size:30px}}
+
+/* ===== PHONE SEARCH ===== */
+.ph-search{width:100%;background:rgba(4,8,18,.8);border:2px solid var(--line);color:#fff;padding:16px 18px;
+  font-size:18px;font-family:'Rajdhani';font-weight:600;letter-spacing:.5px;transition:.2s;border-radius:2px}
+.ph-search:focus{outline:none;border-color:var(--neon);box-shadow:0 0 20px rgba(0,240,255,.35)}
+.ph-search::placeholder{color:var(--mut)}
+.ph-hint{font-size:13px;color:var(--mut);margin-top:10px;line-height:1.5}
+.ph-dev{display:none;background:linear-gradient(160deg,var(--panel),#0a0f1d);
+  border:1px solid var(--line);padding:22px;margin-top:16px;
+  clip-path:polygon(0 14px,14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%)}
+.ph-dev.show{display:block}
+.ph-dev::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--pink),transparent 50%)}
+.dev-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.dev-name{font-family:'Orbitron';font-size:24px;font-weight:900;color:#fff;text-shadow:0 0 14px rgba(0,240,255,.4)}
+.dev-brand{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:2px;font-weight:600}
+.badge{display:inline-block;font-size:10px;font-weight:700;padding:4px 10px;border-radius:2px;
+  text-transform:uppercase;letter-spacing:1.5px;font-family:'Orbitron'}
+.badge.b120{background:rgba(125,255,74,.12);color:var(--lime);border:1px solid var(--lime);box-shadow:0 0 10px rgba(125,255,74,.4)}
+.badge.b90{background:rgba(0,240,255,.1);color:var(--neon);border:1px solid var(--neon)}
+.badge.b60{background:rgba(110,130,166,.15);color:var(--mut);border:1px solid var(--line)}
+.badge.bfull{background:rgba(125,255,74,.1);color:var(--lime);border:1px solid rgba(125,255,74,.4)}
+.badge.bnone{background:rgba(255,180,58,.1);color:var(--gold);border:1px solid rgba(255,180,58,.4)}
+.badge.bpart{background:rgba(255,180,58,.1);color:var(--gold);border:1px solid rgba(255,180,58,.4)}
+.dev-note{font-size:13.5px;color:var(--mut);margin-top:12px;line-height:1.55}
+
+/* ===== PRO PLAYERS ===== */
+.pp-search{width:100%;background:rgba(4,8,18,.8);border:1px solid var(--line);color:#fff;
+  padding:13px 15px;font-size:15px;font-family:'Rajdhani';font-weight:600;margin-bottom:14px;transition:.2s;border-radius:2px}
+.pp-search:focus{outline:none;border-color:var(--pink);box-shadow:0 0 16px rgba(255,46,99,.35)}
+.pp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(195px,1fr));gap:10px;margin-top:14px}
+.pp-card{background:var(--panel2);border:1px solid var(--line);padding:14px;cursor:pointer;
+  transition:.15s;position:relative;border-radius:2px}
+.pp-card::after{content:"";position:absolute;top:0;left:0;width:18px;height:2px;background:var(--pink)}
+.pp-card:hover{border-color:var(--pink);transform:translateY(-2px);box-shadow:0 4px 18px rgba(255,46,99,.18)}
+.pp-card.active{border-color:var(--neon);box-shadow:0 0 0 1px var(--neon),0 0 18px rgba(0,240,255,.3)}
+.pp-card.active::after{background:var(--neon)}
+.pp-name{font-family:'Orbitron';font-size:14px;font-weight:700;color:#fff;letter-spacing:.5px}
+.pp-team{font-size:12px;color:var(--mut);margin-top:4px;text-transform:uppercase;letter-spacing:1px}
+.pp-badge{display:inline-block;font-size:9px;font-weight:700;padding:2px 8px;border-radius:2px;
+  margin-top:8px;text-transform:uppercase;letter-spacing:1.5px;font-family:'Orbitron'}
+.pp-badge.full{background:rgba(125,255,74,.12);color:var(--lime)}
+.pp-badge.partial{background:rgba(255,180,58,.12);color:var(--gold)}
+.pp-badge.none{background:rgba(0,240,255,.1);color:var(--neon)}
+.pp-2026{position:absolute;top:10px;right:10px;font-size:10px;color:var(--lime);font-weight:800;
+  font-family:'Orbitron';text-shadow:0 0 8px rgba(125,255,74,.6)}
+.pp-detail{display:none;border:1px solid var(--line);border-left:3px solid var(--pink);
+  padding:20px;margin-top:16px;background:rgba(4,8,18,.6);border-radius:2px}
 .pp-detail.show{display:block}
-.pp-detail h3{color:var(--acc2);font-size:18px;margin-bottom:4px}
-.pp-meta{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:var(--mut);margin-bottom:14px}
-.pp-meta span{background:var(--panel2);padding:4px 10px;border-radius:6px}
+.pp-detail h3{color:#fff;font-size:20px;margin-bottom:6px;text-transform:uppercase}
+.pp-meta{display:flex;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--mut);margin-bottom:14px;font-weight:600}
+.pp-meta span{background:var(--panel2);padding:5px 11px;border-radius:2px;letter-spacing:.5px}
 .pp-tables{margin-top:12px}
-.pp-src{font-size:11px;color:var(--mut);margin-top:12px}
-.pp-src a{color:var(--acc2);text-decoration:none}
-.pp-count{font-size:13px;color:var(--mut);margin-bottom:10px}
+.pp-src{font-size:11px;color:var(--mut);margin-top:14px;word-break:break-all}
+.pp-src a{color:var(--neon);text-decoration:none}
+.pp-count{font-size:12px;color:var(--mut);margin-bottom:10px;letter-spacing:1.5px;text-transform:uppercase;font-weight:600}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
-  <div class="logo">SENSI<span>LAB</span></div>
-  <div class="tag">Find your perfect BGMI sensitivity in 10 seconds</div>
+  <div class="logo">SENSI<span>LAB</span><span class="dot"></span></div>
+  <div class="tag">BGMI Sensitivity Command Center</div>
+  <div class="hud-strip">
+    <div class="hud-item"><span class="led"></span>DB: <b id="hudDev">—</b> DEVICES</div>
+    <div class="hud-item"><span class="led"></span>PROS: <b id="hudPro">—</b> PLAYERS</div>
+    <div class="hud-item"><span class="led"></span>120 FPS: <b id="hud120">—</b> PHONES</div>
+  </div>
 </header>
 
+<!-- ============ PHONE MODEL SEARCH ============ -->
 <div class="card">
-  <h2>Your Setup</h2>
+  <h2>📱 Phone Model Search</h2>
+  <input type="text" class="ph-search" id="phSearch" list="phList" placeholder="Phone ka naam likho… e.g. OnePlus 12, Galaxy S24 Ultra, iPhone 15">
+  <datalist id="phList"></datalist>
+  <div class="ph-hint" id="phHint">Device database load ho rahi hai… 120 FPS supported phones pehle match hote hain.</div>
+</div>
+
+<div class="ph-dev" id="phDev">
+  <div class="dev-head">
+    <span class="dev-name" id="devName"></span>
+    <span class="dev-brand" id="devBrand"></span>
+    <span class="badge" id="devFps"></span>
+    <span class="badge" id="devQual"></span>
+  </div>
+  <div class="dev-note" id="devNote"></div>
+  <div class="dev-body" id="devBody" style="margin-top:14px"></div>
+  <div class="copyrow">
+    <button id="devCopy">📋 Copy Settings for This Phone</button>
+  </div>
+</div>
+
+<!-- ============ MANUAL GENERATOR ============ -->
+<div class="card">
+  <h2>⚙️ Manual Setup (Custom Loadout)</h2>
   <div class="grp"><label>Platform</label>
     <div class="opts" data-key="platform">
-      <button data-v="android">Android</button>
+      <button data-v="android" class="on">Android</button>
       <button data-v="ios">iOS</button>
     </div>
   </div>
   <div class="grp"><label>Screen Size</label>
     <div class="opts" data-key="screen">
       <button data-v="small">Small (≤6.5")</button>
-      <button data-v="medium">Medium (6.5–7")</button>
+      <button data-v="medium" class="on">Medium (6.5–7")</button>
       <button data-v="large">Large (7"+ / Tablet)</button>
     </div>
   </div>
   <div class="grp"><label>Playstyle</label>
     <div class="opts" data-key="style">
       <button data-v="rusher">Rusher (fast flicks)</button>
-      <button data-v="juggernaut">All-rounder</button>
+      <button data-v="juggernaut" class="on">All-rounder</button>
       <button data-v="sniper">Sniper / Support</button>
     </div>
   </div>
   <div class="grp"><label>Gyroscope</label>
     <div class="opts" data-key="gyro">
       <button data-v="off">Off</button>
-      <button data-v="on">On</button>
+      <button data-v="on" class="on">On</button>
     </div>
   </div>
-  <div class="grp"><label>Typical FPS</label>
+  <div class="grp"><label>Frame Rate</label>
     <div class="opts" data-key="fps">
       <button data-v="low">Low (~30)</button>
       <button data-v="mid">Med (45–60)</button>
-      <button data-v="high">High (90+)</button>
+      <button data-v="high">High (90)</button>
+      <button data-v="ultra" class="on">Ultra (120)</button>
     </div>
   </div>
-  <button id="go">GENERATE MY SENSITIVITY ⚡</button>
+  <button id="go">⚡ GENERATE MY SENSITIVITY</button>
 </div>
 
-<div class="card" id="result">
-  <h2>Your Full BGMI Sensitivity Settings</h2>
+<div class="card" id="result" style="display:none">
+  <h2>Your Full BGMI Sensitivity</h2>
   <div id="resultBody"></div>
   <div id="tipsBox"></div>
   <div class="copyrow">
@@ -131,36 +239,168 @@ footer{text-align:center;color:var(--mut);font-size:12px;margin-top:30px}
   </div>
 </div>
 
-<!-- PRO PLAYERS SECTION -->
+<!-- ============ PRO PLAYERS ============ -->
 <div class="card" id="proPlayers">
   <h2>🔥 Pro Players — 2026 Sensitivity</h2>
+  <p style="color:var(--mut);font-size:13px;margin-bottom:14px;font-style:italic;letter-spacing:1px">"Agar 4-finger claw nahi hai, toh gyro + Always On hi tera cheat code hai. Train hard, aim sharp, clutch every round."</p>
   <input type="text" class="pp-search" id="ppSearch" placeholder="Search player name or team…">
   <div class="pp-count" id="ppCount">Loading pro players…</div>
   <div class="pp-grid" id="ppGrid"></div>
   <div class="pp-detail" id="ppDetail"></div>
 </div>
 
-<footer>SensiLab · free tool · values are starting points — fine-tune ±10% in training grounds</footer>
+<footer>SensiLab · Gaming-grade settings · values are starting points — fine-tune ±10% in training grounds</footer>
 </div>
 
 <script>
-const state = { platform:"android", screen:"medium", style:"juggernaut", gyro:"on", fps:"mid" };
-const SCOPE_KEYS = ["general","s2","s3","s4","s6","awm","dot","holo","third"];
-const SCOPE_LABELS = ["General","2x","3x","4x","6x","AWM","Red Dot","Holo","3rd Party"];
+/* ===== SHARED ===== */
+const DEV_KEYS = ["general","third","first","red_dot","2x","3x","4x","6x","awm","holo"];
+const DEV_LABELS = ["General","3rd NoScope","1st NoScope","Red Dot","2x","3x","4x","6x","AWM","Holo"];
+
+function clamp(v){return Math.max(1,Math.min(400,Math.round(v)));}
+
+function tableHTML(title, section, keys, labels){
+  if(!section) return `<h3>${title}</h3><p style="color:var(--mut);font-size:13px;padding:4px 0">Is device ke liye specific values nahi hain — generic formula se generate kiya gaya.</p>`;
+  const ths = labels.map(l=>`<th>${l}</th>`).join("");
+  const cells = keys.map(k=>`<td class="big">${section[k]!=null?section[k]:"—"}</td>`).join("");
+  return `<h3>${title}</h3><div class="tblwrap"><table><thead><tr><th style="text-align:left">Setting</th>${ths}</tr></thead><tbody><tr><td class="rl">${title}</td>${cells}</tr></tbody></table>`;
+}
+
+function deviceFallback(dev){
+  let f = 1;
+  const fps = dev.max_fps||60;
+  if(fps>=120) f*=0.97; else if(fps>=90) f*=0.985; else if(fps<=40) f*=1.08;
+  if(dev.platform==="ios") f*=0.95;
+  const C={general:105,third:105,first:100,red_dot:55,"2x":48,"3x":44,"4x":40,"6x":28,awm:18,holo:45};
+  const A={general:95,third:95,first:90,red_dot:50,"2x":42,"3x":38,"4x":36,"6x":25,awm:16,holo:40};
+  const G={general:330,third:330,first:300,red_dot:300,"2x":260,"3x":250,"4x":240,"6x":180,awm:130,holo:270};
+  const m = o=>{const r={};for(const k in o)r[k]=clamp(o[k]*f);return r;};
+  return {camera:m(C),ads:m(A),gyro:m(G),freeLook:clamp(Math.round(105*f*0.85)),generic:true};
+}
+
+function graphicsTip(dev){
+  const t=[];
+  if(dev.supports_120fps){
+    t.push(`<div class="tip b120"><b>🚀 120 FPS Mode:</b> Settings → Graphics: <b>Smooth</b>, FPS: <b>Extreme / 120 FPS</b> select karo. Ye device 120Hz support karta hai — 120 FPS pe minimum input lag, smoothest tracking. Battery 10-15% jaldi kharegi, matches mein on rakho.</div>`);
+  } else if((dev.max_fps||60)>=90){
+    t.push(`<div class="tip"><b>🎮 90 FPS Mode:</b> Graphics: <b>Smooth</b>, FPS: <b>Extreme (90)</b>. Pro players 90/120 pe khaate hain — higher FPS = faster aim feel.</div>`);
+  } else {
+    t.push(`<div class="tip"><b>⚙️ Graphics:</b> Graphics <b>Smooth</b> + FPS <b>Highest available</b>. 40/45 FPS pe sensitivity thodi upar rakho (table already adjusted hai).</div>`);
+  }
+  t.push(`<div class="tip"><b>Button layout:</b> Pro meta = 5-finger claw ya gyro + 2 thumb. Gyro table use karo, phone thoda tilt karke aim karo — consistent hota hai.</div>`);
+  t.push(`<div class="tip"><b>FOV:</b> Horizontal 110–120 try karo. Higher = zyada awareness, aim faster lagta hai.</div>`);
+  return t.join("");
+}
+
+function devCopyText(dev){
+  const v = dev.values.camera ? {
+      cam:dev.values.camera, ads:dev.values.ads||dev.values.camera, gyro:dev.values.gyro||dev.values.camera, fl:dev.free_look
+    } : deviceFallback(dev);
+  const sec = (name,sec)=> name+":\n"+DEV_KEYS.map((k,i)=>`  ${DEV_LABELS[i]}: ${sec[k]!=null?sec[k]:"—"}`).join("\n");
+  let out = `SensiLab — BGMI Settings for ${dev.model}\n\n`;
+  out += sec("Camera",v.cam)+"\n"+sec("ADS",v.ads)+"\n"+sec("Gyroscope",v.gyro);
+  out += `\nFree Look: ${v.fl}\n`;
+  if(dev.supports_120fps) out += `Graphics: Smooth | FPS: 120 (Extreme)\n`;
+  else if((dev.max_fps||60)>=90) out += `Graphics: Smooth | FPS: 90 (Extreme)\n`;
+  else out += `Graphics: Smooth | FPS: Highest\n`;
+  out += `\n(Generated at SensiLab)`;
+  return out;
+}
+
+/* ===== PHONE SEARCH ===== */
+let devData=[];
+function findDevice(q){
+  q=q.toLowerCase().trim();
+  if(!q) return null;
+  let hits = devData.filter(d=>{
+    const m=d.model.toLowerCase();
+    const b=(d.brand||"").toLowerCase();
+    return m.includes(q)||b.includes(q)||(m+" "+b).includes(q);
+  });
+  if(!hits.length) return null;
+  hits.sort((a,b)=>{
+    const aa=a.model.toLowerCase()===q?0:1, bb=b.model.toLowerCase()===q?0:1;
+    if(aa!==bb) return aa-bb;
+    return (a.supports_120fps?0:1)-(b.supports_120fps?0:1);
+  });
+  return hits[0];
+}
+
+function showDevice(dev){
+  const box=document.getElementById("phDev");
+  document.getElementById("devName").textContent=dev.model;
+  document.getElementById("devBrand").textContent=dev.brand?dev.brand:"";
+  const fb=document.getElementById("devFps");
+  if(dev.supports_120fps){fb.textContent="120 FPS ✓";fb.className="badge b120";}
+  else if((dev.max_fps||60)>=90){fb.textContent="90 FPS";fb.className="badge b90";}
+  else {fb.textContent="60 FPS";fb.className="badge b60";}
+  const qb=document.getElementById("devQual");
+  if(dev.quality==="full"){qb.textContent="Device Data";qb.className="badge bfull";}
+  else if(dev.quality==="partial"){qb.textContent="Partial Data";qb.className="badge bpart";}
+  else {qb.textContent="Auto-Generated";qb.className="badge bnone";}
+  document.getElementById("devNote").textContent = dev.quality==="none" ?
+    "Is exact phone ke liye published pro data nahi mila — neeche ke values device specs (refresh rate, platform) se auto-generated hain. Training grounds mein ±10% fine-tune karo." :
+    "Ye values is device ke liye sourced sensitivity hain — start point ke taur pe use karo.";
+  const hasVals = !!dev.values.camera;
+  const v = hasVals ? {cam:dev.values.camera,ads:dev.values.ads,gyro:dev.values.gyro,fl:dev.free_look} : (()=>{const f=deviceFallback(dev);return {cam:f.camera,ads:f.ads,gyro:f.gyro,fl:f.freeLook};})();
+  let html = tableHTML("Camera Sensitivity",v.cam,DEV_KEYS,DEV_LABELS);
+  html += `<div class="free"><div class="v">${v.fl!=null?v.fl:"—"}</div><div class="l">Free Look<br>Sensitivity</div></div>`;
+  html += tableHTML("ADS (Aim Down Sight)",v.ads,DEV_KEYS,DEV_LABELS);
+  html += tableHTML("Gyroscope (Always On)",v.gyro,DEV_KEYS,DEV_LABELS);
+  html += graphicsTip(dev);
+  document.getElementById("devBody").innerHTML=html;
+  box.style.display="block";
+  box.classList.add("show");
+  box.scrollIntoView({behavior:"smooth",block:"start"});
+  window.__devCopy=devCopyText(dev);
+}
+
+function loadDeviceDB(){
+  fetch("data/sensitivity-db.json").then(r=>r.json()).then(d=>{
+    devData=d.devices||[];
+    const dl=document.getElementById("phList");
+    dl.innerHTML=devData.map(x=>`<option value="${x.model}"></option>`).join("");
+    document.getElementById("phHint").textContent=`${devData.length} devices loaded — ${devData.filter(x=>x.supports_120fps).length} phones 120 FPS support karte hain (unhe pehle match kiya jayega). Type karo aur match select karo.`;
+    document.getElementById("hudDev").textContent=devData.length;
+    document.getElementById("hud120").textContent=devData.filter(x=>x.supports_120fps).length;
+  }).catch(()=>{
+    document.getElementById("phHint").textContent="Device data load nahi hua — manual setup use karo.";
+  });
+}
+document.getElementById("phSearch").addEventListener("input",function(){
+  const d=findDevice(this.value);
+  if(d) showDevice(d);
+  else document.getElementById("phDev").classList.remove("show");
+});
+document.getElementById("phSearch").addEventListener("change",function(){
+  const d=findDevice(this.value);
+  if(d) showDevice(d);
+});
+document.getElementById("devCopy").addEventListener("click",async()=>{
+  if(!window.__devCopy) return;
+  await navigator.clipboard.writeText(window.__devCopy);
+  const b=document.getElementById("devCopy");const old=b.textContent;
+  b.textContent="✅ Copied!";setTimeout(()=>b.textContent=old,1500);
+});
+
+/* ===== MANUAL GENERATOR ===== */
+const state = { platform:"android", screen:"medium", style:"juggernaut", gyro:"on", fps:"ultra" };
+const SCOPE_KEYS = ["general","third","first","red_dot","2x","3x","4x","6x","awm","holo"];
+const SCOPE_LABELS = ["General","3rd NoScope","1st NoScope","Red Dot","2x","3x","4x","6x","AWM","Holo"];
 const CAMERA = {
-  rusher:     { general:118, s2:62, s3:55, s4:48, s6:30, awm:20, dot:62, holo:52, third:32 },
-  juggernaut: { general:105, s2:55, s3:48, s4:44, s6:28, awm:18, dot:55, holo:45, third:28 },
-  sniper:     { general: 90, s2:45, s3:40, s4:38, s6:24, awm:15, dot:45, holo:40, third:24 },
+  rusher:     { general:118,third:115,first:110,red_dot:62,"2x":55,"3x":48,"4x":44,"6x":30,awm:20,holo:52 },
+  juggernaut: { general:105,third:105,first:100,red_dot:55,"2x":48,"3x":44,"4x":40,"6x":28,awm:18,holo:45 },
+  sniper:     { general:90,third:90,first:86,red_dot:45,"2x":40,"3x":36,"4x":34,"6x":24,awm:15,holo:40 },
 };
 const ADS = {
-  rusher:     { general:110, s2:55, s3:48, s4:42, s6:26, awm:18, dot:58, holo:48, third:28 },
-  juggernaut: { general: 95, s2:48, s3:42, s4:40, s6:25, awm:16, dot:50, holo:40, third:25 },
-  sniper:     { general: 82, s2:38, s3:35, s4:34, s6:21, awm:14, dot:40, holo:35, third:21 },
+  rusher:     { general:110,third:108,first:104,red_dot:58,"2x":48,"3x":42,"4x":40,"6x":26,awm:18,holo:48 },
+  juggernaut: { general:95,third:95,first:90,red_dot:50,"2x":42,"3x":38,"4x":36,"6x":25,awm:16,holo:40 },
+  sniper:     { general:82,third:82,first:78,red_dot:40,"2x":35,"3x":32,"4x":30,"6x":21,awm:14,holo:35 },
 };
 const GYRO = {
-  rusher:     { general:380, s2:330, s3:300, s4:280, s6:200, awm:150, dot:340, holo:300, third:180 },
-  juggernaut: { general:330, s2:290, s3:260, s4:250, s6:180, awm:130, dot:300, holo:270, third:160 },
-  sniper:     { general:270, s2:230, s3:210, s4:200, s6:150, awm:110, dot:250, holo:220, third:130 },
+  rusher:     { general:380,third:380,first:340,red_dot:340,"2x":300,"3x":280,"4x":260,"6x":200,awm:150,holo:300 },
+  juggernaut: { general:330,third:330,first:300,red_dot:300,"2x":260,"3x":240,"4x":230,"6x":180,awm:130,holo:270 },
+  sniper:     { general:270,third:270,first:240,red_dot:250,"2x":210,"3x":200,"4x":190,"6x":150,awm:110,holo:220 },
 };
 function factor(what){
   let f=1;
@@ -168,10 +408,10 @@ function factor(what){
   if(state.screen==="large") f*=what==="scope"?0.97:0.90;
   if(state.platform==="ios") f*=0.95;
   if(state.fps==="low") f*=1.08;
-  if(state.fps==="high") f*=0.97;
+  if(state.fps==="high") f*=0.985;
+  if(state.fps==="ultra") f*=0.97;
   return f;
 }
-const clamp=v=>Math.max(1,Math.min(400,Math.round(v)));
 function applyTable(base){
   const out={};
   for(const k of SCOPE_KEYS) out[k]=clamp(base[k]*(k==="general"?factor("all"):factor("scope")));
@@ -183,33 +423,40 @@ function compute(){
   const gyroOn=state.gyro==="on";
   const gyro=gyroOn?applyTable(GYRO[state.style]):null;
   const freeLook=clamp(Math.round(cam.general*0.85));
-  return{cam,ads,gyro,gyroOn,freeLook};
+  const fpsLabel={low:"Lowest (30)",mid:"Medium (60)",high:"Extreme (90)",ultra:"Extreme (120)"}[state.fps];
+  return{cam,ads,gyro,gyroOn,freeLook,fpsLabel};
 }
-function tableHTML(title,labelCell,cells){
+function tableHTML2(title,labelCell,cells){
   const ths=SCOPE_LABELS.map(l=>`<th>${l}</th>`).join("");
   const row=`<tr><td class="rl">${labelCell}</td>${cells}</tr>`;
-  return `<h3>${title}</h3><div class="tblwrap"><table><thead><tr><th style="text-align:left">Setting</th>${ths}</tr></thead><tbody>${row}</tbody></table></div>`;
+  return `<h3>${title}</h3><div class="tblwrap"><table><thead><tr><th style="text-align:left">Setting</th>${ths}</tr></thead><tbody>${row}</tbody></table>`;
 }
 function buildResult(){
-  const{cam,ads,gyro,gyroOn,freeLook}=compute();
-  const camHTML=tableHTML("Camera Sensitivity","Camera (thumb look)",SCOPE_KEYS.map(k=>`<td class="big">${cam[k]}</td>`).join(""));
+  const{cam,ads,gyro,gyroOn,freeLook,fpsLabel}=compute();
+  const camHTML=tableHTML2("Camera Sensitivity","Camera (thumb look)",SCOPE_KEYS.map(k=>`<td class="big">${cam[k]}</td>`).join(""));
   const freeHTML=`<div class="free"><div class="v">${freeLook}</div><div class="l">Free Look<br>Sensitivity</div></div>`;
-  const adsHTML=tableHTML("ADS Sensitivity","Aim Down Sights",SCOPE_KEYS.map(k=>`<td class="big">${ads[k]}</td>`).join(""));
+  const adsHTML=tableHTML2("ADS Sensitivity","Aim Down Sights",SCOPE_KEYS.map(k=>`<td class="big">${ads[k]}</td>`).join(""));
   const gyroHTML=gyroOn
-    ?tableHTML("Gyroscope Sensitivity","Gyro — enable 'Always On' in settings",SCOPE_KEYS.map(k=>`<td class="big">${gyro[k]}</td>`).join(""))
-    :tableHTML("Gyroscope Sensitivity","Gyroscope",SCOPE_KEYS.map(()=>`<td class="rl">OFF</td>`).join(""));
+    ?tableHTML2("Gyroscope Sensitivity","Gyro — 'Always On' set karo",SCOPE_KEYS.map(k=>`<td class="big">${gyro[k]}</td>`).join(""))
+    :tableHTML2("Gyroscope Sensitivity","Gyroscope",SCOPE_KEYS.map(()=>`<td class="rl">OFF</td>`).join(""));
   return camHTML+freeHTML+adsHTML+gyroHTML;
 }
 function tipsFor(){
   const t=[];
   t.push(state.gyro==="on"?
-    "<b>Gyro ON:</b> set Gyroscope to 'Always On' in settings and apply the gyro table above. Scrub your phone to aim — that's where consistency comes from.":
-    "<b>Gyro OFF:</b> use two-finger claw + thumb control. Seriously consider enabling gyro later — it's the #1 meta edge in BGMI ranked.");
-  if(state.style==="rusher") t.push("<b>Rusher:</b> keep Red Dot and 2× high for close-range 180° flicks. Practice 30 min quick-aim in Training Grounds daily.");
-  if(state.style==="sniper") t.push("<b>Sniper/Support:</b> keep scope values low for steady tracking. Kar98k is more forgiving than AWM at mid range.");
-  t.push("<b>Graphics:</b> lock the highest stable frame rate ("+(state.fps==="high"?"90/120 FPS":"Smooth + Highest FPS")+") and graphics to 'Smooth' for lowest input lag.");
-  t.push("<b>FOV:</b> try horizontal FOV 110–120 — higher = more awareness, aim feels faster; lower = target looks bigger.");
-  t.push("<b>Tune it:</b> after applying, spray M4 + Red Dot in Training Grounds. Aim drifts up → lower General ~5. Turns too slow → raise ~5. Repeat until it feels natural.");
+    "<b>Gyro ON:</b> Settings mein Gyroscope 'Always On' karo, phir gyro table apply karo. Phone scrub karke aim karo — consistency wahi se aayegi.":
+    "<b>Gyro OFF:</b> 2-finger claw + thumb control use karo. Baad mein gyro on karna seriously consider karo — BGMI ranked ka #1 meta edge hai.");
+  if(state.fps==="ultra"){
+    t.push("<b>🚀 120 FPS:</b> Agar phone 120Hz support karta hai toh Graphics: <b>Smooth</b> + FPS: <b>Extreme/120</b>. Values already 120 FPS ke hisaab se tight ki gayi hain. Battery bachaane ke liye training mein hi full 120 chalao.");
+  } else if(state.fps==="high"){
+    t.push("<b>90 FPS:</b> Graphics Smooth + FPS Extreme (90). High FPS pe sensitivity slightly lower rakho — aim zyada fast lagta hai.");
+  } else {
+    t.push("<b>Graphics:</b> Smooth + highest stable FPS lock karo — lowest input lag ke liye.");
+  }
+  if(state.style==="rusher") t.push("<b>Rusher:</b> Red Dot aur 2× high rakho close-range 180° flicks ke liye. Roz 30 min quick-aim practice Training Grounds mein.");
+  if(state.style==="sniper") t.push("<b>Sniper/Support:</b> scope values low rakho steady tracking ke liye. Kar98k mid-range pe AWM se zyada forgiving hai.");
+  t.push("<b>FOV:</b> Horizontal 110–120 try karo — higher = zyada awareness, aim fast lagta hai; lower = target bade dikta hai.");
+  t.push("<b>Tune it:</b> M4 + Red Dot spray karo Training Grounds mein. Aim upar drift ho → General 5 girao. Turn slow lage → 5 badhao. Natural lagna tak repeat karo.");
   return t;
 }
 document.querySelectorAll(".opts").forEach(g=>{
@@ -221,20 +468,21 @@ document.querySelectorAll(".opts").forEach(g=>{
 });
 document.getElementById("go").addEventListener("click",()=>{
   document.getElementById("resultBody").innerHTML=buildResult();
-  document.getElementById("tipsBox").innerHTML=tipsFor().map(t=>`<div class="tip">${t}</div>`).join("");
-  document.getElementById("result").style.display="block";
-  document.getElementById("result").scrollIntoView({behavior:"smooth"});
-  const{cam,ads,gyro,gyroOn,freeLook}=compute();
-  const lines=["SensiLab — BGMI Sensitivity Settings","","Camera Sensitivity:"];
-  lines.push(SCOPE_LABELS.map((l,i)=>`${l}: ${cam[SCOPE_KEYS[i]]}`).join("  "));
-  lines.push(`Free Look: ${freeLook}`,"","ADS Sensitivity:");
-  lines.push(SCOPE_LABELS.map((l,i)=>`${l}: ${ads[SCOPE_KEYS[i]]}`).join("  "));
-  lines.push("","Gyroscope Sensitivity:");
-  if(gyroOn){lines.push(SCOPE_LABELS.map((l,i)=>`${l}: ${gyro[SCOPE_KEYS[i]]}`).join("  "));lines.push("Gyro mode: Always On");}
-  else{lines.push("OFF");}
-  lines.push("","Tips:");
+  document.getElementById("tipsBox").innerHTML=tipsFor().map(t=>`<div class="${state.fps==="ultra"&&t.includes("120 FPS")?"tip b120":"tip"}">${t}</div>`).join("");
+  const r=document.getElementById("result");
+  r.style.display="block";
+  r.scrollIntoView({behavior:"smooth"});
+  const{cam,ads,gyro,gyroOn,freeLook,fpsLabel}=compute();
+  const lines=["SensiLab — BGMI Settings","","Camera Sensitivity:"];
+  lines.push(SCOPE_LABELS.map((l,i)=>`${l}: ${cam[SCOPE_KEYS[i]]}`).join("\n"));
+  lines.push(`\nFree Look: ${freeLook}`,"\nADS Sensitivity:");
+  lines.push(SCOPE_LABELS.map((l,i)=>`${l}: ${ads[SCOPE_KEYS[i]]}`).join("\n"));
+  lines.push("\nGyroscope Sensitivity:");
+  if(gyroOn){lines.push(SCOPE_LABELS.map((l,i)=>`${l}: ${gyro[SCOPE_KEYS[i]]}`).join("\n"));lines.push("Gyro mode: Always On");}
+  else lines.push("OFF");
+  lines.push(`\nFPS: ${fpsLabel}`,"","Tips:");
   lines.push(tipsFor().map((t,i)=>`${i+1}. ${t.replace(/<[^>]+>/g,"")}`).join("\n"));
-  lines.push("","Generated at SensiLab");
+  lines.push("\nGenerated at SensiLab");
   window.__lastCopy=lines.join("\n");
 });
 document.getElementById("copy").addEventListener("click",async()=>{
@@ -252,29 +500,25 @@ document.getElementById("share").addEventListener("click",async()=>{
 
 /* ===== PRO PLAYERS ===== */
 let ppData=[];
-
+const PP_KEYS=["third_no_scope","first_no_scope","red_dot","2x","3x_win94","4x_vss","6x","8x"];
+const PP_LABELS=["3rd Person","1st Person","Red Dot","2x","3x","4x","6x","8x"];
 function ppTable(title,section){
   if(!section) return `<h3 style="color:var(--mut)">${title}</h3><p style="color:var(--mut);font-size:13px;padding:4px 0">Not available</p>`;
-  const keys=["third_no_scope","first_no_scope","red_dot","2x","3x_win94","4x_vss","6x","8x"];
-  const labels=["3rd Person","1st Person","Red Dot","2x","3x","4x","6x","8x"];
-  const cells=keys.map(k=>`<td class="big">${section[k]??"—"}</td>`).join("");
-  return `<h3>${title}</h3><div class="tblwrap"><table><thead><tr><th style="text-align:left">Scope</th>${labels.map(l=>`<th>${l}</th>`).join("")}</tr></thead><tbody><tr><td class="rl">${title}</td>${cells}</tr></tbody></table></div>`;
+  const cells=PP_KEYS.map(k=>`<td class="big">${section[k]!=null?section[k]:"—"}</td>`).join("");
+  return `<h3>${title}</h3><div class="tblwrap"><table><thead><tr><th style="text-align:left">Scope</th>${PP_LABELS.map(l=>`<th>${l}</th>`).join("")}</tr></thead><tbody><tr><td class="rl">${title}</td>${cells}</tr></tbody></table>`;
 }
-
 function ppFreeLook(f){
   if(!f) return "";
   const items=[];
-  if(f.third_person!=null) items.push(`<div class="free"><div class="v">${f.third_person}</div><div class="l">3rd Person<br>Free Look</div></div>`);
-  if(f.parachuting!=null) items.push(`<div class="free"><div class="v">${f.parachuting}</div><div class="l">Parachuting<br>Free Look</div></div>`);
-  if(f.first_person!=null) items.push(`<div class="free"><div class="v">${f.first_person}</div><div class="l">1st Person<br>Free Look</div></div>`);
+  const m={third_person:"3rd Person",parachuting:"Parachuting",first_person:"1st Person",general:"General"};
+  for(const k in f){if(f[k]!=null)items.push(`<div class="free"><div class="v">${f[k]}</div><div class="l">${m[k]||k}<br>Free Look</div></div>`);}
   if(!items.length) return "";
   return `<h3>Free Look</h3><div style="display:flex;flex-wrap:wrap;gap:10px">${items.join("")}</div>`;
 }
-
 function renderPPGrid(list){
   const grid=document.getElementById("ppGrid");
   grid.innerHTML=list.map((p,i)=>{
-    const is2026=(p.verified||"").startsWith("2026");
+    const is2026=p.is_2026||(p.verified||"").toString().startsWith("2026");
     return `<div class="pp-card" data-i="${i}">
       ${is2026?'<span class="pp-2026">2026 ✓</span>':''}
       <div class="pp-name">${p.name}</div>
@@ -282,7 +526,8 @@ function renderPPGrid(list){
       <span class="pp-badge ${p.quality||"none"}">${p.quality||"unknown"}</span>
     </div>`;
   }).join("");
-  document.getElementById("ppCount").textContent=`${list.length} pro players`;
+  document.getElementById("ppCount").textContent=`${list.length} PRO PLAYERS LOADED`;
+  document.getElementById("hudPro").textContent=list.length;
   grid.querySelectorAll(".pp-card").forEach(c=>{
     c.addEventListener("click",()=>{
       grid.querySelectorAll(".pp-card").forEach(x=>x.classList.remove("active"));
@@ -291,7 +536,6 @@ function renderPPGrid(list){
     });
   });
 }
-
 function showPPDetail(p){
   const d=document.getElementById("ppDetail");
   const meta=[];
@@ -300,7 +544,6 @@ function showPPDetail(p){
   if(p.layout) meta.push(`Layout: <b>${p.layout}</b>`);
   if(p.gyro_mode) meta.push(`Gyro: <b>${p.gyro_mode}</b>`);
   if(p.verified) meta.push(`Verified: <b>${p.verified}</b>`);
-
   let html=`<h3>${p.name}</h3><div class="pp-meta">${meta.map(m=>`<span>${m}</span>`).join("")}</div><div class="pp-tables">`;
   html+=ppTable("Camera Sensitivity",p.camera);
   html+=ppTable("ADS Sensitivity",p.ads);
@@ -313,19 +556,21 @@ function showPPDetail(p){
   d.classList.add("show");
   d.scrollIntoView({behavior:"smooth",block:"start"});
 }
-
 document.getElementById("ppSearch").addEventListener("input",function(){
   const q=this.value.toLowerCase().trim();
   const filtered=q?ppData.filter(p=>p.name.toLowerCase().includes(q)||(p.team||"").toLowerCase().includes(q)):ppData;
   renderPPGrid(filtered);
 });
-
 fetch("data/pro-players.json").then(r=>r.json()).then(data=>{
-  ppData=data.entries||[];
+  if(Array.isArray(data)){ppData=data;}
+  else if(data&&Array.isArray(data.entries)){ppData=data.entries;}
+  else {ppData=[];}
+  ppData.sort((a,b)=>(b.is_2026?1:0)-(a.is_2026?1:0));
   renderPPGrid(ppData);
 }).catch(()=>{
   document.getElementById("ppCount").textContent="Failed to load pro player data.";
 });
+loadDeviceDB();
 </script>
 </body>
 </html>
