@@ -278,7 +278,7 @@ function deviceFallback(dev){
   if(dev.platform==="ios") f*=0.95;
   const C={general:105,third:105,first:100,red_dot:55,"2x":48,"3x":44,"4x":40,"6x":28,awm:18,holo:45};
   const A={general:95,third:95,first:90,red_dot:50,"2x":42,"3x":38,"4x":36,"6x":25,awm:16,holo:40};
-  const AG={general:330,third:330,first:300,red_dot:300,"2x":260,"3x":280,"4x":260,"6x":180,awm:130,holo:270};
+  const AG={general:350,third:350,first:330,red_dot:330,"2x":280,"3x":275,"4x":265,"6x":200,awm:145,holo:295};
   const G={general:330,third:330,first:300,red_dot:300,"2x":260,"3x":250,"4x":240,"6x":180,awm:130,holo:270};
   const m = o=>{const r={};for(const k in o)r[k]=clamp(o[k]*f);return r;};
   return {camera:m(C),ads:m(A),adsGyro:m(AG),gyro:m(G),freeLook:clamp(Math.round(105*f*0.85)),generic:true};
@@ -417,9 +417,9 @@ const GYRO = {
   sniper:     { general:270,third:270,first:240,red_dot:250,"2x":210,"3x":200,"4x":190,"6x":150,awm:110,holo:220 },
 };
 const ADS_GYRO = {
-  rusher:     { general:380,third:380,first:340,red_dot:340,"2x":300,"3x":320,"4x":290,"6x":200,awm:150,holo:300 },
-  juggernaut: { general:330,third:330,first:300,red_dot:300,"2x":260,"3x":270,"4x":260,"6x":180,awm:130,holo:270 },
-  sniper:     { general:270,third:270,first:240,red_dot:250,"2x":210,"3x":230,"4x":215,"6x":150,awm:110,holo:220 },
+  rusher:     { general:400,third:400,first:370,red_dot:370,"2x":320,"3x":310,"4x":290,"6x":220,awm:170,holo:320 },
+  juggernaut: { general:350,third:350,first:330,red_dot:330,"2x":280,"3x":270,"4x":260,"6x":200,awm:150,holo:290 },
+  sniper:     { general:290,third:290,first:270,red_dot:280,"2x":230,"3x":230,"4x":215,"6x":170,awm:130,holo:240 },
 };
 function factor(what){
   let f=1;
