@@ -276,9 +276,10 @@ function deviceFallback(dev){
   if(dev.platform==="ios") f*=0.95;
   const C={general:105,third:105,first:100,red_dot:55,"2x":48,"3x":44,"4x":40,"6x":28,awm:18,holo:45};
   const A={general:95,third:95,first:90,red_dot:50,"2x":42,"3x":38,"4x":36,"6x":25,awm:16,holo:40};
+  const AG={general:80,third:80,first:75,red_dot:40,"2x":32,"3x":26,"4x":22,"6x":14,awm:10,holo:30};
   const G={general:330,third:330,first:300,red_dot:300,"2x":260,"3x":250,"4x":240,"6x":180,awm:130,holo:270};
   const m = o=>{const r={};for(const k in o)r[k]=clamp(o[k]*f);return r;};
-  return {camera:m(C),ads:m(A),gyro:m(G),freeLook:clamp(Math.round(105*f*0.85)),generic:true};
+  return {camera:m(C),ads:m(A),adsGyro:m(AG),gyro:m(G),freeLook:clamp(Math.round(105*f*0.85)),generic:true};
 }
 
 function graphicsTip(dev){
@@ -345,10 +346,11 @@ function showDevice(dev){
     "Is exact phone ke liye published pro data nahi mila — neeche ke values device specs (refresh rate, platform) se auto-generated hain. Training grounds mein ±10% fine-tune karo." :
     "Ye values is device ke liye sourced sensitivity hain — start point ke taur pe use karo.";
   const hasVals = !!dev.values.camera;
-  const v = hasVals ? {cam:dev.values.camera,ads:dev.values.ads,gyro:dev.values.gyro,fl:dev.free_look} : (()=>{const f=deviceFallback(dev);return {cam:f.camera,ads:f.ads,gyro:f.gyro,fl:f.freeLook};})();
+  const v = hasVals ? {cam:dev.values.camera,ads:dev.values.ads,adsGyro:dev.values.adsGyro||dev.values.ads,gyro:dev.values.gyro,fl:dev.free_look} : (()=>{const f=deviceFallback(dev);return {cam:f.camera,ads:f.ads,adsGyro:f.adsGyro,gyro:f.gyro,fl:f.freeLook};})();
   let html = tableHTML("Camera Sensitivity",v.cam,DEV_KEYS,DEV_LABELS);
   html += `<div class="free"><div class="v">${v.fl!=null?v.fl:"—"}</div><div class="l">Free Look<br>Sensitivity</div></div>`;
   html += tableHTML("ADS (Aim Down Sight)",v.ads,DEV_KEYS,DEV_LABELS);
+  html += tableHTML("ADS Gyroscope",v.adsGyro,DEV_KEYS,DEV_LABELS);
   html += tableHTML("Gyroscope (Always On)",v.gyro,DEV_KEYS,DEV_LABELS);
   html += graphicsTip(dev);
   document.getElementById("devBody").innerHTML=html;
@@ -405,6 +407,11 @@ const GYRO = {
   juggernaut: { general:330,third:330,first:300,red_dot:300,"2x":260,"3x":240,"4x":230,"6x":180,awm:130,holo:270 },
   sniper:     { general:270,third:270,first:240,red_dot:250,"2x":210,"3x":200,"4x":190,"6x":150,awm:110,holo:220 },
 };
+const ADS_GYRO = {
+  rusher:     { general:380,third:380,first:340,red_dot:340,"2x":300,"3x":320,"4x":290,"6x":200,awm:150,holo:300 },
+  juggernaut: { general:330,third:330,first:300,red_dot:300,"2x":260,"3x":270,"4x":260,"6x":180,awm:130,holo:270 },
+  sniper:     { general:270,third:270,first:240,red_dot:250,"2x":210,"3x":230,"4x":215,"6x":150,awm:110,holo:220 },
+};
 function factor(what){
   let f=1;
   if(state.screen==="small") f*=what==="scope"?1.05:1.10;
@@ -420,29 +427,31 @@ function applyTable(base){
   for(const k of SCOPE_KEYS) out[k]=clamp(base[k]*(k==="general"?factor("all"):factor("scope")));
   return out;
 }
-function compute(){
-  const cam=applyTable(CAMERA[state.style]);
-  const ads=applyTable(ADS[state.style]);
-  const gyroOn=state.gyro==="on";
-  const gyro=gyroOn?applyTable(GYRO[state.style]):null;
-  const freeLook=clamp(Math.round(cam.general*0.85));
-  const fpsLabel={low:"Lowest (30)",mid:"Medium (60)",high:"Extreme (90)",ultra:"Extreme (120)"}[state.fps];
-  return{cam,ads,gyro,gyroOn,freeLook,fpsLabel};
+function compute() {
+  const cam = applyTable(CAMERA[state.style]);
+  const ads = applyTable(ADS[state.style]);
+  const adsGyro = applyTable(ADS_GYRO[state.style]);
+  const gyroOn = state.gyro === "on";
+  const gyro = gyroOn ? applyTable(GYRO[state.style]) : null;
+  const freeLook = clamp(Math.round(cam.general * 0.85));
+  const fpsLabel = { low: "Lowest (30)", mid: "Medium (60)", high: "Extreme (90)", ultra: "Extreme (120)" }[state.fps];
+  return { cam, ads, adsGyro, gyro, gyroOn, freeLook, fpsLabel };
 }
 function tableHTML2(title,labelCell,cells){
   const ths=SCOPE_LABELS.map(l=>`<th>${l}</th>`).join("");
   const row=`<tr><td class="rl">${labelCell}</td>${cells}</tr>`;
   return `<h3>${title}</h3><div class="tblwrap"><table><thead><tr><th style="text-align:left">Setting</th>${ths}</tr></thead><tbody>${row}</tbody></table>`;
 }
-function buildResult(){
-  const{cam,ads,gyro,gyroOn,freeLook,fpsLabel}=compute();
+function buildResult() {
+  const{cam,ads,adsGyro,gyro,gyroOn,freeLook,fpsLabel}=compute();
   const camHTML=tableHTML2("Camera Sensitivity","Camera (thumb look)",SCOPE_KEYS.map(k=>`<td class="big">${cam[k]}</td>`).join(""));
   const freeHTML=`<div class="free"><div class="v">${freeLook}</div><div class="l">Free Look<br>Sensitivity</div></div>`;
   const adsHTML=tableHTML2("ADS Sensitivity","Aim Down Sights",SCOPE_KEYS.map(k=>`<td class="big">${ads[k]}</td>`).join(""));
+  const adsGyroHTML=tableHTML2("ADS Gyroscope Sensitivity","Gyro while ADS",SCOPE_KEYS.map(k=>`<td class="big">${adsGyro[k]}</td>`).join(""));
   const gyroHTML=gyroOn
     ?tableHTML2("Gyroscope Sensitivity","Gyro — 'Always On' set karo",SCOPE_KEYS.map(k=>`<td class="big">${gyro[k]}</td>`).join(""))
     :tableHTML2("Gyroscope Sensitivity","Gyroscope",SCOPE_KEYS.map(()=>`<td class="rl">OFF</td>`).join(""));
-  return camHTML+freeHTML+adsHTML+gyroHTML;
+  return camHTML+freeHTML+adsHTML+adsGyroHTML+gyroHTML;
 }
 function tipsFor(){
   const t=[];
@@ -480,6 +489,8 @@ document.getElementById("go").addEventListener("click",()=>{
   lines.push(SCOPE_LABELS.map((l,i)=>`${l}: ${cam[SCOPE_KEYS[i]]}`).join("\n"));
   lines.push(`\nFree Look: ${freeLook}`,"\nADS Sensitivity:");
   lines.push(SCOPE_LABELS.map((l,i)=>`${l}: ${ads[SCOPE_KEYS[i]]}`).join("\n"));
+  lines.push("\nADS Gyroscope Sensitivity:");
+  lines.push(SCOPE_LABELS.map((l,i)=>`${l}: ${adsGyro[SCOPE_KEYS[i]]}`).join("\n"));
   lines.push("\nGyroscope Sensitivity:");
   if(gyroOn){lines.push(SCOPE_LABELS.map((l,i)=>`${l}: ${gyro[SCOPE_KEYS[i]]}`).join("\n"));lines.push("Gyro mode: Always On");}
   else lines.push("OFF");
@@ -550,6 +561,7 @@ function showPPDetail(p){
   let html=`<h3>${p.name}</h3><div class="pp-meta">${meta.map(m=>`<span>${m}</span>`).join("")}</div><div class="pp-tables">`;
   html+=ppTable("Camera Sensitivity",p.camera);
   html+=ppTable("ADS Sensitivity",p.ads);
+  html+=ppTable("ADS Gyroscope",p.ads_gyro);
   html+=ppTable("Gyroscope",p.gyro);
   html+=ppFreeLook(p.free_look);
   html+=`</div>`;
