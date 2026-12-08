@@ -348,7 +348,8 @@ function showDevice(dev){
     "Is exact phone ke liye published pro data nahi mila — neeche ke values device specs (refresh rate, platform) se auto-generated hain. Training grounds mein ±10% fine-tune karo." :
     "Ye values is device ke liye sourced sensitivity hain — start point ke taur pe use karo.";
   const hasVals = !!dev.values.camera;
-  const v = hasVals ? {cam:dev.values.camera,ads:dev.values.ads,adsGyro:dev.values.adsGyro||dev.values.gyro,gyro:dev.values.gyro,fl:dev.free_look} : (()=>{const f=deviceFallback(dev);return {cam:f.camera,ads:f.ads,adsGyro:f.adsGyro,gyro:f.gyro,fl:f.freeLook};})();
+  const fb = deviceFallback(dev);
+  const v = hasVals ? {cam:dev.values.camera,ads:dev.values.ads,adsGyro:dev.values.adsGyro??fb.adsGyro,gyro:dev.values.gyro,fl:dev.free_look} : {cam:fb.camera,ads:fb.ads,adsGyro:fb.adsGyro,gyro:fb.gyro,fl:fb.freeLook};
   let html = tableHTML("Camera Sensitivity",v.cam,DEV_KEYS,DEV_LABELS);
   html += `<div class="free"><div class="v">${v.fl!=null?v.fl:"—"}</div><div class="l">Free Look<br>Sensitivity</div></div>`;
   html += tableHTML("ADS (Aim Down Sight)",v.ads,DEV_KEYS,DEV_LABELS);
