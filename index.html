@@ -175,7 +175,7 @@ footer{text-align:center;color:var(--mut);font-size:12px;margin-top:36px;letter-
   <div class="ph-hint" id="phHint">Device database load ho rahi hai… 120 FPS supported phones pehle match hote hain.</div>
 </div>
 
-<div class="ph-dev" id="phDev">
+<div class="ph-dev" id="phDev" style="display:none">
   <div class="dev-head">
     <span class="dev-name" id="devName"></span>
     <span class="dev-brand" id="devBrand"></span>
@@ -551,7 +551,6 @@ function showPPDetail(p){
   html+=ppTable("Camera Sensitivity",p.camera);
   html+=ppTable("ADS Sensitivity",p.ads);
   html+=ppTable("Gyroscope",p.gyro);
-  if(p.ads_gyro) html+=ppTable("ADS Gyro (separate)",p.ads_gyro);
   html+=ppFreeLook(p.free_look);
   html+=`</div>`;
   if(p.source_url) html+=`<div class="pp-src">Source: <a href="${p.source_url}" target="_blank" rel="noopener">${p.source_url}</a></div>`;
