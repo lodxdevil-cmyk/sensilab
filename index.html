@@ -278,7 +278,7 @@ function deviceFallback(dev){
   if(dev.platform==="ios") f*=0.95;
   const C={general:105,third:105,first:100,red_dot:55,"2x":48,"3x":44,"4x":40,"6x":28,awm:18,holo:45};
   const A={general:95,third:95,first:90,red_dot:50,"2x":42,"3x":38,"4x":36,"6x":25,awm:16,holo:40};
-  const AG={general:80,third:80,first:75,red_dot:40,"2x":32,"3x":26,"4x":22,"6x":14,awm:10,holo:30};
+  const AG={general:330,third:330,first:300,red_dot:300,"2x":260,"3x":280,"4x":260,"6x":180,awm:130,holo:270};
   const G={general:330,third:330,first:300,red_dot:300,"2x":260,"3x":250,"4x":240,"6x":180,awm:130,holo:270};
   const m = o=>{const r={};for(const k in o)r[k]=clamp(o[k]*f);return r;};
   return {camera:m(C),ads:m(A),adsGyro:m(AG),gyro:m(G),freeLook:clamp(Math.round(105*f*0.85)),generic:true};
@@ -300,11 +300,11 @@ function graphicsTip(dev){
 
 function devCopyText(dev){
   const v = dev.values.camera ? {
-      cam:dev.values.camera, ads:dev.values.ads||dev.values.camera, gyro:dev.values.gyro||dev.values.camera, fl:dev.free_look
+      cam:dev.values.camera, ads:dev.values.ads||dev.values.camera, gyro:dev.values.gyro||dev.values.camera, adsGyro:dev.values.adsGyro||dev.values.gyro||dev.values.camera
     } : deviceFallback(dev);
   const sec = (name,sec)=> name+":\n"+DEV_KEYS.map((k,i)=>`  ${DEV_LABELS[i]}: ${sec[k]!=null?sec[k]:"—"}`).join("\n");
   let out = `SensiLab — BGMI Settings for ${dev.model}\n\n`;
-  out += sec("Camera",v.cam)+"\n"+sec("ADS",v.ads)+"\n"+sec("Gyroscope",v.gyro);
+  out += sec("Camera",v.cam)+"\n"+sec("ADS",v.ads)+"\n"+sec("ADS Gyroscope",v.adsGyro)+"\n"+sec("Gyroscope",v.gyro);
   out += `\nFree Look: ${v.fl}\n`;
   if(dev.supports_120fps) out += `Graphics: Smooth | FPS: 120 (Extreme)\n`;
   else if((dev.max_fps||60)>=90) out += `Graphics: Smooth | FPS: 90 (Extreme)\n`;
@@ -348,7 +348,7 @@ function showDevice(dev){
     "Is exact phone ke liye published pro data nahi mila — neeche ke values device specs (refresh rate, platform) se auto-generated hain. Training grounds mein ±10% fine-tune karo." :
     "Ye values is device ke liye sourced sensitivity hain — start point ke taur pe use karo.";
   const hasVals = !!dev.values.camera;
-  const v = hasVals ? {cam:dev.values.camera,ads:dev.values.ads,adsGyro:dev.values.adsGyro||dev.values.ads,gyro:dev.values.gyro,fl:dev.free_look} : (()=>{const f=deviceFallback(dev);return {cam:f.camera,ads:f.ads,adsGyro:f.adsGyro,gyro:f.gyro,fl:f.freeLook};})();
+  const v = hasVals ? {cam:dev.values.camera,ads:dev.values.ads,adsGyro:dev.values.adsGyro||dev.values.gyro,gyro:dev.values.gyro,fl:dev.free_look} : (()=>{const f=deviceFallback(dev);return {cam:f.camera,ads:f.ads,adsGyro:f.adsGyro,gyro:f.gyro,fl:f.freeLook};})();
   let html = tableHTML("Camera Sensitivity",v.cam,DEV_KEYS,DEV_LABELS);
   html += `<div class="free"><div class="v">${v.fl!=null?v.fl:"—"}</div><div class="l">Free Look<br>Sensitivity</div></div>`;
   html += tableHTML("ADS (Aim Down Sight)",v.ads,DEV_KEYS,DEV_LABELS);
