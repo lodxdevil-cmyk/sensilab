@@ -104,6 +104,7 @@ footer{text-align:center;color:var(--mut);font-size:12px;margin-top:36px;letter-
   font-size:18px;font-family:'Rajdhani';font-weight:600;letter-spacing:.5px;transition:.2s;border-radius:2px}
 .ph-search:focus{outline:none;border-color:var(--neon);box-shadow:0 0 20px rgba(0,240,255,.35)}
 .ph-search::placeholder{color:var(--mut)}
+#phBtn:hover{background:var(--neon);color:#040810;box-shadow:0 0 20px rgba(0,240,255,.45)}
 .ph-hint{font-size:13px;color:var(--mut);margin-top:10px;line-height:1.5}
 .ph-dev{display:none;background:linear-gradient(160deg,var(--panel),#0a0f1d);
   border:1px solid var(--line);padding:22px;margin-top:16px;
@@ -172,6 +173,7 @@ footer{text-align:center;color:var(--mut);font-size:12px;margin-top:36px;letter-
   <h2>📱 Phone Model Search</h2>
   <input type="text" class="ph-search" id="phSearch" list="phList" placeholder="Phone ka naam likho… e.g. OnePlus 12, Galaxy S24 Ultra, iPhone 15">
   <datalist id="phList"></datalist>
+  <button id="phBtn" style="margin-top:10px;width:100%;padding:12px;font-family:'Orbitron';font-size:14px;font-weight:700;background:var(--neon-dim);color:#040810;border:1px solid var(--neon);cursor:pointer;letter-spacing:1px;border-radius:2px;transition:.2s">🔍 SEARCH MY PHONE</button>
   <div class="ph-hint" id="phHint">Device database load ho rahi hai… 120 FPS supported phones pehle match hote hain.</div>
 </div>
 
@@ -365,7 +367,7 @@ function loadDeviceDB(){
     devData=d.devices||[];
     const dl=document.getElementById("phList");
     dl.innerHTML=devData.map(x=>`<option value="${x.model}"></option>`).join("");
-    document.getElementById("phHint").textContent=`${devData.length} devices loaded — ${devData.filter(x=>x.supports_120fps).length} phones 120 FPS support karte hain (unhe pehle match kiya jayega). Type karo aur match select karo.`;
+    document.getElementById("phHint").textContent=`${devData.length} devices loaded — ${devData.filter(x=>x.supports_120fps).length} phones 120 FPS support karte hain. Apna phone name type karo aur 🔍 SEARCH MY PHONE dabao.`;
     document.getElementById("hudDev").textContent=devData.length;
     document.getElementById("hud120").textContent=devData.filter(x=>x.supports_120fps).length;
   }).catch(()=>{
@@ -373,13 +375,20 @@ function loadDeviceDB(){
   });
 }
 document.getElementById("phSearch").addEventListener("input",function(){
-  const d=findDevice(this.value);
-  if(d) showDevice(d);
-  else document.getElementById("phDev").classList.remove("show");
+  // Only filter datalist — don't auto-show sensitivity until button is pressed
 });
 document.getElementById("phSearch").addEventListener("change",function(){
+  // Fires when user selects from datalist — show device immediately
   const d=findDevice(this.value);
   if(d) showDevice(d);
+});
+document.getElementById("phBtn").addEventListener("click",function(){
+  const d=findDevice(document.getElementById("phSearch").value);
+  if(d){ showDevice(d); }
+  else{
+    document.getElementById("phDev").classList.remove("show");
+    document.getElementById("phHint").textContent="Phone naam match nahi mila — dobara check karo ya alag naam try karo.";
+  }
 });
 document.getElementById("devCopy").addEventListener("click",async()=>{
   if(!window.__devCopy) return;
